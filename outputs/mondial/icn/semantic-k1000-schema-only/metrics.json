@@ -1,0 +1,22 @@
+{
+  "dataset": "mondial",
+  "topics": 50,
+  "top1": 31,
+  "mrr": 0.7030554611080927,
+  "map": 0.7205506583387858,
+  "recall": 0.96,
+  "precision": 0.46120446873752824,
+  "f1": 0.5102845217622789,
+  "networks_scored": 3823,
+  "networks_evaluated": 3705,
+  "repeated_networks": 1125,
+  "reached_k": 1,
+  "scoring_ms": 36.23316914039606,
+  "sql_ms": 43.9537705820112,
+  "index_ms": 2.253530000016326,
+  "model_ms": 31.092619280534564,
+  "other_ms": 5.773244297888596,
+  "tuple_set_ms": 0.5329456611798378,
+  "join_ms": 43.420824920831365,
+  "query_ms": 83.07316416045069
+}

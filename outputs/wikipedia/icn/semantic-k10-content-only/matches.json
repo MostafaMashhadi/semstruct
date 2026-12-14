@@ -1,0 +1,4131 @@
+{
+  "dataset": "wikipedia",
+  "order": "semantic",
+  "topics": [
+    {
+      "topic_id": "6",
+      "query": "nuba",
+      "matches": [
+        {
+          "keyword": "nuba",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Nuba | attribute: page.page_title | relation: page",
+          "probability": 0.9626272320747375,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "nuba",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: ''Main article: [[indigenous peoples]]'' This is a selected list of the '''world | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.004283070098608732,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "nuba",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Nuba | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.2367759644985199,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "16",
+      "query": "tianjin china district beijing",
+      "matches": [
+        {
+          "keyword": "beijing",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{future power plant}} {{Infobox Dam |dam_name=Three Gorges Dam |image=Dreischlu | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5352916121482849,
+          "cells_scored": 178
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{future power plant}} {{Infobox Dam |dam_name=Three Gorges Dam |image=Dreischlu | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5251100063323975,
+          "cells_scored": 1408
+        },
+        {
+          "keyword": "district",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{For|the dam near Westerville, Ohio|Hoover Dam (Ohio)}} {{Infobox_Dam |dam_name | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.8209562301635742,
+          "cells_scored": 854
+        },
+        {
+          "keyword": "tianjin",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''Not to be confused with [[Qin Dynasty]], the first dynasty of Imperial China. | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.003351383376866579,
+          "cells_scored": 20
+        },
+        {
+          "keyword": "beijing",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Beijing | attribute: page.page_title | relation: page",
+          "probability": 0.9696660041809082,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "district",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Peak_District | attribute: page.page_title | relation: page",
+          "probability": 0.9699363708496094,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: China | attribute: page.page_title | relation: page",
+          "probability": 0.9679792523384094,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "tianjin",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Tianjin | attribute: page.page_title | relation: page",
+          "probability": 0.9704625010490417,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "tianjin",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Tianjin | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5257325768470764,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: China | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5561702251434326,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "district",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Peak_District | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.44672447443008423,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "beijing",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Beijing | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.564666211605072,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: [[WP:UNDO|Undid]] revision 306120393 by [[Special:Contributions/BatteryIncluded| | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.00228716223500669,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "district",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Peak District in literature and arts */ underscore removed | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8430237174034119,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "26",
+      "query": "separation of powers",
+      "matches": [
+        {
+          "keyword": "powers",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Separation_of_powers_under_the_United_States_Constitution | attribute: page.page_title | relation: page",
+          "probability": 0.9672950506210327,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "separation",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Separation_of_powers_under_the_United_States_Constitution | attribute: page.page_title | relation: page",
+          "probability": 0.9681718945503235,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "powers",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Military Conflict | date = 1941\u20131945 | conflict = Eastern Front | part | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.7910931706428528,
+          "cells_scored": 907
+        },
+        {
+          "keyword": "separation",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{featured article}} '''Gas tungsten arc welding''' ('''GTAW'''), also known as  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5884159207344055,
+          "cells_scored": 494
+        },
+        {
+          "keyword": "powers",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Separation of powers in the United States */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9270725846290588,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "separation",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Separation of powers in the United States */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9288584589958191,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "31",
+      "query": "amda seyon i",
+      "matches": [
+        {
+          "keyword": "amda",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Amda_Seyon_I_of_Ethiopia | attribute: page.page_title | relation: page",
+          "probability": 0.9600433111190796,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "seyon",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Amda_Seyon_I_of_Ethiopia | attribute: page.page_title | relation: page",
+          "probability": 0.959443986415863,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "amda",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''For other people with the name Amda Seyon, see [[Amda Seyon (disambiguation)] | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0030790544115006924,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "seyon",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''For other people with the name Amda Seyon, see [[Amda Seyon (disambiguation)] | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0030027851462364197,
+          "cells_scored": 3
+        }
+      ]
+    },
+    {
+      "topic_id": "32",
+      "query": "galveston hurricane",
+      "matches": [
+        {
+          "keyword": "galveston",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Galveston_Hurricane_of_1900 | attribute: page.page_title | relation: page",
+          "probability": 0.9775897860527039,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "hurricane",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Hurricane_Katrina | attribute: page.page_title | relation: page",
+          "probability": 0.9798177480697632,
+          "cells_scored": 30
+        },
+        {
+          "keyword": "galveston",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This article is about the year 1900.'' :''For information about the film, see | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.20803293585777283,
+          "cells_scored": 22
+        },
+        {
+          "keyword": "hurricane",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This article is about the year 1900.'' :''For information about the film, see | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.3515518009662628,
+          "cells_scored": 230
+        },
+        {
+          "keyword": "galveston",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Galveston_Hurricane_of_1900 | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8006994724273682,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "hurricane",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Galveston_Hurricane_of_1900 | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8756259679794312,
+          "cells_scored": 23
+        },
+        {
+          "keyword": "galveston",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: [[Galveston hurricane of 1900]] has been moved; it now redirects to [[1900 Galve | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.022756317630410194,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "hurricane",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Hurricane Charley */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9501893520355225,
+          "cells_scored": 6
+        }
+      ]
+    },
+    {
+      "topic_id": "39",
+      "query": "mona lisa artist",
+      "matches": [
+        {
+          "keyword": "artist",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Wagner operas}} '''''Der Ring des Nibelungen''''' ('''''The Ring of the Nibelu | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5824748277664185,
+          "cells_scored": 752
+        },
+        {
+          "keyword": "lisa",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: [[Image:Igor Stravinsky LOC 32392u.jpg|thumb|right|Igor Stravinsky.]] '''Igor Fy | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.17672836780548096,
+          "cells_scored": 149
+        },
+        {
+          "keyword": "mona",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This page refers only to birds that have gone extinct in historical times and | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.012983724474906921,
+          "cells_scored": 67
+        },
+        {
+          "keyword": "lisa",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Mona_Lisa | attribute: page.page_title | relation: page",
+          "probability": 0.9695380330085754,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mona",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Mona_Lisa | attribute: page.page_title | relation: page",
+          "probability": 0.9671096801757812,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "artist",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Walton and Mackintosh */ disamb [[Margaret MacDonald (artist)]] | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.057326093316078186,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mona",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Mona_Lisa | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.822299599647522,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lisa",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Mona_Lisa | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7931362390518188,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "44",
+      "query": "atomic numbers lanthanides",
+      "matches": [
+        {
+          "keyword": "atomic",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Military Conflict | date = 1941\u20131945 | conflict = Eastern Front | part | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.6428583860397339,
+          "cells_scored": 430
+        },
+        {
+          "keyword": "lanthanides",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: This is a typical display of the '''periodic table of the elements'''. For more  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.021996773779392242,
+          "cells_scored": 23
+        },
+        {
+          "keyword": "numbers",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Military Conflict | date = 1941\u20131945 | conflict = Eastern Front | part | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.6766572594642639,
+          "cells_scored": 1568
+        },
+        {
+          "keyword": "numbers",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Negative_and_non-negative_numbers | attribute: page.page_title | relation: page",
+          "probability": 0.9671406149864197,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "atomic",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Atomic_physics | attribute: page.page_title | relation: page",
+          "probability": 0.9701205492019653,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "atomic",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Atomic_nucleus | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.2783307731151581,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "numbers",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Negative_and_non-negative_numbers | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.034163352102041245,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "numbers",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Presentation */ Fixing page numbers in ref to match standard | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.4746670126914978,
+          "cells_scored": 4
+        }
+      ]
+    },
+    {
+      "topic_id": "46",
+      "query": "page AlleborgoBot",
+      "matches": [
+        {
+          "keyword": "alleborgobot",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_user_text",
+          "text": "value: AlleborgoBot | attribute: revision.rev_user_text | relation: revision",
+          "probability": 0.6291278004646301,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "page",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Measuring angles */ Linked first occurance of \u03b8 to entry for theta, in case r | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9742300510406494,
+          "cells_scored": 101
+        },
+        {
+          "keyword": "alleborgobot",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: AlleborgoBot | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.5915496349334717,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "page",
+          "role": "relation",
+          "relation": "page",
+          "attribute": "",
+          "text": "name: page | attributes: page_id, page_namespace, page_title, page_restrictions, page_counter, page_is_redirect, page_is_new, page_random, page_touched, page_latest, page_len, titlevector | joined: pagelinks, revision",
+          "probability": 0.8903559446334839,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "page",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Main_Page | attribute: page.page_title | relation: page",
+          "probability": 0.9568274617195129,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "page",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Military Conflict | date = 1941\u20131945 | conflict = Eastern Front | part | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.9208494424819946,
+          "cells_scored": 2498
+        },
+        {
+          "keyword": "page",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Larry_Page | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9484850764274597,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "47",
+      "query": "mwuser nuclear weapon",
+      "matches": [
+        {
+          "keyword": "mwuser",
+          "role": "relation",
+          "relation": "mwuser",
+          "attribute": "",
+          "text": "name: mwuser | attributes: user_id, user_name, user_real_name, user_password, user_newpassword, user_newpass_time, user_token, user_email, user_email_token, user_email_token_expires, user_email_authenticated, user_options, user_touched, user_registration, user_editcount | joined: revision, user_groups",
+          "probability": 0.5329838991165161,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "nuclear",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Nuclear_fission | attribute: page.page_title | relation: page",
+          "probability": 0.9767190217971802,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "weapon",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Weapon | attribute: page.page_title | relation: page",
+          "probability": 0.9748997688293457,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "nuclear",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{featured article}} '''Gas tungsten arc welding''' ('''GTAW'''), also known as  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.9056878685951233,
+          "cells_scored": 712
+        },
+        {
+          "keyword": "weapon",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{pp-semi-protected|small=yes}} {{WW2InfoBox}} {{WWIITheatre}} '''World War II'' | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.8235846161842346,
+          "cells_scored": 354
+        },
+        {
+          "keyword": "nuclear",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Nuclear_weapon | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8486400246620178,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "weapon",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Nuclear_weapon | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8032844662666321,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "nuclear",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: According to the nuclear weapon archive this is RDS -220 not 202. | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9031199812889099,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "weapon",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: According to the nuclear weapon archive this is RDS -220 not 202. | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9009767770767212,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "50",
+      "query": "oral civilization",
+      "matches": [
+        {
+          "keyword": "civilization",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Military Conflict | date = 1941\u20131945 | conflict = Eastern Front | part | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.4730950891971588,
+          "cells_scored": 583
+        },
+        {
+          "keyword": "oral",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: [[Image:Vaccination-polio-india.jpg|thumb|right|Child receiving an oral polio va | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.1959925889968872,
+          "cells_scored": 343
+        },
+        {
+          "keyword": "civilization",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Maya_civilization | attribute: page.page_title | relation: page",
+          "probability": 0.9697697162628174,
+          "cells_scored": 5
+        },
+        {
+          "keyword": "oral",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Oral_history | attribute: page.page_title | relation: page",
+          "probability": 0.9690567851066589,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "oral",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Oral_history | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.4698699116706848,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "civilization",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Civilization | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5445850491523743,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "civilization",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: copyvio from'' Egypt: 3000 Years of Civilization Brought to Life''\u200e by Christine | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.09943105280399323,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "11",
+      "query": "war",
+      "matches": [
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: War | attribute: page.page_title | relation: page",
+          "probability": 0.9722005128860474,
+          "cells_scored": 42
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Military Conflict | date = 1941\u20131945 | conflict = Eastern Front | part | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.7977916598320007,
+          "cells_scored": 2611
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Iraq_War | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9105162620544434,
+          "cells_scored": 38
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* World War II */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9387702941894531,
+          "cells_scored": 59
+        }
+      ]
+    },
+    {
+      "topic_id": "18",
+      "query": "gas tungsten arc welding metal shield",
+      "matches": [
+        {
+          "keyword": "arc",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {| border=\"0\" cellpadding=\"1\" cellspacing=\"2\" style=\"margin: 5px; width: 20%; bo | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.19175545871257782,
+          "cells_scored": 457
+        },
+        {
+          "keyword": "gas",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: A '''petroleum reservoir''' or an '''[[Crude oil|oil]] and [[Natural gas|gas]] r | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5112857222557068,
+          "cells_scored": 896
+        },
+        {
+          "keyword": "metal",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: This is a typical display of the '''periodic table of the elements'''. For more  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.30347925424575806,
+          "cells_scored": 804
+        },
+        {
+          "keyword": "shield",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{featured article}} '''Gas tungsten arc welding''' ('''GTAW'''), also known as  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.08999806642532349,
+          "cells_scored": 311
+        },
+        {
+          "keyword": "tungsten",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: This is a typical display of the '''periodic table of the elements'''. For more  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.28555697202682495,
+          "cells_scored": 58
+        },
+        {
+          "keyword": "welding",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Electron beam welding (EBW)''' is a fusion [[welding]] process in which a [[C | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.2841358780860901,
+          "cells_scored": 59
+        },
+        {
+          "keyword": "arc",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: ARC Gritt | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.6909811496734619,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arc",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Gas_tungsten_arc_welding | attribute: page.page_title | relation: page",
+          "probability": 0.9522361159324646,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "gas",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Gas_tungsten_arc_welding | attribute: page.page_title | relation: page",
+          "probability": 0.9491108655929565,
+          "cells_scored": 10
+        },
+        {
+          "keyword": "metal",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Gas_metal_arc_welding | attribute: page.page_title | relation: page",
+          "probability": 0.9451751112937927,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "welding",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Gas_tungsten_arc_welding | attribute: page.page_title | relation: page",
+          "probability": 0.9502506852149963,
+          "cells_scored": 5
+        },
+        {
+          "keyword": "tungsten",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Gas_tungsten_arc_welding | attribute: page.page_title | relation: page",
+          "probability": 0.9456546306610107,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "gas",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Gas_tungsten_arc_welding | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8877940773963928,
+          "cells_scored": 10
+        },
+        {
+          "keyword": "tungsten",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Gas_tungsten_arc_welding | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8893922567367554,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "arc",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Gas_tungsten_arc_welding | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9005540609359741,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "welding",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Gas_tungsten_arc_welding | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9058482646942139,
+          "cells_scored": 5
+        },
+        {
+          "keyword": "metal",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Gas_metal_arc_welding | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8903407454490662,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "gas",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Physical properties */ - added appearance of gas, detonation danger of liquid | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.850334107875824,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "arc",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: robot Adding: [[arc:\u0713\u072a\u0721\u0726\u071d\u0720\u0710]] | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.017598897218704224,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "19",
+      "query": "moorhen gallinula bird",
+      "matches": [
+        {
+          "keyword": "bird",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.26980483531951904,
+          "cells_scored": 639
+        },
+        {
+          "keyword": "gallinula",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This page refers only to birds that have gone extinct in historical times and | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.047443270683288574,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "moorhen",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This page refers only to birds that have gone extinct in historical times and | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0379498228430748,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "bird",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: Big Bird | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.533780038356781,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "bird",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Bird_migration | attribute: page.page_title | relation: page",
+          "probability": 0.9494219422340393,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "moorhen",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Moorhen | attribute: page.page_title | relation: page",
+          "probability": 0.965938150882721,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "moorhen",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Moorhen | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.606238842010498,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "bird",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Bird_migration | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5708574056625366,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "bird",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_user_text",
+          "text": "value: Big Bird | attribute: revision.rev_user_text | relation: revision",
+          "probability": 0.5919590592384338,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "22",
+      "query": "roman eifel aqueduct",
+      "matches": [
+        {
+          "keyword": "aqueduct",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This article is about the Colorado River which flows through the [[Grand Cany | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0039197951555252075,
+          "cells_scored": 42
+        },
+        {
+          "keyword": "eifel",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: [[Image:German dialectal map.PNG|right|thumb|300px|High German subdivides into U | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0021842331625521183,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "roman",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.37391772866249084,
+          "cells_scored": 1678
+        },
+        {
+          "keyword": "aqueduct",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Eifel_Aqueduct | attribute: page.page_title | relation: page",
+          "probability": 0.9573675990104675,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "eifel",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Eifel_Aqueduct | attribute: page.page_title | relation: page",
+          "probability": 0.9606110453605652,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "roman",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Roman_numerals | attribute: page.page_title | relation: page",
+          "probability": 0.9615408182144165,
+          "cells_scored": 15
+        },
+        {
+          "keyword": "roman",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Frederick_II,_Holy_Roman_Emperor | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8834236860275269,
+          "cells_scored": 15
+        },
+        {
+          "keyword": "aqueduct",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Eifel_Aqueduct | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6898319721221924,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "eifel",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Eifel_Aqueduct | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6802605390548706,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "roman",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Later Roman Empire */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8600884079933167,
+          "cells_scored": 6
+        }
+      ]
+    },
+    {
+      "topic_id": "24",
+      "query": "lance armstrong tour de france",
+      "matches": [
+        {
+          "keyword": "armstrong",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Cyclist | ridername = Lance Armstrong | image = [[Image:NIH-lancearm2. | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.4905305504798889,
+          "cells_scored": 164
+        },
+        {
+          "keyword": "de",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {| class=\"infobox\" style=\"width: 25em; font-size: 95%;\" |+ style=\"font-size: lar | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5099395513534546,
+          "cells_scored": 5174
+        },
+        {
+          "keyword": "france",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {| class=\"infobox\" style=\"width: 25em; font-size: 95%;\" |+ style=\"font-size: lar | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.6722391247749329,
+          "cells_scored": 1888
+        },
+        {
+          "keyword": "lance",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Cyclist | ridername = Lance Armstrong | image = [[Image:NIH-lancearm2. | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.3528868854045868,
+          "cells_scored": 102
+        },
+        {
+          "keyword": "tour",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Cyclist | ridername = Lance Armstrong | image = [[Image:NIH-lancearm2. | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.2955530285835266,
+          "cells_scored": 624
+        },
+        {
+          "keyword": "de",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: Ray Van De Walker | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.6333257555961609,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "de",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Tour_de_France | attribute: page.page_title | relation: page",
+          "probability": 0.9627928137779236,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "france",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Tour_de_France | attribute: page.page_title | relation: page",
+          "probability": 0.9546569585800171,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "tour",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Tour_de_France | attribute: page.page_title | relation: page",
+          "probability": 0.9589803814888,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "armstrong",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Lance_Armstrong | attribute: page.page_title | relation: page",
+          "probability": 0.9549522399902344,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "lance",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Lance_Armstrong | attribute: page.page_title | relation: page",
+          "probability": 0.9591646194458008,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "armstrong",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Lance_Armstrong | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9157162308692932,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "lance",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Lance_Armstrong | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9119048118591309,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "de",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Tour_de_France | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8754569292068481,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "france",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Tour_de_France | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9055712223052979,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "tour",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Tour_de_France | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8719382882118225,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "tour",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* After retirement from the tour */ nonsensical statement | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8453363180160522,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "de",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: +de: | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8524283170700073,
+          "cells_scored": 17
+        },
+        {
+          "keyword": "france",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* France at bay */ Note painter | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8574162125587463,
+          "cells_scored": 3
+        }
+      ]
+    },
+    {
+      "topic_id": "27",
+      "query": "bank of china",
+      "matches": [
+        {
+          "keyword": "bank",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Bank_of_England | attribute: page.page_title | relation: page",
+          "probability": 0.9616659283638,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: South_China_Sea | attribute: page.page_title | relation: page",
+          "probability": 0.9619835615158081,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "bank",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: [[Image:World Bank Logo.png|thumb|World Bank Group logo]] The '''World Bank Grou | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.4057573080062866,
+          "cells_scored": 1002
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {|style=\"float: right;\" |- |[[Image:Novgorod Monument LOC cropped.jpg|thumb|225p | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5677924156188965,
+          "cells_scored": 1408
+        },
+        {
+          "keyword": "bank",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Central_bank | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8862020969390869,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: History_of_China | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9318252801895142,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: [[WP:UNDO|Undid]] revision 306120393 by [[Special:Contributions/BatteryIncluded| | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.007453531958162785,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "29",
+      "query": "solomons battle",
+      "matches": [
+        {
+          "keyword": "battle",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Battle_of_the_Eastern_Solomons | attribute: page.page_title | relation: page",
+          "probability": 0.9670549631118774,
+          "cells_scored": 29
+        },
+        {
+          "keyword": "solomons",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Battle_of_the_Eastern_Solomons | attribute: page.page_title | relation: page",
+          "probability": 0.9660871624946594,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "battle",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: ''\"Indian flag\" redirects here. For flags used by Native American peoples, see t | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.015282366424798965,
+          "cells_scored": 1300
+        },
+        {
+          "keyword": "solomons",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Country |native_name = Solomon Islands |common_name = the Solomon Isla | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0032465250696986914,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "battle",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Battle_of_Stalingrad | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.564389169216156,
+          "cells_scored": 29
+        },
+        {
+          "keyword": "solomons",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Battle_of_the_Eastern_Solomons | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5747749209403992,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "battle",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Beginning of the battle */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.4934059679508209,
+          "cells_scored": 4
+        }
+      ]
+    },
+    {
+      "topic_id": "35",
+      "query": "william pitt",
+      "matches": [
+        {
+          "keyword": "pitt",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: William_Pitt_the_Younger | attribute: page.page_title | relation: page",
+          "probability": 0.9641786813735962,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "william",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: William_Pitt_the_Younger | attribute: page.page_title | relation: page",
+          "probability": 0.9601467251777649,
+          "cells_scored": 22
+        },
+        {
+          "keyword": "pitt",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This article is about Islamic religious law. For the fictional character in O | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.013996044173836708,
+          "cells_scored": 105
+        },
+        {
+          "keyword": "william",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5047073364257812,
+          "cells_scored": 2094
+        },
+        {
+          "keyword": "pitt",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: William_Pitt_the_Younger | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8486336469650269,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "william",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: William_Pitt_the_Younger | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8348247408866882,
+          "cells_scored": 22
+        },
+        {
+          "keyword": "pitt",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: dab William Pitt the Younger | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9053090214729309,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "william",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: dab William Pitt the Younger | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8953066468238831,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "william",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: William Avery | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.6075094938278198,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "37",
+      "query": "dam lake mead",
+      "matches": [
+        {
+          "keyword": "dam",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{For|the dam near Westerville, Ohio|Hoover Dam (Ohio)}} {{Infobox_Dam |dam_name | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.018264183774590492,
+          "cells_scored": 227
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox_lake |lake_name = Caspian Sea |image_lake = Caspian Sea from orbit.jpg | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.057416338473558426,
+          "cells_scored": 806
+        },
+        {
+          "keyword": "mead",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Citations missing|date=June 2007}} {{Infobox lake | lake_name = Lake Mead | im | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.059004876762628555,
+          "cells_scored": 80
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Lake_Mead | attribute: page.page_title | relation: page",
+          "probability": 0.9602799415588379,
+          "cells_scored": 23
+        },
+        {
+          "keyword": "mead",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Lake_Mead | attribute: page.page_title | relation: page",
+          "probability": 0.955348014831543,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "dam",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Dam | attribute: page.page_title | relation: page",
+          "probability": 0.9537200927734375,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "dam",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Hoover_Dam | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8501110076904297,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Lake_Mead | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8843834400177002,
+          "cells_scored": 23
+        },
+        {
+          "keyword": "mead",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Lake_Mead | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8538899421691895,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "dam",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Popular culture */ dam | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.806281566619873,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: Category:Lake Edward | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8976598381996155,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "48",
+      "query": "international development world bank",
+      "matches": [
+        {
+          "keyword": "bank",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {|style=\"float: right;\" |- |[[Image:Novgorod Monument LOC cropped.jpg|thumb|225p | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5928798317909241,
+          "cells_scored": 1002
+        },
+        {
+          "keyword": "development",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {|style=\"float: right;\" |- |[[Image:Novgorod Monument LOC cropped.jpg|thumb|225p | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.7009550333023071,
+          "cells_scored": 2454
+        },
+        {
+          "keyword": "international",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {|style=\"float: right;\" |- |[[Image:Novgorod Monument LOC cropped.jpg|thumb|225p | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.701176643371582,
+          "cells_scored": 2889
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {|style=\"float: right;\" |- |[[Image:Novgorod Monument LOC cropped.jpg|thumb|225p | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.6955966353416443,
+          "cells_scored": 4038
+        },
+        {
+          "keyword": "bank",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: World_Bank_Group | attribute: page.page_title | relation: page",
+          "probability": 0.9506407380104065,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: World_Bank_Group | attribute: page.page_title | relation: page",
+          "probability": 0.9547625780105591,
+          "cells_scored": 18
+        },
+        {
+          "keyword": "development",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: International_development | attribute: page.page_title | relation: page",
+          "probability": 0.9486439228057861,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "international",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: International_development | attribute: page.page_title | relation: page",
+          "probability": 0.9563282132148743,
+          "cells_scored": 12
+        },
+        {
+          "keyword": "development",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: International_development | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9074442386627197,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "international",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: International_development | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9114958047866821,
+          "cells_scored": 11
+        },
+        {
+          "keyword": "bank",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: World_Bank_Group | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9156772494316101,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: World_Bank_Group | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.9066267013549805,
+          "cells_scored": 18
+        },
+        {
+          "keyword": "international",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* International */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9206835031509399,
+          "cells_scored": 11
+        },
+        {
+          "keyword": "development",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Script and development */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9010167121887207,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Political world history */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8981287479400635,
+          "cells_scored": 21
+        }
+      ]
+    },
+    {
+      "topic_id": "2",
+      "query": "sparrow",
+      "matches": [
+        {
+          "keyword": "sparrow",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: Rufous-crowned Sparrow | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.6423191428184509,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sparrow",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: House_Sparrow | attribute: page.page_title | relation: page",
+          "probability": 0.9476524591445923,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "sparrow",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This page refers only to birds that have gone extinct in historical times and | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.16801925003528595,
+          "cells_scored": 48
+        },
+        {
+          "keyword": "sparrow",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Sparrow | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6704874634742737,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "sparrow",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_user_text",
+          "text": "value: Rufous-crowned Sparrow | attribute: revision.rev_user_text | relation: revision",
+          "probability": 0.7715537548065186,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "3",
+      "query": "exploration of mars",
+      "matches": [
+        {
+          "keyword": "exploration",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Exploration_of_Mars | attribute: page.page_title | relation: page",
+          "probability": 0.9469117522239685,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "mars",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Exploration_of_Mars | attribute: page.page_title | relation: page",
+          "probability": 0.953189492225647,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "exploration",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: A '''meteor shower''', some of which are known as a \"meteor storm\", \"meteor outb | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.6549104452133179,
+          "cells_scored": 418
+        },
+        {
+          "keyword": "mars",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: A '''meteor shower''', some of which are known as a \"meteor storm\", \"meteor outb | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.7608056664466858,
+          "cells_scored": 243
+        },
+        {
+          "keyword": "exploration",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Space_exploration | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6981868147850037,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "mars",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Mars_Exploration_Rover | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7104027271270752,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "exploration",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Later European colonization and exploration */ Reinserting this sentence, wit | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.812627375125885,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "7",
+      "query": "piccadilly circus",
+      "matches": [
+        {
+          "keyword": "circus",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Piccadilly_Circus | attribute: page.page_title | relation: page",
+          "probability": 0.9506455063819885,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "piccadilly",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Piccadilly_Circus | attribute: page.page_title | relation: page",
+          "probability": 0.9518308639526367,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "circus",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Theatre-in-the-round''' or '''arena theatre''' is any [[theatre]] space in wh | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.1251315176486969,
+          "cells_scored": 138
+        },
+        {
+          "keyword": "piccadilly",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: ''Aluminum redirects here. For other uses, see [[Aluminium (disambiguation)]].'' | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.04652489721775055,
+          "cells_scored": 31
+        },
+        {
+          "keyword": "circus",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Piccadilly_Circus | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6729219555854797,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "piccadilly",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Piccadilly_Circus | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7361504435539246,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "circus",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* 2008 onward: Conservatorship, custody settlement and Circus */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.7695315480232239,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "10",
+      "query": "monty python",
+      "matches": [
+        {
+          "keyword": "monty",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Monty_Python | attribute: page.page_title | relation: page",
+          "probability": 0.9156514406204224,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "python",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Monty_Python | attribute: page.page_title | relation: page",
+          "probability": 0.8959833383560181,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "monty",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This article is about the phrase \"Dark Age(s)\" as a characterization of the ( | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.18944618105888367,
+          "cells_scored": 67
+        },
+        {
+          "keyword": "python",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''On-Line Encyclopedia of Integer Sequences''' ('''OEIS'''), also cited sim | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.49985936284065247,
+          "cells_scored": 79
+        },
+        {
+          "keyword": "monty",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Monty_Python | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6963136792182922,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "python",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Monty_Python | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6949582099914551,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "13",
+      "query": "malwa madhya pradesh",
+      "matches": [
+        {
+          "keyword": "madhya",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Malwa_(Madhya_Pradesh) | attribute: page.page_title | relation: page",
+          "probability": 0.9163705110549927,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "malwa",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Malwa_(Madhya_Pradesh) | attribute: page.page_title | relation: page",
+          "probability": 0.90936279296875,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "pradesh",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Malwa_(Madhya_Pradesh) | attribute: page.page_title | relation: page",
+          "probability": 0.907905101776123,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "madhya",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{earthquake| |title=2005 Kashmir Earthquake |date=[[October 8]], [[2005]] |map= | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.09192097187042236,
+          "cells_scored": 21
+        },
+        {
+          "keyword": "malwa",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This article is about the history of South Asia prior to the [[Partition of B | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.019258582964539528,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "pradesh",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: ''\"Indian flag\" redirects here. For flags used by Native American peoples, see t | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.4943304657936096,
+          "cells_scored": 89
+        },
+        {
+          "keyword": "madhya",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Malwa_(Madhya_Pradesh) | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7042418718338013,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "malwa",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Malwa_(Madhya_Pradesh) | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6548294425010681,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "pradesh",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Malwa_(Madhya_Pradesh) | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6987578868865967,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "20",
+      "query": "european hawfinch",
+      "matches": [
+        {
+          "keyword": "european",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {| border=\"0\" cellpadding=\"1\" cellspacing=\"2\" style=\"margin: 5px; width: 20%; bo | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.6262704730033875,
+          "cells_scored": 2228
+        },
+        {
+          "keyword": "hawfinch",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Taxobox | name = Hawfinch | status = LC | image = Coccothraustes coccothrauste | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.003070293692871928,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "hawfinch",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Hawfinch | attribute: page.page_title | relation: page",
+          "probability": 0.9356250166893005,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "european",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: European_Goldfinch | attribute: page.page_title | relation: page",
+          "probability": 0.9404487013816833,
+          "cells_scored": 11
+        },
+        {
+          "keyword": "european",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: European_Space_Agency | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6785719990730286,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "european",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* European contact */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.903181791305542,
+          "cells_scored": 6
+        }
+      ]
+    },
+    {
+      "topic_id": "21",
+      "query": "hilda of whitby christian saint",
+      "matches": [
+        {
+          "keyword": "christian",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5038530230522156,
+          "cells_scored": 1283
+        },
+        {
+          "keyword": "hilda",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''eye''' is a region of mostly calm [[weather]] found at the center of stro | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.010615712031722069,
+          "cells_scored": 30
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''Peterborough Chronicle''''' (also called the '''''Laud Manuscript''''') | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.24367386102676392,
+          "cells_scored": 939
+        },
+        {
+          "keyword": "whitby",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''\"Port Stanley\" redirects here. For the town in Canada, see [[Port Stanley, On | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.01939789019525051,
+          "cells_scored": 22
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Saint_Petersburg | attribute: page.page_title | relation: page",
+          "probability": 0.9454641342163086,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "christian",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Christian_Bale | attribute: page.page_title | relation: page",
+          "probability": 0.9322248101234436,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "hilda",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Hilda_of_Whitby | attribute: page.page_title | relation: page",
+          "probability": 0.9449509978294373,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "whitby",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Hilda_of_Whitby | attribute: page.page_title | relation: page",
+          "probability": 0.9468232989311218,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "hilda",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Hilda_of_Whitby | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.640422523021698,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "whitby",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Hilda_of_Whitby | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6675903797149658,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "christian",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Christian_Bale | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5692969560623169,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Saint_Lucia | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5791568756103516,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "christian",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Christian */ ctg | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8371465802192688,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Ecclesiastical structure */ avoid \"saint/SS\" per [[Wikipedia:Naming conventio | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.07762560248374939,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "25",
+      "query": "soviet history of russia",
+      "matches": [
+        {
+          "keyword": "history",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Military_history_of_France | attribute: page.page_title | relation: page",
+          "probability": 0.9487552046775818,
+          "cells_scored": 59
+        },
+        {
+          "keyword": "russia",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: History_of_post-Soviet_Russia | attribute: page.page_title | relation: page",
+          "probability": 0.9513815641403198,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "soviet",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: History_of_post-Soviet_Russia | attribute: page.page_title | relation: page",
+          "probability": 0.9493706822395325,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "history",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {| class=\"toccolours\" border=\"1\" style=\"float: right; clear: right; margin: 0 0  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.7973033785820007,
+          "cells_scored": 4213
+        },
+        {
+          "keyword": "russia",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {| border=\"0\" cellpadding=\"1\" cellspacing=\"2\" style=\"margin: 5px; width: 20%; bo | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.8725942373275757,
+          "cells_scored": 1071
+        },
+        {
+          "keyword": "soviet",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {| border=\"0\" cellpadding=\"1\" cellspacing=\"2\" style=\"margin: 5px; width: 20%; bo | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.8786489963531494,
+          "cells_scored": 710
+        },
+        {
+          "keyword": "history",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: History_of_the_Internet | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7365283370018005,
+          "cells_scored": 48
+        },
+        {
+          "keyword": "russia",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: History_of_post-Soviet_Russia | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7852669358253479,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "soviet",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Military_history_of_the_Soviet_Union | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.825196385383606,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "soviet",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Strategic Defense Initiative */ Soviet and not Russian is the correct termino | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8905619382858276,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "history",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Meteorological history */ c/e | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9156175851821899,
+          "cells_scored": 59
+        },
+        {
+          "keyword": "russia",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: dab Kuma River (Russia) | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.867577075958252,
+          "cells_scored": 4
+        }
+      ]
+    },
+    {
+      "topic_id": "33",
+      "query": "dover cliffs",
+      "matches": [
+        {
+          "keyword": "cliffs",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: White_cliffs_of_Dover | attribute: page.page_title | relation: page",
+          "probability": 0.9477831721305847,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "dover",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: White_cliffs_of_Dover | attribute: page.page_title | relation: page",
+          "probability": 0.9435193538665771,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "cliffs",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{featured article}} The known '''history of the Grand Canyon area''' stretches  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.6720332503318787,
+          "cells_scored": 166
+        },
+        {
+          "keyword": "dover",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Modular arithmetic''' (sometimes called '''modulo arithmetic''', or '''clock  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.4383607506752014,
+          "cells_scored": 293
+        },
+        {
+          "keyword": "cliffs",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: White_cliffs_of_Dover | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6430959701538086,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "dover",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: White_cliffs_of_Dover | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6352443099021912,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "34",
+      "query": "somalia war",
+      "matches": [
+        {
+          "keyword": "somalia",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Somalia | attribute: page.page_title | relation: page",
+          "probability": 0.9451385140419006,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: World_War_I | attribute: page.page_title | relation: page",
+          "probability": 0.9597436785697937,
+          "cells_scored": 42
+        },
+        {
+          "keyword": "somalia",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Military Conflict |conflict=War in Somalia (2006\u2013present) |partof=the  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.5635701417922974,
+          "cells_scored": 117
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Operations Research''' (OR) in the US, and '''Operational Research''' in the  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.7543151378631592,
+          "cells_scored": 2611
+        },
+        {
+          "keyword": "somalia",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Somalia | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7105287909507751,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Eastern_Front_(World_War_II) | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7620465159416199,
+          "cells_scored": 38
+        },
+        {
+          "keyword": "somalia",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: moved [[War in Somalia (2006\u2013present)]] to [[War in Somalia (2006\u20132009)]] | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.7102729678153992,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: +war | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9272337555885315,
+          "cells_scored": 59
+        }
+      ]
+    },
+    {
+      "topic_id": "4",
+      "query": "bohemian rhapsody",
+      "matches": [
+        {
+          "keyword": "bohemian",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Bohemian_Rhapsody | attribute: page.page_title | relation: page",
+          "probability": 0.9834004044532776,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "rhapsody",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Bohemian_Rhapsody | attribute: page.page_title | relation: page",
+          "probability": 0.9833237528800964,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "bohemian",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Single |Name = Bohemian Rhapsody |Cover = Bohemian Rhapsody.png |Capti | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.03140440955758095,
+          "cells_scored": 60
+        },
+        {
+          "keyword": "rhapsody",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{2otheruses|the band|the band's self-titled 1981 album|Duran Duran (1981 album) | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.05767187103629112,
+          "cells_scored": 29
+        },
+        {
+          "keyword": "bohemian",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Bohemian_Rhapsody | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5870762467384338,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "rhapsody",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Bohemian_Rhapsody | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6054127812385559,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "8",
+      "query": "1840",
+      "matches": [
+        {
+          "keyword": "1840",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: <!--An oil portrait on canvas of Matthew Brettingham the Elder holding a drawing | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.029093941673636436,
+          "cells_scored": 267
+        }
+      ]
+    },
+    {
+      "topic_id": "9",
+      "query": "robert falcon scott",
+      "matches": [
+        {
+          "keyword": "falcon",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Robert_Falcon_Scott | attribute: page.page_title | relation: page",
+          "probability": 0.9851115345954895,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "robert",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Robert_Falcon_Scott | attribute: page.page_title | relation: page",
+          "probability": 0.984235405921936,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "scott",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Robert_Falcon_Scott | attribute: page.page_title | relation: page",
+          "probability": 0.9835253953933716,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "falcon",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox_lake |lake_name = Great Salt Lake |image_lake = Great Salt Lake ISS 20 | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.04262707009911537,
+          "cells_scored": 79
+        },
+        {
+          "keyword": "robert",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''[[Exxon Valdez]]'' Oil Spill''', which occurred on [[24 March]] [[1989] | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.2857697904109955,
+          "cells_scored": 1957
+        },
+        {
+          "keyword": "scott",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This article describes cardinal numbers in mathematics. For cardinals in ling | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0858774408698082,
+          "cells_scored": 706
+        },
+        {
+          "keyword": "falcon",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Robert_Falcon_Scott | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5695241689682007,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "robert",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Robert_Falcon_Scott | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.615059494972229,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "scott",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Robert_Falcon_Scott | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6562833189964294,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "falcon",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: Black Falcon | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.5728924870491028,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "robert",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: Robert Fraser | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.601333737373352,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "robert",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: moved [[Robert Oppenheimer]] to [[J. Robert Oppenheimer]] over redirect: That's  | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.11764141172170639,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "falcon",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_user_text",
+          "text": "value: Black Falcon | attribute: revision.rev_user_text | relation: revision",
+          "probability": 0.5980970859527588,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "scott",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: The wire frame+soap technique doesn't always work; Scott Aaronson performed the  | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.4536944031715393,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "12",
+      "query": "1760",
+      "matches": [
+        {
+          "keyword": "1760",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: <!--An oil portrait on canvas of Matthew Brettingham the Elder holding a drawing | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.026660999283194542,
+          "cells_scored": 107
+        },
+        {
+          "keyword": "1760",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: robot Modifying: [[ar:\u0645\u0644\u062d\u0642:1760]] | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.006702720187604427,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "23",
+      "query": "fsa financial services authority",
+      "matches": [
+        {
+          "keyword": "authority",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: <!-- ATTENTION! PLEASE READ BEFORE EDITING. Hi, and welcome to Wikipedia! Please | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.49088039994239807,
+          "cells_scored": 1580
+        },
+        {
+          "keyword": "financial",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: <!-- ATTENTION! PLEASE READ BEFORE EDITING. Hi, and welcome to Wikipedia! Please | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.3314848244190216,
+          "cells_scored": 1025
+        },
+        {
+          "keyword": "fsa",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''Financial Services Authority''' ('''\"FSA\"''') is an independent [[non-dep | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.04267510399222374,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "services",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''[[Exxon Valdez]]'' Oil Spill''', which occurred on [[24 March]] [[1989] | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.3698108494281769,
+          "cells_scored": 1294
+        },
+        {
+          "keyword": "authority",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Financial_Services_Authority | attribute: page.page_title | relation: page",
+          "probability": 0.9835225939750671,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "financial",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Financial_Services_Authority | attribute: page.page_title | relation: page",
+          "probability": 0.985721230506897,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "services",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Financial_Services_Authority | attribute: page.page_title | relation: page",
+          "probability": 0.9837301969528198,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "financial",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Financial_Services_Authority | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7395262122154236,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "services",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Financial_Services_Authority | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7562276124954224,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "authority",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Financial_Services_Authority | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.8300200700759888,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "financial",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Government financial statements */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8428835272789001,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "services",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Emergency Services In Hampshire */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.8097507357597351,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "authority",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: correcting [[Greater London Authority]] / [[London Assembly]] | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.3812307119369507,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "28",
+      "query": "zelda series",
+      "matches": [
+        {
+          "keyword": "series",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Power_series | attribute: page.page_title | relation: page",
+          "probability": 0.9856390357017517,
+          "cells_scored": 12
+        },
+        {
+          "keyword": "zelda",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: The_Legend_of_Zelda_(series) | attribute: page.page_title | relation: page",
+          "probability": 0.9831855297088623,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "series",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{For|the dam near Westerville, Ohio|Hoover Dam (Ohio)}} {{Infobox_Dam |dam_name | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.16082905232906342,
+          "cells_scored": 2601
+        },
+        {
+          "keyword": "zelda",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{for|the enhanced remake for the Nintendo DS|Super Mario 64 DS}} {{Infobox VG | | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.018223688006401062,
+          "cells_scored": 18
+        },
+        {
+          "keyword": "series",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Big_Brother_(TV_series) | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6217500567436218,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "zelda",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: The_Legend_of_Zelda_(series) | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.47963520884513855,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "series",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* New series */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.7479705810546875,
+          "cells_scored": 4
+        }
+      ]
+    },
+    {
+      "topic_id": "30",
+      "query": "george v",
+      "matches": [
+        {
+          "keyword": "george",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: George | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.5910128951072693,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "george",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: George_Porter | attribute: page.page_title | relation: page",
+          "probability": 0.9843471050262451,
+          "cells_scored": 18
+        },
+        {
+          "keyword": "george",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.07633116096258163,
+          "cells_scored": 1836
+        },
+        {
+          "keyword": "george",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: George_Gordon_Byron,_6th_Baron_Byron | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.575657069683075,
+          "cells_scored": 17
+        },
+        {
+          "keyword": "george",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Copies of the Bill of Rights */ George Washington had 14 handwritten copies m | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.4174196124076843,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "36",
+      "query": "soviet casualties world war ii",
+      "matches": [
+        {
+          "keyword": "casualties",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''Mary Rose''''' was an English Tudor [[carrack]] warship and one of the  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.028624193742871284,
+          "cells_scored": 263
+        },
+        {
+          "keyword": "ii",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.07081365585327148,
+          "cells_scored": 2505
+        },
+        {
+          "keyword": "soviet",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''Summer [[Olympic Games]]''' or the '''Games of the Olympiad''' are an [[i | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.031995370984077454,
+          "cells_scored": 710
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.08299986273050308,
+          "cells_scored": 2611
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0764508843421936,
+          "cells_scored": 4038
+        },
+        {
+          "keyword": "ii",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: Giano II | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.47327184677124023,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "ii",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: H_II_region | attribute: page.page_title | relation: page",
+          "probability": 0.9737493395805359,
+          "cells_scored": 27
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Polish-Soviet_War | attribute: page.page_title | relation: page",
+          "probability": 0.976931631565094,
+          "cells_scored": 42
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: FIFA_World_Cup | attribute: page.page_title | relation: page",
+          "probability": 0.9771149158477783,
+          "cells_scored": 18
+        },
+        {
+          "keyword": "soviet",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Polish-Soviet_War | attribute: page.page_title | relation: page",
+          "probability": 0.9745252132415771,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "soviet",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: History_of_post-Soviet_Russia | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.16956757009029388,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: World_Heritage_Site | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.3753474950790405,
+          "cells_scored": 18
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: World_War_II | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.17187966406345367,
+          "cells_scored": 38
+        },
+        {
+          "keyword": "ii",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: F-35_Lightning_II | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.3235303461551666,
+          "cells_scored": 27
+        },
+        {
+          "keyword": "soviet",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Strategic Defense Initiative */ Soviet and not Russian is the correct termino | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.08855931460857391,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: world heritage | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.7087502479553223,
+          "cells_scored": 21
+        },
+        {
+          "keyword": "war",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: +war | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.6258648037910461,
+          "cells_scored": 59
+        },
+        {
+          "keyword": "ii",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_user_text",
+          "text": "value: VoABot II | attribute: revision.rev_user_text | relation: revision",
+          "probability": 0.4923383295536041,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "45",
+      "query": "smallpox vaccination",
+      "matches": [
+        {
+          "keyword": "smallpox",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''For the former North American fur-trading district, see [[New Caledonia (Cana | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.06684710085391998,
+          "cells_scored": 97
+        },
+        {
+          "keyword": "vaccination",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''MMR vaccine''' is a mixture of live [[attenuated virus]]es, administered  | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.05422964692115784,
+          "cells_scored": 58
+        },
+        {
+          "keyword": "vaccination",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Vaccination | attribute: page.page_title | relation: page",
+          "probability": 0.9825742840766907,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "smallpox",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Smallpox | attribute: page.page_title | relation: page",
+          "probability": 0.9839972257614136,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "smallpox",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Smallpox | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6173099875450134,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "vaccination",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Vaccination | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.4947027862071991,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "smallpox",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Smallpox epidemic of 1837\u201338 */ clarify sp mistake and source | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.6380095481872559,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "49",
+      "query": "england liverpool",
+      "matches": [
+        {
+          "keyword": "england",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.10834766179323196,
+          "cells_scored": 1996
+        },
+        {
+          "keyword": "liverpool",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox Football biography | playername = Wayne Rooney | image = [[Image:Wayne | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.10611718893051147,
+          "cells_scored": 215
+        },
+        {
+          "keyword": "liverpool",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Liverpool_and_Manchester_Railway | attribute: page.page_title | relation: page",
+          "probability": 0.9792084097862244,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "england",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: England_national_rugby_union_team | attribute: page.page_title | relation: page",
+          "probability": 0.9810389280319214,
+          "cells_scored": 43
+        },
+        {
+          "keyword": "england",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: History_of_England | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6031641364097595,
+          "cells_scored": 42
+        },
+        {
+          "keyword": "liverpool",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Liverpool | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5967234969139099,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "england",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Return to England */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.7893247008323669,
+          "cells_scored": 12
+        },
+        {
+          "keyword": "liverpool",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Liverpool */ cleanec up some inaccuracies | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.5154248476028442,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "1",
+      "query": "microscope",
+      "matches": [
+        {
+          "keyword": "microscope",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Optical_microscope | attribute: page.page_title | relation: page",
+          "probability": 0.990134060382843,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "microscope",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Binocular telescopes''', or '''binoculars''', (also known as field glasses) a | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.017932025715708733,
+          "cells_scored": 113
+        },
+        {
+          "keyword": "microscope",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Optical_microscope | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.570626437664032,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "5",
+      "query": "1755 lisbon earthquake",
+      "matches": [
+        {
+          "keyword": "1755",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: 1755_Lisbon_earthquake | attribute: page.page_title | relation: page",
+          "probability": 0.9895016551017761,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "earthquake",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: 1755_Lisbon_earthquake | attribute: page.page_title | relation: page",
+          "probability": 0.9899997115135193,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "lisbon",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: 1755_Lisbon_earthquake | attribute: page.page_title | relation: page",
+          "probability": 0.9899047017097473,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "1755",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This is about the first and better known artist \"Canaletto\"; for his pupil, s | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.011464591138064861,
+          "cells_scored": 74
+        },
+        {
+          "keyword": "earthquake",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{for|the August 30, 2008 earthquake in southern Sichuan|2008 Panzhihua earthqua | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.05124082416296005,
+          "cells_scored": 335
+        },
+        {
+          "keyword": "lisbon",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{Infobox ATP Tennis Tournament | Name = Tennis Masters Cup | Current = | Logo = | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.005983420182019472,
+          "cells_scored": 122
+        },
+        {
+          "keyword": "1755",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: 1755 | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5848329067230225,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "earthquake",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: 1755_Lisbon_earthquake | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6150714159011841,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "lisbon",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: 1755_Lisbon_earthquake | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5822269320487976,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "1755",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: robot Adding: [[ar:\u0645\u0644\u062d\u0642:1755]] | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.003654816187918186,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "earthquake",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: robot Adding: [[simple:2005 Pakistan earthquake]] | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.013603970408439636,
+          "cells_scored": 3
+        }
+      ]
+    },
+    {
+      "topic_id": "14",
+      "query": "international english",
+      "matches": [
+        {
+          "keyword": "english",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: The_English_Patient | attribute: page.page_title | relation: page",
+          "probability": 0.9892178773880005,
+          "cells_scored": 14
+        },
+        {
+          "keyword": "international",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Amnesty_International | attribute: page.page_title | relation: page",
+          "probability": 0.9902390241622925,
+          "cells_scored": 12
+        },
+        {
+          "keyword": "english",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.3453349173069,
+          "cells_scored": 3268
+        },
+        {
+          "keyword": "international",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Water polo ''' is a team water game. A team consists of six field players and | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.06260102987289429,
+          "cells_scored": 2889
+        },
+        {
+          "keyword": "english",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: International_English | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7115591764450073,
+          "cells_scored": 13
+        },
+        {
+          "keyword": "international",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: International_English | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6961303949356079,
+          "cells_scored": 11
+        },
+        {
+          "keyword": "international",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* International */ | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9274962544441223,
+          "cells_scored": 11
+        },
+        {
+          "keyword": "english",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: minor english usage | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9027121663093567,
+          "cells_scored": 19
+        }
+      ]
+    },
+    {
+      "topic_id": "15",
+      "query": "swan",
+      "matches": [
+        {
+          "keyword": "swan",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Swan | attribute: page.page_title | relation: page",
+          "probability": 0.9903736114501953,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "swan",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''Peterborough Chronicle''''' (also called the '''''Laud Manuscript''''') | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.01896737702190876,
+          "cells_scored": 114
+        },
+        {
+          "keyword": "swan",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Swan | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6110080480575562,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "17",
+      "query": "amazon basin brazil",
+      "matches": [
+        {
+          "keyword": "amazon",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{future power plant}} {{Infobox Dam |dam_name=Three Gorges Dam |image=Dreischlu | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.15852299332618713,
+          "cells_scored": 255
+        },
+        {
+          "keyword": "basin",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{For|the dam near Westerville, Ohio|Hoover Dam (Ohio)}} {{Infobox_Dam |dam_name | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.693796694278717,
+          "cells_scored": 475
+        },
+        {
+          "keyword": "brazil",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {{merge|List of rivers by average discharge|Talk:List of rivers by length#Merger | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.1148165687918663,
+          "cells_scored": 554
+        },
+        {
+          "keyword": "brazil",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Brazil | attribute: page.page_title | relation: page",
+          "probability": 0.9881198406219482,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "amazon",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Amazon_Basin | attribute: page.page_title | relation: page",
+          "probability": 0.9895240664482117,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "basin",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Amazon_Basin | attribute: page.page_title | relation: page",
+          "probability": 0.9895273447036743,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "amazon",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Amazon_Basin | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6290875673294067,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "basin",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Amazon_Basin | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5978478193283081,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "brazil",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Brazil | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5119984149932861,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "amazon",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: Compact Amazon URL; sp: Orded\u2192Ordered | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.7572947144508362,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "38",
+      "query": "irrational number",
+      "matches": [
+        {
+          "keyword": "irrational",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Irrational_number | attribute: page.page_title | relation: page",
+          "probability": 0.9884677529335022,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "number",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Automatic_number_plate_recognition | attribute: page.page_title | relation: page",
+          "probability": 0.9882628321647644,
+          "cells_scored": 15
+        },
+        {
+          "keyword": "irrational",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''On-Line Encyclopedia of Integer Sequences''' ('''OEIS'''), also cited sim | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.016946928575634956,
+          "cells_scored": 82
+        },
+        {
+          "keyword": "number",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.1460275948047638,
+          "cells_scored": 3786
+        },
+        {
+          "keyword": "irrational",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Irrational_number | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6205641031265259,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "number",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Number | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.7765074372291565,
+          "cells_scored": 15
+        },
+        {
+          "keyword": "number",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: Changed number of episodes | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9514226913452148,
+          "cells_scored": 9
+        }
+      ]
+    },
+    {
+      "topic_id": "40",
+      "query": "spanish flu",
+      "matches": [
+        {
+          "keyword": "flu",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: {| class=\"toccolours\" style=\"float:right; margin: 0 0 1em 1em; width:222px; text | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.013722660951316357,
+          "cells_scored": 57
+        },
+        {
+          "keyword": "spanish",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.1775321066379547,
+          "cells_scored": 1060
+        },
+        {
+          "keyword": "spanish",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Spanish_Armada | attribute: page.page_title | relation: page",
+          "probability": 0.9895285964012146,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "spanish",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Spanish_language | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.5602788925170898,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "spanish",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: rv POV edit. As explained in the text Puerto Argentino does not have universal S | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.3839205205440521,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "41",
+      "query": "exxon valdez oil spill",
+      "matches": [
+        {
+          "keyword": "exxon",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Exxon_Valdez_oil_spill | attribute: page.page_title | relation: page",
+          "probability": 0.9908505082130432,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "oil",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Exxon_Valdez_oil_spill | attribute: page.page_title | relation: page",
+          "probability": 0.9913802742958069,
+          "cells_scored": 12
+        },
+        {
+          "keyword": "spill",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Exxon_Valdez_oil_spill | attribute: page.page_title | relation: page",
+          "probability": 0.9919047355651855,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "valdez",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Exxon_Valdez_oil_spill | attribute: page.page_title | relation: page",
+          "probability": 0.9909234642982483,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "exxon",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''[[Exxon Valdez]]'' Oil Spill''', which occurred on [[24 March]] [[1989] | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.054581739008426666,
+          "cells_scored": 25
+        },
+        {
+          "keyword": "oil",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: A '''petroleum reservoir''' or an '''[[Crude oil|oil]] and [[Natural gas|gas]] r | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.33493250608444214,
+          "cells_scored": 982
+        },
+        {
+          "keyword": "spill",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''[[Exxon Valdez]]'' Oil Spill''', which occurred on [[24 March]] [[1989] | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.16220836341381073,
+          "cells_scored": 58
+        },
+        {
+          "keyword": "valdez",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''[[Exxon Valdez]]'' Oil Spill''', which occurred on [[24 March]] [[1989] | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.0477319173514843,
+          "cells_scored": 19
+        },
+        {
+          "keyword": "exxon",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Exxon_Valdez_oil_spill | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6293109059333801,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "oil",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Exxon_Valdez_oil_spill | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6499066948890686,
+          "cells_scored": 11
+        },
+        {
+          "keyword": "spill",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Exxon_Valdez_oil_spill | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6750494837760925,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "valdez",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Exxon_Valdez_oil_spill | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6120694279670715,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "oil",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: Littleolive oil | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.6779217720031738,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "oil",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: Added [[Illipe oil]] | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.034900274127721786,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "42",
+      "query": "einstein special relativity",
+      "matches": [
+        {
+          "keyword": "einstein",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Mathematical physics''' is the scientific discipline concerned with the inter | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.013114573433995247,
+          "cells_scored": 176
+        },
+        {
+          "keyword": "relativity",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Mathematical physics''' is the scientific discipline concerned with the inter | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.013317902572453022,
+          "cells_scored": 137
+        },
+        {
+          "keyword": "special",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: Modernist poetry is a mode of writing that is characterized by two main features | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.06492536514997482,
+          "cells_scored": 2107
+        },
+        {
+          "keyword": "special",
+          "role": "value",
+          "relation": "mwuser",
+          "attribute": "user_name",
+          "text": "value: Special-T | attribute: mwuser.user_name | relation: mwuser",
+          "probability": 0.700270414352417,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "relativity",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Introduction_to_special_relativity | attribute: page.page_title | relation: page",
+          "probability": 0.9892287254333496,
+          "cells_scored": 5
+        },
+        {
+          "keyword": "special",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Introduction_to_special_relativity | attribute: page.page_title | relation: page",
+          "probability": 0.9889816045761108,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "einstein",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Albert_Einstein | attribute: page.page_title | relation: page",
+          "probability": 0.9879967570304871,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "einstein",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Albert_Einstein | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.2919735610485077,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "relativity",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Introduction_to_special_relativity | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.4282911419868469,
+          "cells_scored": 5
+        },
+        {
+          "keyword": "special",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Introduction_to_special_relativity | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.42833250761032104,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "special",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* Main Impressionists */ Revert very sneaky vandalism in revision 292758028 (27 | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.039841629564762115,
+          "cells_scored": 949
+        }
+      ]
+    },
+    {
+      "topic_id": "43",
+      "query": "pride and prejudice author",
+      "matches": [
+        {
+          "keyword": "author",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: The '''''Peterborough Chronicle''''' (also called the '''''Laud Manuscript''''') | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.07737725228071213,
+          "cells_scored": 2944
+        },
+        {
+          "keyword": "prejudice",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: '''Multiculturalism''' is the idea or belief that modern societies should embrac | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.01342153362929821,
+          "cells_scored": 104
+        },
+        {
+          "keyword": "pride",
+          "role": "value",
+          "relation": "pagecontent",
+          "attribute": "old_text",
+          "text": "value: :''This article is about the Roman province called Britannia. For other uses, se | attribute: pagecontent.old_text | relation: pagecontent",
+          "probability": 0.010414421558380127,
+          "cells_scored": 247
+        },
+        {
+          "keyword": "prejudice",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Pride_and_Prejudice | attribute: page.page_title | relation: page",
+          "probability": 0.9904642105102539,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "pride",
+          "role": "value",
+          "relation": "page",
+          "attribute": "page_title",
+          "text": "value: Pride_and_Prejudice | attribute: page.page_title | relation: page",
+          "probability": 0.9904261231422424,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "author",
+          "role": "value",
+          "relation": "revision",
+          "attribute": "rev_comment",
+          "text": "value: /* External links */ Article was deleted by the author. No need for link anymore | attribute: revision.rev_comment | relation: revision",
+          "probability": 0.9522691965103149,
+          "cells_scored": 9
+        },
+        {
+          "keyword": "pride",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Pride_and_Prejudice | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6471870541572571,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "prejudice",
+          "role": "value",
+          "relation": "pagelinks",
+          "attribute": "pl_title",
+          "text": "value: Pride_and_Prejudice | attribute: pagelinks.pl_title | relation: pagelinks",
+          "probability": 0.6654872894287109,
+          "cells_scored": 1
+        }
+      ]
+    }
+  ]
+}

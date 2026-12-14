@@ -1,0 +1,77 @@
+{
+  "best_metric": 0.169811320754717,
+  "best_step": 228,
+  "global_step": 228,
+  "log_history": [
+    {
+      "loss": 0.5896623229980469,
+      "grad_norm": 3.1681764125823975,
+      "learning_rate": 1.737864077669903e-05,
+      "epoch": 0.6578947368421053,
+      "step": 50
+    },
+    {
+      "eval_loss": 1.6306369304656982,
+      "eval_f1": 0.13541666666666666,
+      "eval_precision": 0.10655737704918032,
+      "eval_recall": 0.18571428571428572,
+      "eval_runtime": 38.9514,
+      "eval_samples_per_second": 310.926,
+      "eval_steps_per_second": 19.434,
+      "epoch": 1.0,
+      "step": 76
+    },
+    {
+      "loss": 0.4163084030151367,
+      "grad_norm": 5.179576873779297,
+      "learning_rate": 1.2524271844660197e-05,
+      "epoch": 1.3157894736842106,
+      "step": 100
+    },
+    {
+      "loss": 0.3803737640380859,
+      "grad_norm": 3.771101951599121,
+      "learning_rate": 7.66990291262136e-06,
+      "epoch": 1.973684210526316,
+      "step": 150
+    },
+    {
+      "eval_loss": 0.9901763796806335,
+      "eval_f1": 0.13541666666666666,
+      "eval_precision": 0.10655737704918032,
+      "eval_recall": 0.18571428571428572,
+      "eval_runtime": 37.4254,
+      "eval_samples_per_second": 323.604,
+      "eval_steps_per_second": 20.227,
+      "epoch": 2.0,
+      "step": 152
+    },
+    {
+      "loss": 0.36601890563964845,
+      "grad_norm": 5.383756637573242,
+      "learning_rate": 2.8155339805825245e-06,
+      "epoch": 2.6315789473684212,
+      "step": 200
+    },
+    {
+      "eval_loss": 0.9241065382957458,
+      "eval_f1": 0.169811320754717,
+      "eval_precision": 0.10887096774193548,
+      "eval_recall": 0.38571428571428573,
+      "eval_runtime": 36.3529,
+      "eval_samples_per_second": 333.151,
+      "eval_steps_per_second": 20.824,
+      "epoch": 3.0,
+      "step": 228
+    },
+    {
+      "train_runtime": 170.9653,
+      "train_samples_per_second": 21.32,
+      "train_steps_per_second": 1.334,
+      "total_flos": 0.0,
+      "train_loss": 0.4264681883025588,
+      "epoch": 3.0,
+      "step": 228
+    }
+  ]
+}

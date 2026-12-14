@@ -1,0 +1,10 @@
+mondial | pooled | folds 1/5 | fine-tuned | precision 0.437 | recall 0.827 | f1 0.571 | scoring 56.1 ms | ranker results
+mondial | pooled | folds 1/5 | pre-trained | precision 0.269 | recall 0.880 | f1 0.413 | scoring 66.3 ms | ranker results
+mondial | pooled | folds 2/5 | fine-tuned | precision 0.364 | recall 0.804 | f1 0.501 | scoring 62.0 ms | ranker results
+mondial | pooled | folds 2/5 | pre-trained | precision 0.243 | recall 0.741 | f1 0.366 | scoring 75.0 ms | ranker results
+mondial | pooled | folds 3/5 | fine-tuned | precision 0.383 | recall 0.694 | f1 0.493 | scoring 57.0 ms | ranker results
+mondial | pooled | folds 3/5 | pre-trained | precision 0.237 | recall 0.726 | f1 0.357 | scoring 69.5 ms | ranker results
+mondial | pooled | folds 4/5 | fine-tuned | precision 0.417 | recall 0.746 | f1 0.535 | scoring 57.2 ms | ranker results
+mondial | pooled | folds 4/5 | pre-trained | precision 0.256 | recall 0.750 | f1 0.382 | scoring 69.9 ms | ranker results
+mondial | pooled | folds 5/5 | fine-tuned | precision 0.450 | recall 0.781 | f1 0.571 | scoring 55.8 ms | ranker results
+mondial | pooled | folds 5/5 | pre-trained | precision 0.257 | recall 0.667 | f1 0.371 | scoring 68.2 ms | ranker results

@@ -1,0 +1,19 @@
+wikipedia | fold 4 of 5 | train | device mps | seed 42 | train pairs 2962 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-4-content-only
+wikipedia | fold 4 of 5 | variant content-only | train pairs before filters 4177 | synthetic queries removed 1
+wikipedia | fold 4 of 5 | step 50/558 | epoch 0.27 | loss 0.4782
+wikipedia | fold 4 of 5 | step 100/558 | epoch 0.54 | loss 0.2857
+wikipedia | fold 4 of 5 | step 150/558 | epoch 0.81 | loss 0.1842
+wikipedia | fold 4 of 5 | epoch 1 | validation precision 0.177 | recall 0.614 | f1 0.275 | best
+wikipedia | fold 4 of 5 | step 200/558 | epoch 1.08 | loss 0.1950
+wikipedia | fold 4 of 5 | step 250/558 | epoch 1.34 | loss 0.1805
+wikipedia | fold 4 of 5 | step 300/558 | epoch 1.61 | loss 0.1899
+wikipedia | fold 4 of 5 | step 350/558 | epoch 1.88 | loss 0.1217
+wikipedia | fold 4 of 5 | epoch 2 | validation precision 0.238 | recall 0.414 | f1 0.302 | best
+wikipedia | fold 4 of 5 | step 400/558 | epoch 2.15 | loss 0.1284
+wikipedia | fold 4 of 5 | step 450/558 | epoch 2.42 | loss 0.1304
+wikipedia | fold 4 of 5 | step 500/558 | epoch 2.69 | loss 0.1143
+wikipedia | fold 4 of 5 | step 550/558 | epoch 2.96 | loss 0.1473
+wikipedia | fold 4 of 5 | epoch 3 | validation precision 0.238 | recall 0.414 | f1 0.302
+wikipedia | fold 4 of 5 | saved | best validation f1 0.302 | step 372 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-4-content-only | elapsed 218s
+wikipedia | fold 4 of 5 | evaluate | fine-tuned | threshold 0.986 | test topics 10 | precision 0.363 | recall 0.258 | f1 0.301 | scoring 6037.3 ms
+wikipedia | fold 4 of 5 | evaluate | pre-trained | threshold 0.800 | test topics 10 | precision 0.020 | recall 0.503 | f1 0.039 | scoring 6615.3 ms

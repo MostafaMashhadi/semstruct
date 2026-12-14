@@ -32,6 +32,7 @@ def main(argv: list[str] | None = None) -> None:
     train.add_argument("--batch-size", type=int, default=None)
     train.add_argument("--limit-pairs", type=int, default=None)
     train.add_argument("--fold", default="all", help="Fold 0-4, or all")
+    _add_variant(train)
     train.add_argument(
         "--overfit-check",
         action="store_true",
@@ -43,6 +44,7 @@ def main(argv: list[str] | None = None) -> None:
     evaluate.add_argument("--config", default=None)
     evaluate.add_argument("--batch-size", type=int, default=None)
     evaluate.add_argument("--fold", default="all", help="Fold 0-4, or all")
+    _add_variant(evaluate)
 
     cns = subparsers.add_parser("cns", help="Generate primary candidate networks for the Coffman topics")
     _add_dataset(cns)
@@ -53,6 +55,7 @@ def main(argv: list[str] | None = None) -> None:
     icn.add_argument("--k", type=int, default=1000, help="Stop after k distinct answers.")
     icn.add_argument("--order", choices=("semantic", "size"), default="semantic", help="Network ordering: semantic uses model score, size uses smallest first.")
     icn.add_argument("--tag", default="", help="Suffix for the output folder, for repeated runs.")
+    _add_variant(icn)
 
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -82,6 +85,7 @@ def main(argv: list[str] | None = None) -> None:
                 batch_size=args.batch_size,
                 limit_pairs=args.limit_pairs,
                 fold=_parse_fold(args.fold),
+                variant=args.variant,
             )
         return
     if args.command == "evaluate":
@@ -89,7 +93,9 @@ def main(argv: list[str] | None = None) -> None:
 
         for dataset in datasets:
             config = load_config(dataset, args.config)
-            evaluate_dataset(dataset, config, batch_size=args.batch_size, fold=_parse_fold(args.fold))
+            evaluate_dataset(
+                dataset, config, batch_size=args.batch_size, fold=_parse_fold(args.fold), variant=args.variant
+            )
         return
     if args.command == "cns":
         from semstruct.networks.primary import generate_dataset
@@ -101,13 +107,22 @@ def main(argv: list[str] | None = None) -> None:
         from semstruct.networks.icn import evaluate_dataset
 
         for dataset in datasets:
-            evaluate_dataset(dataset, k=args.k, order=args.order, tag=args.tag)
+            evaluate_dataset(dataset, k=args.k, order=args.order, tag=args.tag, variant=args.variant)
         return
     raise SystemExit(f"Unknown command {args.command}")
 
 
 def _add_dataset(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--dataset", required=True, choices=["mondial", "imdb", "wikipedia", "all"])
+
+
+def _add_variant(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument(
+        "--variant",
+        default="full",
+        choices=["full", "schema-only", "content-only"],
+        help="Ablation run. schema-only trains on relation and attribute pairs, content-only on value pairs.",
+    )
 
 
 def _parse_fold(value: str) -> int | str:

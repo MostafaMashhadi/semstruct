@@ -1,0 +1,8220 @@
+{
+  "dataset": "mondial",
+  "order": "semantic",
+  "topics": [
+    {
+      "topic_id": "6",
+      "query": "alexandria",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00006-1",
+          "size": 1,
+          "rows": 3,
+          "new_answers": 3,
+          "answers": 3
+        },
+        {
+          "position": 2,
+          "network_id": "t00006-2",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 4
+        },
+        {
+          "position": 3,
+          "network_id": "t00006-3",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 5
+        }
+      ]
+    },
+    {
+      "topic_id": "16",
+      "query": "arab cooperation council",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00016-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00016-5",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 3,
+          "network_id": "t00016-6",
+          "size": 4,
+          "rows": 24,
+          "new_answers": 8,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "26",
+      "query": "cameroon economy",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00026-1",
+          "size": 2,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00026-2",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "31",
+      "query": "spain galician",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00031-2",
+          "size": 2,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00031-1",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00031-4",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00031-3",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "32",
+      "query": "uzbekistan eastern orthodox",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00032-1",
+          "size": 2,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00032-7",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00032-8",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00032-3",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 5,
+          "network_id": "t00032-5",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 6,
+          "network_id": "t00032-6",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 7,
+          "network_id": "t00032-2",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 8,
+          "network_id": "t00032-4",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 9,
+          "network_id": "t00032-9",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "39",
+      "query": "czech republic cote divoire organization",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00039-724",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00039-725",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00039-234",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00039-235",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00039-236",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00039-237",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00039-782",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 8,
+          "network_id": "t00039-780",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 9,
+          "network_id": "t00039-781",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 10,
+          "network_id": "t00039-783",
+          "size": 5,
+          "rows": 26,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "44",
+      "query": "vanuatu afghanistan",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00044-36",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00044-37",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00044-38",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00044-39",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00044-40",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00044-41",
+          "size": 5,
+          "rows": 22,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "46",
+      "query": "hutu africa",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00046-10",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00046-9",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00046-5",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00046-3",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 5,
+          "network_id": "t00046-6",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 6,
+          "network_id": "t00046-2",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 7,
+          "network_id": "t00046-4",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        },
+        {
+          "position": 8,
+          "network_id": "t00046-7",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 9,
+          "network_id": "t00046-8",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 10,
+          "network_id": "t00046-1",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 11,
+          "network_id": "t00046-11",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        }
+      ]
+    },
+    {
+      "topic_id": "47",
+      "query": "serb europe",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00047-3",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00047-4",
+          "size": 4,
+          "rows": 18,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "50",
+      "query": "egypt nile",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00050-7",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00050-8",
+          "size": 4,
+          "rows": 5,
+          "new_answers": 5,
+          "answers": 5
+        },
+        {
+          "position": 3,
+          "network_id": "t00050-10",
+          "size": 5,
+          "rows": 8,
+          "new_answers": 5,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "11",
+      "query": "Lake Kariba",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00011-3",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00011-4",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00011-10",
+          "size": 2,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 3
+        },
+        {
+          "position": 4,
+          "network_id": "t00011-28",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 5,
+          "network_id": "t00011-11",
+          "size": 2,
+          "rows": 2,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 6,
+          "network_id": "t00011-13",
+          "size": 2,
+          "rows": 2,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 7,
+          "network_id": "t00011-8",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 8,
+          "network_id": "t00011-7",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 9,
+          "network_id": "t00011-9",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 10,
+          "network_id": "t00011-19",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 11,
+          "network_id": "t00011-18",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 12,
+          "network_id": "t00011-20",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 13,
+          "network_id": "t00011-21",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 14,
+          "network_id": "t00011-2",
+          "size": 1,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 5
+        },
+        {
+          "position": 15,
+          "network_id": "t00011-30",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 16,
+          "network_id": "t00011-29",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 17,
+          "network_id": "t00011-31",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 18,
+          "network_id": "t00011-32",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 19,
+          "network_id": "t00011-33",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 20,
+          "network_id": "t00011-6",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 21,
+          "network_id": "t00011-5",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 22,
+          "network_id": "t00011-22",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 23,
+          "network_id": "t00011-34",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 24,
+          "network_id": "t00011-12",
+          "size": 2,
+          "rows": 2,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 25,
+          "network_id": "t00011-27",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 26,
+          "network_id": "t00011-24",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 5
+        },
+        {
+          "position": 27,
+          "network_id": "t00011-23",
+          "size": 4,
+          "rows": 3,
+          "new_answers": 3,
+          "answers": 8
+        },
+        {
+          "position": 28,
+          "network_id": "t00011-25",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 8
+        },
+        {
+          "position": 29,
+          "network_id": "t00011-26",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 8
+        },
+        {
+          "position": 30,
+          "network_id": "t00011-1",
+          "size": 1,
+          "rows": 2,
+          "new_answers": 0,
+          "answers": 8
+        },
+        {
+          "position": 31,
+          "network_id": "t00011-15",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 8
+        },
+        {
+          "position": 32,
+          "network_id": "t00011-14",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 8
+        },
+        {
+          "position": 33,
+          "network_id": "t00011-16",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 8
+        },
+        {
+          "position": 34,
+          "network_id": "t00011-17",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 8
+        }
+      ]
+    },
+    {
+      "topic_id": "18",
+      "query": "islamic conference",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00018-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "19",
+      "query": "30 group",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00019-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00019-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "22",
+      "query": "mongolia china",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00022-48",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00022-49",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00022-50",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00022-51",
+          "size": 5,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 5,
+          "network_id": "t00022-52",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 6,
+          "network_id": "t00022-53",
+          "size": 5,
+          "rows": 29,
+          "new_answers": 8,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "24",
+      "query": "kuwait saudi arabia",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00024-264",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00024-265",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00024-266",
+          "size": 5,
+          "rows": 12,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "27",
+      "query": "nigeria gdp",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": []
+    },
+    {
+      "topic_id": "29",
+      "query": "kiribati politics",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00029-2",
+          "size": 2,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00029-1",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 3,
+          "network_id": "t00029-3",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        },
+        {
+          "position": 4,
+          "network_id": "t00029-6",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 4
+        },
+        {
+          "position": 5,
+          "network_id": "t00029-4",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 5
+        },
+        {
+          "position": 6,
+          "network_id": "t00029-5",
+          "size": 5,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 6
+        }
+      ]
+    },
+    {
+      "topic_id": "35",
+      "query": "slovakia german",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00035-4",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00035-7",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00035-3",
+          "size": 2,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00035-2",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 5,
+          "network_id": "t00035-5",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 6,
+          "network_id": "t00035-8",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 7,
+          "network_id": "t00035-1",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        },
+        {
+          "position": 8,
+          "network_id": "t00035-6",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 4
+        }
+      ]
+    },
+    {
+      "topic_id": "37",
+      "query": "saint kitts cambodia",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00037-373",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00037-399",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00037-400",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00037-401",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00037-402",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00037-403",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00037-404",
+          "size": 5,
+          "rows": 15,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "48",
+      "query": "uzbek asia",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00048-7",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00048-8",
+          "size": 4,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 2
+        },
+        {
+          "position": 3,
+          "network_id": "t00048-5",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 4,
+          "network_id": "t00048-6",
+          "size": 4,
+          "rows": 6,
+          "new_answers": 6,
+          "answers": 8
+        },
+        {
+          "position": 5,
+          "network_id": "t00048-4",
+          "size": 3,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "2",
+      "query": "netherlands",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00002-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "3",
+      "query": "georgia",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00003-8",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00003-2",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 3,
+          "network_id": "t00003-3",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        },
+        {
+          "position": 4,
+          "network_id": "t00003-4",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 4
+        },
+        {
+          "position": 5,
+          "network_id": "t00003-1",
+          "size": 1,
+          "rows": 5,
+          "new_answers": 5,
+          "answers": 9
+        },
+        {
+          "position": 6,
+          "network_id": "t00003-6",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "7",
+      "query": "sonsonate",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00007-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "10",
+      "query": "city granada",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00010-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00010-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00010-7",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00010-6",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 5,
+          "network_id": "t00010-4",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 6,
+          "network_id": "t00010-3",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 7,
+          "network_id": "t00010-5",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "13",
+      "query": "Arabian Sea",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00013-45",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00013-46",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00013-47",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00013-35",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 5,
+          "network_id": "t00013-36",
+          "size": 5,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 6,
+          "network_id": "t00013-22",
+          "size": 5,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        },
+        {
+          "position": 7,
+          "network_id": "t00013-19",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 8,
+          "network_id": "t00013-75",
+          "size": 2,
+          "rows": 4,
+          "new_answers": 4,
+          "answers": 7
+        },
+        {
+          "position": 9,
+          "network_id": "t00013-63",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 7
+        },
+        {
+          "position": 10,
+          "network_id": "t00013-62",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 7
+        },
+        {
+          "position": 11,
+          "network_id": "t00013-64",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 7
+        },
+        {
+          "position": 12,
+          "network_id": "t00013-25",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 8
+        },
+        {
+          "position": 13,
+          "network_id": "t00013-16",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 9
+        },
+        {
+          "position": 14,
+          "network_id": "t00013-2",
+          "size": 1,
+          "rows": 4,
+          "new_answers": 1,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "20",
+      "query": "caribbean economic",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00020-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00020-3",
+          "size": 4,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 3,
+          "network_id": "t00020-2",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 4,
+          "network_id": "t00020-4",
+          "size": 5,
+          "rows": 121,
+          "new_answers": 8,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "21",
+      "query": "slovakia hungary",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00021-5",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00021-6",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00021-7",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00021-10",
+          "size": 5,
+          "rows": 42,
+          "new_answers": 9,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "25",
+      "query": "lebanon syria",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00025-1",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00025-8",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00025-56",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00025-57",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 5,
+          "network_id": "t00025-58",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 6,
+          "network_id": "t00025-59",
+          "size": 5,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 7,
+          "network_id": "t00025-60",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 8,
+          "network_id": "t00025-61",
+          "size": 5,
+          "rows": 37,
+          "new_answers": 8,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "33",
+      "query": "haiti religion",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00033-2",
+          "size": 2,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 2
+        },
+        {
+          "position": 2,
+          "network_id": "t00033-6",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 3,
+          "network_id": "t00033-7",
+          "size": 4,
+          "rows": 78,
+          "new_answers": 8,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "34",
+      "query": "suriname ethnic_group",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": []
+    },
+    {
+      "topic_id": "4",
+      "query": "country china",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00004-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00004-54",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00004-4",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00004-56",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 5,
+          "network_id": "t00004-57",
+          "size": 4,
+          "rows": 13,
+          "new_answers": 9,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "8",
+      "query": "xiaogan",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00008-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "9",
+      "query": "city glendale",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00009-1",
+          "size": 1,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 2
+        },
+        {
+          "position": 2,
+          "network_id": "t00009-7",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 3,
+          "network_id": "t00009-6",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 4,
+          "network_id": "t00009-4",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 5,
+          "network_id": "t00009-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 6,
+          "network_id": "t00009-3",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 7,
+          "network_id": "t00009-5",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "12",
+      "query": "Niger",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00012-5",
+          "size": 1,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 2
+        },
+        {
+          "position": 2,
+          "network_id": "t00012-2",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        },
+        {
+          "position": 3,
+          "network_id": "t00012-3",
+          "size": 1,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 5
+        },
+        {
+          "position": 4,
+          "network_id": "t00012-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 6
+        },
+        {
+          "position": 5,
+          "network_id": "t00012-4",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 7
+        },
+        {
+          "position": 6,
+          "network_id": "t00012-6",
+          "size": 1,
+          "rows": 4,
+          "new_answers": 3,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "23",
+      "query": "niger algeria",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00023-135",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00023-136",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00023-26",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00023-25",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00023-8",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00023-47",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00023-46",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 8,
+          "network_id": "t00023-127",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 9,
+          "network_id": "t00023-128",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 10,
+          "network_id": "t00023-129",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 11,
+          "network_id": "t00023-130",
+          "size": 5,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 12,
+          "network_id": "t00023-131",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 13,
+          "network_id": "t00023-132",
+          "size": 5,
+          "rows": 32,
+          "new_answers": 8,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "28",
+      "query": "mongolia republic",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00028-56",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00028-74",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 3,
+          "network_id": "t00028-75",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 4,
+          "network_id": "t00028-76",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 5,
+          "network_id": "t00028-77",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 6,
+          "network_id": "t00028-78",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 7,
+          "network_id": "t00028-79",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 8,
+          "network_id": "t00028-80",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 9,
+          "network_id": "t00028-81",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 10,
+          "network_id": "t00028-82",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 11,
+          "network_id": "t00028-83",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 12,
+          "network_id": "t00028-54",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 13,
+          "network_id": "t00028-55",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 14,
+          "network_id": "t00028-14",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 15,
+          "network_id": "t00028-36",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 16,
+          "network_id": "t00028-13",
+          "size": 3,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 17,
+          "network_id": "t00028-15",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 18,
+          "network_id": "t00028-12",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 19,
+          "network_id": "t00028-47",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 20,
+          "network_id": "t00028-63",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 21,
+          "network_id": "t00028-64",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 22,
+          "network_id": "t00028-65",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 23,
+          "network_id": "t00028-57",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 24,
+          "network_id": "t00028-58",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 25,
+          "network_id": "t00028-59",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 26,
+          "network_id": "t00028-60",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 27,
+          "network_id": "t00028-61",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 28,
+          "network_id": "t00028-62",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 29,
+          "network_id": "t00028-4",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 30,
+          "network_id": "t00028-8",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 31,
+          "network_id": "t00028-7",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 32,
+          "network_id": "t00028-30",
+          "size": 2,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        },
+        {
+          "position": 33,
+          "network_id": "t00028-32",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 34,
+          "network_id": "t00028-28",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 35,
+          "network_id": "t00028-29",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 36,
+          "network_id": "t00028-1",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 37,
+          "network_id": "t00028-17",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 38,
+          "network_id": "t00028-31",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 39,
+          "network_id": "t00028-21",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 40,
+          "network_id": "t00028-20",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 41,
+          "network_id": "t00028-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 42,
+          "network_id": "t00028-66",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 43,
+          "network_id": "t00028-67",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 44,
+          "network_id": "t00028-68",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 45,
+          "network_id": "t00028-69",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 46,
+          "network_id": "t00028-70",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 3
+        },
+        {
+          "position": 47,
+          "network_id": "t00028-71",
+          "size": 5,
+          "rows": 78,
+          "new_answers": 7,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "30",
+      "query": "poland language",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00030-1",
+          "size": 2,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "36",
+      "query": "poland cape verde organization",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00036-78",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00036-76",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00036-77",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00036-79",
+          "size": 5,
+          "rows": 26,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "45",
+      "query": "libya australia",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00045-42",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00045-43",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00045-24",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00045-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00045-45",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00045-62",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00045-63",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 8,
+          "network_id": "t00045-19",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 9,
+          "network_id": "t00045-46",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 10,
+          "network_id": "t00045-5",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 11,
+          "network_id": "t00045-113",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 12,
+          "network_id": "t00045-114",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 13,
+          "network_id": "t00045-115",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 14,
+          "network_id": "t00045-116",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 15,
+          "network_id": "t00045-117",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 16,
+          "network_id": "t00045-118",
+          "size": 5,
+          "rows": 28,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "49",
+      "query": "rhein germany",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00049-2",
+          "size": 3,
+          "rows": 4,
+          "new_answers": 4,
+          "answers": 4
+        },
+        {
+          "position": 2,
+          "network_id": "t00049-1",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 4
+        },
+        {
+          "position": 3,
+          "network_id": "t00049-7",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 4
+        },
+        {
+          "position": 4,
+          "network_id": "t00049-8",
+          "size": 4,
+          "rows": 9,
+          "new_answers": 6,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "1",
+      "query": "thailand",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00001-6",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00001-5",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 3,
+          "network_id": "t00001-1",
+          "size": 1,
+          "rows": 10,
+          "new_answers": 8,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "5",
+      "query": "bangladesh",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00005-4",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 2,
+          "network_id": "t00005-1",
+          "size": 1,
+          "rows": 25,
+          "new_answers": 9,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "14",
+      "query": "Asauad",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00014-2",
+          "size": 1,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 2
+        },
+        {
+          "position": 2,
+          "network_id": "t00014-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        }
+      ]
+    },
+    {
+      "topic_id": "15",
+      "query": "Sardegna",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00015-1",
+          "size": 1,
+          "rows": 2,
+          "new_answers": 2,
+          "answers": 2
+        },
+        {
+          "position": 2,
+          "network_id": "t00015-4",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 3
+        },
+        {
+          "position": 3,
+          "network_id": "t00015-2",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 4
+        },
+        {
+          "position": 4,
+          "network_id": "t00015-3",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 5
+        }
+      ]
+    },
+    {
+      "topic_id": "17",
+      "query": "world labor",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00017-1",
+          "size": 1,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "38",
+      "query": "marshall islands grenadines organization",
+      "order": "semantic",
+      "stop_reason": "no network left",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00038-31",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00038-510",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00038-511",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00038-512",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00038-513",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00038-32",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00038-514",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 8,
+          "network_id": "t00038-515",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 9,
+          "network_id": "t00038-516",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 10,
+          "network_id": "t00038-517",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 11,
+          "network_id": "t00038-374",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 12,
+          "network_id": "t00038-375",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 13,
+          "network_id": "t00038-376",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 14,
+          "network_id": "t00038-449",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 15,
+          "network_id": "t00038-450",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 16,
+          "network_id": "t00038-451",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 17,
+          "network_id": "t00038-377",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 18,
+          "network_id": "t00038-378",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 19,
+          "network_id": "t00038-379",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 20,
+          "network_id": "t00038-452",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 21,
+          "network_id": "t00038-453",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 22,
+          "network_id": "t00038-454",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 23,
+          "network_id": "t00038-344",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 24,
+          "network_id": "t00038-345",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 25,
+          "network_id": "t00038-346",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 26,
+          "network_id": "t00038-484",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 27,
+          "network_id": "t00038-485",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 28,
+          "network_id": "t00038-486",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 29,
+          "network_id": "t00038-347",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 30,
+          "network_id": "t00038-348",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 31,
+          "network_id": "t00038-349",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 32,
+          "network_id": "t00038-487",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 33,
+          "network_id": "t00038-488",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 34,
+          "network_id": "t00038-489",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 35,
+          "network_id": "t00038-388",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 36,
+          "network_id": "t00038-389",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 37,
+          "network_id": "t00038-390",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 38,
+          "network_id": "t00038-387",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 39,
+          "network_id": "t00038-33",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 40,
+          "network_id": "t00038-392",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 41,
+          "network_id": "t00038-393",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 42,
+          "network_id": "t00038-394",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 43,
+          "network_id": "t00038-391",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 44,
+          "network_id": "t00038-34",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 45,
+          "network_id": "t00038-134",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 46,
+          "network_id": "t00038-456",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 47,
+          "network_id": "t00038-457",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 48,
+          "network_id": "t00038-458",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 49,
+          "network_id": "t00038-459",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 50,
+          "network_id": "t00038-135",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 51,
+          "network_id": "t00038-460",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 52,
+          "network_id": "t00038-461",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 53,
+          "network_id": "t00038-462",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 54,
+          "network_id": "t00038-463",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 55,
+          "network_id": "t00038-136",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 56,
+          "network_id": "t00038-491",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 57,
+          "network_id": "t00038-492",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 58,
+          "network_id": "t00038-493",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 59,
+          "network_id": "t00038-494",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 60,
+          "network_id": "t00038-55",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 61,
+          "network_id": "t00038-56",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 62,
+          "network_id": "t00038-137",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 63,
+          "network_id": "t00038-495",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 64,
+          "network_id": "t00038-496",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 65,
+          "network_id": "t00038-497",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 66,
+          "network_id": "t00038-498",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 67,
+          "network_id": "t00038-214",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 68,
+          "network_id": "t00038-57",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 69,
+          "network_id": "t00038-58",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 70,
+          "network_id": "t00038-215",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 71,
+          "network_id": "t00038-318",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 72,
+          "network_id": "t00038-319",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 73,
+          "network_id": "t00038-320",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 74,
+          "network_id": "t00038-321",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 75,
+          "network_id": "t00038-144",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 76,
+          "network_id": "t00038-322",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 77,
+          "network_id": "t00038-323",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 78,
+          "network_id": "t00038-324",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 79,
+          "network_id": "t00038-325",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 80,
+          "network_id": "t00038-90",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 81,
+          "network_id": "t00038-145",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 82,
+          "network_id": "t00038-354",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 83,
+          "network_id": "t00038-355",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 84,
+          "network_id": "t00038-356",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 85,
+          "network_id": "t00038-357",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 86,
+          "network_id": "t00038-140",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 87,
+          "network_id": "t00038-138",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 88,
+          "network_id": "t00038-91",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 89,
+          "network_id": "t00038-358",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 90,
+          "network_id": "t00038-359",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 91,
+          "network_id": "t00038-360",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 92,
+          "network_id": "t00038-361",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 93,
+          "network_id": "t00038-141",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 94,
+          "network_id": "t00038-139",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 95,
+          "network_id": "t00038-142",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 96,
+          "network_id": "t00038-218",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 97,
+          "network_id": "t00038-143",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 98,
+          "network_id": "t00038-219",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 99,
+          "network_id": "t00038-220",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 100,
+          "network_id": "t00038-221",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 101,
+          "network_id": "t00038-222",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 102,
+          "network_id": "t00038-5",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 103,
+          "network_id": "t00038-223",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 104,
+          "network_id": "t00038-3",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 105,
+          "network_id": "t00038-59",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 106,
+          "network_id": "t00038-60",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 107,
+          "network_id": "t00038-6",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 108,
+          "network_id": "t00038-409",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 109,
+          "network_id": "t00038-4",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 110,
+          "network_id": "t00038-61",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 111,
+          "network_id": "t00038-62",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 112,
+          "network_id": "t00038-410",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 113,
+          "network_id": "t00038-29",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 114,
+          "network_id": "t00038-401",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 115,
+          "network_id": "t00038-30",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 116,
+          "network_id": "t00038-286",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 117,
+          "network_id": "t00038-402",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 118,
+          "network_id": "t00038-287",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 119,
+          "network_id": "t00038-404",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 120,
+          "network_id": "t00038-288",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 121,
+          "network_id": "t00038-405",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 122,
+          "network_id": "t00038-396",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 123,
+          "network_id": "t00038-289",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 124,
+          "network_id": "t00038-397",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 125,
+          "network_id": "t00038-132",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 126,
+          "network_id": "t00038-68",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 127,
+          "network_id": "t00038-69",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 128,
+          "network_id": "t00038-133",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 129,
+          "network_id": "t00038-70",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 130,
+          "network_id": "t00038-71",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 131,
+          "network_id": "t00038-130",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 132,
+          "network_id": "t00038-131",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 133,
+          "network_id": "t00038-170",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 134,
+          "network_id": "t00038-416",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 135,
+          "network_id": "t00038-414",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 136,
+          "network_id": "t00038-415",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 137,
+          "network_id": "t00038-417",
+          "size": 5,
+          "rows": 9,
+          "new_answers": 9,
+          "answers": 9
+        },
+        {
+          "position": 138,
+          "network_id": "t00038-171",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 139,
+          "network_id": "t00038-172",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 140,
+          "network_id": "t00038-420",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 141,
+          "network_id": "t00038-418",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 142,
+          "network_id": "t00038-419",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 143,
+          "network_id": "t00038-421",
+          "size": 5,
+          "rows": 5,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 144,
+          "network_id": "t00038-173",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 145,
+          "network_id": "t00038-53",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 146,
+          "network_id": "t00038-54",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 147,
+          "network_id": "t00038-9",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 148,
+          "network_id": "t00038-10",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 149,
+          "network_id": "t00038-238",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 150,
+          "network_id": "t00038-239",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 151,
+          "network_id": "t00038-240",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 152,
+          "network_id": "t00038-241",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 153,
+          "network_id": "t00038-168",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 154,
+          "network_id": "t00038-465",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 155,
+          "network_id": "t00038-466",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 156,
+          "network_id": "t00038-467",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 157,
+          "network_id": "t00038-169",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 158,
+          "network_id": "t00038-468",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 159,
+          "network_id": "t00038-469",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 160,
+          "network_id": "t00038-470",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 161,
+          "network_id": "t00038-242",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 162,
+          "network_id": "t00038-243",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 163,
+          "network_id": "t00038-244",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 164,
+          "network_id": "t00038-245",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 165,
+          "network_id": "t00038-306",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 166,
+          "network_id": "t00038-307",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 167,
+          "network_id": "t00038-102",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 168,
+          "network_id": "t00038-103",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 169,
+          "network_id": "t00038-98",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 170,
+          "network_id": "t00038-326",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 171,
+          "network_id": "t00038-327",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 172,
+          "network_id": "t00038-328",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 173,
+          "network_id": "t00038-174",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 174,
+          "network_id": "t00038-99",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 175,
+          "network_id": "t00038-329",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 176,
+          "network_id": "t00038-330",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 177,
+          "network_id": "t00038-331",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 178,
+          "network_id": "t00038-175",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 179,
+          "network_id": "t00038-164",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 180,
+          "network_id": "t00038-165",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 181,
+          "network_id": "t00038-80",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 182,
+          "network_id": "t00038-81",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 183,
+          "network_id": "t00038-36",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 184,
+          "network_id": "t00038-37",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 185,
+          "network_id": "t00038-82",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 186,
+          "network_id": "t00038-83",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 187,
+          "network_id": "t00038-38",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 188,
+          "network_id": "t00038-39",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 189,
+          "network_id": "t00038-96",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 190,
+          "network_id": "t00038-246",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 191,
+          "network_id": "t00038-247",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 192,
+          "network_id": "t00038-234",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 193,
+          "network_id": "t00038-235",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 194,
+          "network_id": "t00038-97",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 195,
+          "network_id": "t00038-248",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 196,
+          "network_id": "t00038-249",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 197,
+          "network_id": "t00038-236",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 198,
+          "network_id": "t00038-237",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 199,
+          "network_id": "t00038-200",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 200,
+          "network_id": "t00038-201",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 201,
+          "network_id": "t00038-308",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 202,
+          "network_id": "t00038-204",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 203,
+          "network_id": "t00038-309",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 204,
+          "network_id": "t00038-205",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 205,
+          "network_id": "t00038-100",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 206,
+          "network_id": "t00038-101",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 207,
+          "network_id": "t00038-196",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 208,
+          "network_id": "t00038-472",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 209,
+          "network_id": "t00038-473",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 210,
+          "network_id": "t00038-474",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 211,
+          "network_id": "t00038-20",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 212,
+          "network_id": "t00038-19",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 213,
+          "network_id": "t00038-197",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 214,
+          "network_id": "t00038-475",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 215,
+          "network_id": "t00038-476",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 216,
+          "network_id": "t00038-477",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 217,
+          "network_id": "t00038-22",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 218,
+          "network_id": "t00038-21",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 219,
+          "network_id": "t00038-166",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 220,
+          "network_id": "t00038-264",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 221,
+          "network_id": "t00038-265",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 222,
+          "network_id": "t00038-167",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 223,
+          "network_id": "t00038-266",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 224,
+          "network_id": "t00038-267",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 225,
+          "network_id": "t00038-272",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 226,
+          "network_id": "t00038-273",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 227,
+          "network_id": "t00038-274",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 228,
+          "network_id": "t00038-275",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 229,
+          "network_id": "t00038-332",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 230,
+          "network_id": "t00038-333",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 231,
+          "network_id": "t00038-334",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 232,
+          "network_id": "t00038-206",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 233,
+          "network_id": "t00038-335",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 234,
+          "network_id": "t00038-336",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 235,
+          "network_id": "t00038-337",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 236,
+          "network_id": "t00038-207",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 237,
+          "network_id": "t00038-120",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 238,
+          "network_id": "t00038-121",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 239,
+          "network_id": "t00038-116",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 240,
+          "network_id": "t00038-117",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 241,
+          "network_id": "t00038-426",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 242,
+          "network_id": "t00038-427",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 243,
+          "network_id": "t00038-112",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 244,
+          "network_id": "t00038-276",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 245,
+          "network_id": "t00038-277",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 246,
+          "network_id": "t00038-256",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 247,
+          "network_id": "t00038-257",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 248,
+          "network_id": "t00038-113",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 249,
+          "network_id": "t00038-278",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 250,
+          "network_id": "t00038-279",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 251,
+          "network_id": "t00038-46",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 252,
+          "network_id": "t00038-47",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 253,
+          "network_id": "t00038-258",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 254,
+          "network_id": "t00038-259",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 255,
+          "network_id": "t00038-48",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 256,
+          "network_id": "t00038-49",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 257,
+          "network_id": "t00038-310",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 258,
+          "network_id": "t00038-422",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 259,
+          "network_id": "t00038-311",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 260,
+          "network_id": "t00038-423",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 261,
+          "network_id": "t00038-118",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 262,
+          "network_id": "t00038-119",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 263,
+          "network_id": "t00038-192",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 264,
+          "network_id": "t00038-193",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 265,
+          "network_id": "t00038-194",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 266,
+          "network_id": "t00038-195",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 267,
+          "network_id": "t00038-294",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 268,
+          "network_id": "t00038-295",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 269,
+          "network_id": "t00038-298",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 270,
+          "network_id": "t00038-299",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 271,
+          "network_id": "t00038-198",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 272,
+          "network_id": "t00038-500",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 273,
+          "network_id": "t00038-501",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 274,
+          "network_id": "t00038-502",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 275,
+          "network_id": "t00038-199",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 276,
+          "network_id": "t00038-503",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 277,
+          "network_id": "t00038-504",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 278,
+          "network_id": "t00038-505",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 279,
+          "network_id": "t00038-150",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 280,
+          "network_id": "t00038-151",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 281,
+          "network_id": "t00038-152",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 282,
+          "network_id": "t00038-362",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 283,
+          "network_id": "t00038-363",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 284,
+          "network_id": "t00038-364",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 285,
+          "network_id": "t00038-202",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 286,
+          "network_id": "t00038-153",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 287,
+          "network_id": "t00038-365",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 288,
+          "network_id": "t00038-366",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 289,
+          "network_id": "t00038-367",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 290,
+          "network_id": "t00038-203",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 291,
+          "network_id": "t00038-110",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 292,
+          "network_id": "t00038-268",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 293,
+          "network_id": "t00038-269",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 294,
+          "network_id": "t00038-111",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 295,
+          "network_id": "t00038-270",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 296,
+          "network_id": "t00038-271",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 297,
+          "network_id": "t00038-260",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 298,
+          "network_id": "t00038-261",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 299,
+          "network_id": "t00038-262",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 300,
+          "network_id": "t00038-263",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 301,
+          "network_id": "t00038-312",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 302,
+          "network_id": "t00038-114",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 303,
+          "network_id": "t00038-313",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 304,
+          "network_id": "t00038-115",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 305,
+          "network_id": "t00038-438",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 306,
+          "network_id": "t00038-439",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 307,
+          "network_id": "t00038-188",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 308,
+          "network_id": "t00038-189",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 309,
+          "network_id": "t00038-190",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 310,
+          "network_id": "t00038-191",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 311,
+          "network_id": "t00038-434",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 312,
+          "network_id": "t00038-435",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 313,
+          "network_id": "t00038-296",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 314,
+          "network_id": "t00038-297",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 315,
+          "network_id": "t00038-148",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 316,
+          "network_id": "t00038-149",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 317,
+          "network_id": "t00038-146",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 318,
+          "network_id": "t00038-300",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 319,
+          "network_id": "t00038-147",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 320,
+          "network_id": "t00038-301",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 321,
+          "network_id": "t00038-432",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 322,
+          "network_id": "t00038-433",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 323,
+          "network_id": "t00038-428",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 324,
+          "network_id": "t00038-429",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 325,
+          "network_id": "t00038-16",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 326,
+          "network_id": "t00038-15",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 327,
+          "network_id": "t00038-84",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 328,
+          "network_id": "t00038-85",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 329,
+          "network_id": "t00038-18",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 330,
+          "network_id": "t00038-17",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 331,
+          "network_id": "t00038-86",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 332,
+          "network_id": "t00038-87",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 333,
+          "network_id": "t00038-42",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 334,
+          "network_id": "t00038-43",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 335,
+          "network_id": "t00038-44",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 336,
+          "network_id": "t00038-45",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 337,
+          "network_id": "t00038-76",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 338,
+          "network_id": "t00038-77",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 339,
+          "network_id": "t00038-78",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 340,
+          "network_id": "t00038-79",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 341,
+          "network_id": "t00038-64",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 342,
+          "network_id": "t00038-65",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 343,
+          "network_id": "t00038-441",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 344,
+          "network_id": "t00038-442",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 345,
+          "network_id": "t00038-25",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 346,
+          "network_id": "t00038-26",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 347,
+          "network_id": "t00038-509",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 348,
+          "network_id": "t00038-506",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 349,
+          "network_id": "t00038-507",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 350,
+          "network_id": "t00038-508",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 351,
+          "network_id": "t00038-368",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 352,
+          "network_id": "t00038-369",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 353,
+          "network_id": "t00038-370",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 354,
+          "network_id": "t00038-371",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 355,
+          "network_id": "t00038-372",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 356,
+          "network_id": "t00038-373",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 357,
+          "network_id": "t00038-443",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 358,
+          "network_id": "t00038-444",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 359,
+          "network_id": "t00038-445",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 360,
+          "network_id": "t00038-446",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 361,
+          "network_id": "t00038-447",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 362,
+          "network_id": "t00038-448",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 363,
+          "network_id": "t00038-338",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 364,
+          "network_id": "t00038-339",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 365,
+          "network_id": "t00038-340",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 366,
+          "network_id": "t00038-341",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 367,
+          "network_id": "t00038-342",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 368,
+          "network_id": "t00038-343",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 369,
+          "network_id": "t00038-478",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 370,
+          "network_id": "t00038-479",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 371,
+          "network_id": "t00038-480",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 372,
+          "network_id": "t00038-481",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 373,
+          "network_id": "t00038-482",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 374,
+          "network_id": "t00038-483",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 375,
+          "network_id": "t00038-380",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 376,
+          "network_id": "t00038-381",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 377,
+          "network_id": "t00038-382",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 378,
+          "network_id": "t00038-383",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 379,
+          "network_id": "t00038-384",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 380,
+          "network_id": "t00038-385",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 381,
+          "network_id": "t00038-386",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 382,
+          "network_id": "t00038-27",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 383,
+          "network_id": "t00038-28",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 384,
+          "network_id": "t00038-124",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 385,
+          "network_id": "t00038-455",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 386,
+          "network_id": "t00038-125",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 387,
+          "network_id": "t00038-490",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 388,
+          "network_id": "t00038-51",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 389,
+          "network_id": "t00038-314",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 390,
+          "network_id": "t00038-315",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 391,
+          "network_id": "t00038-316",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 392,
+          "network_id": "t00038-317",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 393,
+          "network_id": "t00038-129",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 394,
+          "network_id": "t00038-88",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 395,
+          "network_id": "t00038-89",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 396,
+          "network_id": "t00038-350",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 397,
+          "network_id": "t00038-351",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 398,
+          "network_id": "t00038-352",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 399,
+          "network_id": "t00038-353",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 400,
+          "network_id": "t00038-127",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 401,
+          "network_id": "t00038-126",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 402,
+          "network_id": "t00038-128",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 403,
+          "network_id": "t00038-208",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 404,
+          "network_id": "t00038-209",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 405,
+          "network_id": "t00038-210",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 406,
+          "network_id": "t00038-211",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 407,
+          "network_id": "t00038-2",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 408,
+          "network_id": "t00038-1",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 409,
+          "network_id": "t00038-52",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 410,
+          "network_id": "t00038-406",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 411,
+          "network_id": "t00038-407",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 412,
+          "network_id": "t00038-408",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 413,
+          "network_id": "t00038-23",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 414,
+          "network_id": "t00038-24",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 415,
+          "network_id": "t00038-398",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 416,
+          "network_id": "t00038-399",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 417,
+          "network_id": "t00038-400",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 418,
+          "network_id": "t00038-283",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 419,
+          "network_id": "t00038-284",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 420,
+          "network_id": "t00038-281",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 421,
+          "network_id": "t00038-403",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 422,
+          "network_id": "t00038-285",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 423,
+          "network_id": "t00038-395",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 424,
+          "network_id": "t00038-123",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 425,
+          "network_id": "t00038-67",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 426,
+          "network_id": "t00038-66",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 427,
+          "network_id": "t00038-122",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 428,
+          "network_id": "t00038-156",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 429,
+          "network_id": "t00038-157",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 430,
+          "network_id": "t00038-411",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 431,
+          "network_id": "t00038-412",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 432,
+          "network_id": "t00038-413",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 433,
+          "network_id": "t00038-158",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 434,
+          "network_id": "t00038-159",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 435,
+          "network_id": "t00038-50",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 436,
+          "network_id": "t00038-7",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 437,
+          "network_id": "t00038-8",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 438,
+          "network_id": "t00038-231",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 439,
+          "network_id": "t00038-154",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 440,
+          "network_id": "t00038-155",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 441,
+          "network_id": "t00038-464",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 442,
+          "network_id": "t00038-232",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 443,
+          "network_id": "t00038-303",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 444,
+          "network_id": "t00038-95",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 445,
+          "network_id": "t00038-93",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 446,
+          "network_id": "t00038-160",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 447,
+          "network_id": "t00038-161",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 448,
+          "network_id": "t00038-73",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 449,
+          "network_id": "t00038-72",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 450,
+          "network_id": "t00038-35",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 451,
+          "network_id": "t00038-92",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 452,
+          "network_id": "t00038-233",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 453,
+          "network_id": "t00038-230",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 454,
+          "network_id": "t00038-229",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 455,
+          "network_id": "t00038-180",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 456,
+          "network_id": "t00038-181",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 457,
+          "network_id": "t00038-184",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 458,
+          "network_id": "t00038-185",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 459,
+          "network_id": "t00038-94",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 460,
+          "network_id": "t00038-176",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 461,
+          "network_id": "t00038-177",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 462,
+          "network_id": "t00038-471",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 463,
+          "network_id": "t00038-13",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 464,
+          "network_id": "t00038-14",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 465,
+          "network_id": "t00038-252",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 466,
+          "network_id": "t00038-254",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 467,
+          "network_id": "t00038-186",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 468,
+          "network_id": "t00038-187",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 469,
+          "network_id": "t00038-109",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 470,
+          "network_id": "t00038-107",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 471,
+          "network_id": "t00038-425",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 472,
+          "network_id": "t00038-105",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 473,
+          "network_id": "t00038-255",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 474,
+          "network_id": "t00038-250",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 475,
+          "network_id": "t00038-41",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 476,
+          "network_id": "t00038-108",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 477,
+          "network_id": "t00038-424",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 478,
+          "network_id": "t00038-290",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 479,
+          "network_id": "t00038-292",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 480,
+          "network_id": "t00038-178",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 481,
+          "network_id": "t00038-179",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 482,
+          "network_id": "t00038-499",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 483,
+          "network_id": "t00038-182",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 484,
+          "network_id": "t00038-183",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 485,
+          "network_id": "t00038-226",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 486,
+          "network_id": "t00038-104",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 487,
+          "network_id": "t00038-253",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 488,
+          "network_id": "t00038-227",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 489,
+          "network_id": "t00038-251",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 490,
+          "network_id": "t00038-106",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 491,
+          "network_id": "t00038-437",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 492,
+          "network_id": "t00038-436",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 493,
+          "network_id": "t00038-291",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 494,
+          "network_id": "t00038-225",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 495,
+          "network_id": "t00038-293",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 496,
+          "network_id": "t00038-431",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 497,
+          "network_id": "t00038-224",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 498,
+          "network_id": "t00038-11",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 499,
+          "network_id": "t00038-12",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 500,
+          "network_id": "t00038-75",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 501,
+          "network_id": "t00038-74",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 502,
+          "network_id": "t00038-430",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 503,
+          "network_id": "t00038-40",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 504,
+          "network_id": "t00038-63",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 505,
+          "network_id": "t00038-440",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 506,
+          "network_id": "t00038-212",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 507,
+          "network_id": "t00038-213",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 508,
+          "network_id": "t00038-216",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 509,
+          "network_id": "t00038-217",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 510,
+          "network_id": "t00038-304",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 511,
+          "network_id": "t00038-305",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 512,
+          "network_id": "t00038-162",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 513,
+          "network_id": "t00038-163",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 514,
+          "network_id": "t00038-282",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 515,
+          "network_id": "t00038-280",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 516,
+          "network_id": "t00038-302",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        },
+        {
+          "position": 517,
+          "network_id": "t00038-228",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 9
+        }
+      ]
+    },
+    {
+      "topic_id": "40",
+      "query": "panama oman",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00040-47",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00040-48",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00040-49",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00040-50",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00040-51",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00040-52",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00040-53",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 8,
+          "network_id": "t00040-54",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 9,
+          "network_id": "t00040-55",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 10,
+          "network_id": "t00040-56",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 11,
+          "network_id": "t00040-9",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 12,
+          "network_id": "t00040-8",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 13,
+          "network_id": "t00040-36",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 14,
+          "network_id": "t00040-37",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 15,
+          "network_id": "t00040-38",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 16,
+          "network_id": "t00040-30",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 17,
+          "network_id": "t00040-31",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 18,
+          "network_id": "t00040-32",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 19,
+          "network_id": "t00040-33",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 20,
+          "network_id": "t00040-34",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 21,
+          "network_id": "t00040-35",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 22,
+          "network_id": "t00040-19",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 23,
+          "network_id": "t00040-18",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 24,
+          "network_id": "t00040-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 25,
+          "network_id": "t00040-1",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 26,
+          "network_id": "t00040-39",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 27,
+          "network_id": "t00040-40",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 28,
+          "network_id": "t00040-41",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 29,
+          "network_id": "t00040-42",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 30,
+          "network_id": "t00040-43",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 31,
+          "network_id": "t00040-44",
+          "size": 5,
+          "rows": 23,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "41",
+      "query": "iceland mali",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00041-5",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00041-58",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00041-19",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00041-93",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00041-94",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00041-95",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00041-87",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 8,
+          "network_id": "t00041-88",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 9,
+          "network_id": "t00041-89",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 10,
+          "network_id": "t00041-90",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 11,
+          "network_id": "t00041-91",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 12,
+          "network_id": "t00041-92",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 13,
+          "network_id": "t00041-38",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 14,
+          "network_id": "t00041-15",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 15,
+          "network_id": "t00041-1",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 16,
+          "network_id": "t00041-16",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 17,
+          "network_id": "t00041-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 18,
+          "network_id": "t00041-3",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 19,
+          "network_id": "t00041-108",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 20,
+          "network_id": "t00041-109",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 21,
+          "network_id": "t00041-110",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 22,
+          "network_id": "t00041-111",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 23,
+          "network_id": "t00041-112",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 24,
+          "network_id": "t00041-113",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 25,
+          "network_id": "t00041-114",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 26,
+          "network_id": "t00041-115",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 27,
+          "network_id": "t00041-116",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 28,
+          "network_id": "t00041-117",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 29,
+          "network_id": "t00041-35",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 30,
+          "network_id": "t00041-36",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 31,
+          "network_id": "t00041-96",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 32,
+          "network_id": "t00041-97",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 33,
+          "network_id": "t00041-98",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 34,
+          "network_id": "t00041-100",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 35,
+          "network_id": "t00041-101",
+          "size": 5,
+          "rows": 23,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "42",
+      "query": "guyana sierra leone",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00042-315",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00042-316",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00042-317",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00042-318",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00042-319",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00042-320",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00042-321",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 8,
+          "network_id": "t00042-322",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 9,
+          "network_id": "t00042-323",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 10,
+          "network_id": "t00042-324",
+          "size": 5,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 1
+        },
+        {
+          "position": 11,
+          "network_id": "t00042-293",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 12,
+          "network_id": "t00042-294",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 13,
+          "network_id": "t00042-295",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 14,
+          "network_id": "t00042-304",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 15,
+          "network_id": "t00042-305",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 16,
+          "network_id": "t00042-306",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 17,
+          "network_id": "t00042-50",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 18,
+          "network_id": "t00042-51",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 19,
+          "network_id": "t00042-10",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 20,
+          "network_id": "t00042-108",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 21,
+          "network_id": "t00042-11",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 22,
+          "network_id": "t00042-109",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 23,
+          "network_id": "t00042-225",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 24,
+          "network_id": "t00042-226",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 25,
+          "network_id": "t00042-227",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 26,
+          "network_id": "t00042-9",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 27,
+          "network_id": "t00042-212",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 28,
+          "network_id": "t00042-213",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 29,
+          "network_id": "t00042-214",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 30,
+          "network_id": "t00042-234",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 31,
+          "network_id": "t00042-235",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 32,
+          "network_id": "t00042-236",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 33,
+          "network_id": "t00042-228",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 34,
+          "network_id": "t00042-229",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 35,
+          "network_id": "t00042-230",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 36,
+          "network_id": "t00042-231",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 37,
+          "network_id": "t00042-232",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 1
+        },
+        {
+          "position": 38,
+          "network_id": "t00042-233",
+          "size": 5,
+          "rows": 1,
+          "new_answers": 1,
+          "answers": 2
+        },
+        {
+          "position": 39,
+          "network_id": "t00042-307",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 40,
+          "network_id": "t00042-296",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 41,
+          "network_id": "t00042-72",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 42,
+          "network_id": "t00042-166",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 43,
+          "network_id": "t00042-167",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 44,
+          "network_id": "t00042-74",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 45,
+          "network_id": "t00042-164",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 46,
+          "network_id": "t00042-165",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 47,
+          "network_id": "t00042-70",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 48,
+          "network_id": "t00042-77",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 49,
+          "network_id": "t00042-27",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 50,
+          "network_id": "t00042-76",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 51,
+          "network_id": "t00042-71",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 52,
+          "network_id": "t00042-216",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 53,
+          "network_id": "t00042-217",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 54,
+          "network_id": "t00042-218",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 55,
+          "network_id": "t00042-215",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 56,
+          "network_id": "t00042-73",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 57,
+          "network_id": "t00042-75",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 58,
+          "network_id": "t00042-203",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 59,
+          "network_id": "t00042-204",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 60,
+          "network_id": "t00042-205",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 61,
+          "network_id": "t00042-202",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 62,
+          "network_id": "t00042-1",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 63,
+          "network_id": "t00042-26",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 64,
+          "network_id": "t00042-24",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 65,
+          "network_id": "t00042-25",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 66,
+          "network_id": "t00042-242",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 67,
+          "network_id": "t00042-243",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 68,
+          "network_id": "t00042-244",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 69,
+          "network_id": "t00042-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 70,
+          "network_id": "t00042-250",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 71,
+          "network_id": "t00042-251",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 72,
+          "network_id": "t00042-252",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 73,
+          "network_id": "t00042-237",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 74,
+          "network_id": "t00042-245",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 75,
+          "network_id": "t00042-301",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 76,
+          "network_id": "t00042-302",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 77,
+          "network_id": "t00042-303",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 78,
+          "network_id": "t00042-104",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 79,
+          "network_id": "t00042-200",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 80,
+          "network_id": "t00042-312",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 81,
+          "network_id": "t00042-313",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 82,
+          "network_id": "t00042-314",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 83,
+          "network_id": "t00042-102",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 84,
+          "network_id": "t00042-106",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 85,
+          "network_id": "t00042-101",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 86,
+          "network_id": "t00042-201",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 87,
+          "network_id": "t00042-253",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 88,
+          "network_id": "t00042-254",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 89,
+          "network_id": "t00042-255",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 90,
+          "network_id": "t00042-256",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 91,
+          "network_id": "t00042-257",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 2
+        },
+        {
+          "position": 92,
+          "network_id": "t00042-258",
+          "size": 5,
+          "rows": 31,
+          "new_answers": 8,
+          "answers": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "43",
+      "query": "mauritius india",
+      "order": "semantic",
+      "stop_reason": "reached k",
+      "evaluated": [
+        {
+          "position": 1,
+          "network_id": "t00043-21",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 2,
+          "network_id": "t00043-22",
+          "size": 4,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 3,
+          "network_id": "t00043-13",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 4,
+          "network_id": "t00043-2",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 5,
+          "network_id": "t00043-11",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 6,
+          "network_id": "t00043-12",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 7,
+          "network_id": "t00043-1",
+          "size": 2,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 8,
+          "network_id": "t00043-23",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 9,
+          "network_id": "t00043-24",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 10,
+          "network_id": "t00043-25",
+          "size": 3,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 11,
+          "network_id": "t00043-26",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 12,
+          "network_id": "t00043-27",
+          "size": 5,
+          "rows": 0,
+          "new_answers": 0,
+          "answers": 0
+        },
+        {
+          "position": 13,
+          "network_id": "t00043-28",
+          "size": 5,
+          "rows": 35,
+          "new_answers": 10,
+          "answers": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6026 @@
+{
+  "dataset": "wikipedia",
+  "order": "semantic",
+  "folds": [
+    {
+      "fold": 0,
+      "topics": 10,
+      "index_build_ms": 15861.114708000969,
+      "index_share_ms": 1586.1114708000969
+    },
+    {
+      "fold": 1,
+      "topics": 10,
+      "index_build_ms": 29595.60629200132,
+      "index_share_ms": 2959.560629200132
+    },
+    {
+      "fold": 2,
+      "topics": 10,
+      "index_build_ms": 17277.18058299797,
+      "index_share_ms": 1727.7180582997971
+    },
+    {
+      "fold": 3,
+      "topics": 10,
+      "index_build_ms": 24612.96379200212,
+      "index_share_ms": 2461.296379200212
+    },
+    {
+      "fold": 4,
+      "topics": 10,
+      "index_build_ms": 20916.276582996943,
+      "index_share_ms": 2091.6276582996943
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "1",
+      "query": "microscope",
+      "fold": 4,
+      "networks_scored": 3,
+      "networks_evaluated": 2,
+      "judged": 1,
+      "scoring_ms": 2429.0496172965504,
+      "sql_ms": 0.005875001079402864,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 321.14883399481187,
+      "other_ms": 16.309208003804088,
+      "tuple_set_ms": 0.005875001079402864,
+      "join_ms": 0.0,
+      "query_ms": 2429.0915752993897,
+      "matches_scored": 3,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.990134060382843,
+          "network_id": "t00001-1",
+          "search_ids": [
+            180858
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.990134060382843,
+          "network_id": "t00001-1",
+          "search_ids": [
+            183848
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "score": 0.570626437664032,
+          "network_id": "t00001-3",
+          "search_ids": [
+            235037
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.570626437664032,
+          "network_id": "t00001-3",
+          "search_ids": [
+            323213
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.570626437664032,
+          "network_id": "t00001-3",
+          "search_ids": [
+            325893
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.570626437664032,
+          "network_id": "t00001-3",
+          "search_ids": [
+            354084
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.570626437664032,
+          "network_id": "t00001-3",
+          "search_ids": [
+            381063
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.570626437664032,
+          "network_id": "t00001-3",
+          "search_ids": [
+            396687
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.570626437664032,
+          "network_id": "t00001-3",
+          "search_ids": [
+            421179
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.570626437664032,
+          "network_id": "t00001-3",
+          "search_ids": [
+            446202
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "2",
+      "query": "sparrow",
+      "fold": 2,
+      "networks_scored": 5,
+      "networks_evaluated": 3,
+      "judged": 1,
+      "scoring_ms": 1903.0875583004672,
+      "sql_ms": 0.0045000051613897085,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 166.47316700255033,
+      "other_ms": 8.935165991715621,
+      "tuple_set_ms": 0.0045000051613897085,
+      "join_ms": 0.0,
+      "query_ms": 1903.1308912992245,
+      "matches_scored": 5,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9476524591445923,
+          "network_id": "t00002-2",
+          "search_ids": [
+            181527
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9476524591445923,
+          "network_id": "t00002-2",
+          "search_ids": [
+            182248
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "score": 0.7715537548065186,
+          "network_id": "t00002-5",
+          "search_ids": [
+            1505814
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7715537548065186,
+          "network_id": "t00002-5",
+          "search_ids": [
+            1509523
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7715537548065186,
+          "network_id": "t00002-5",
+          "search_ids": [
+            1509745
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.7715537548065186,
+          "network_id": "t00002-5",
+          "search_ids": [
+            1510674
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.7715537548065186,
+          "network_id": "t00002-5",
+          "search_ids": [
+            1510918
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6704874634742737,
+          "network_id": "t00002-4",
+          "search_ids": [
+            399174
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6704874634742737,
+          "network_id": "t00002-4",
+          "search_ids": [
+            402604
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6704874634742737,
+          "network_id": "t00002-4",
+          "search_ids": [
+            602627
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "3",
+      "query": "exploration of mars",
+      "fold": 2,
+      "networks_scored": 12,
+      "networks_evaluated": 4,
+      "judged": 1,
+      "scoring_ms": 3604.393850294582,
+      "sql_ms": 12.532789995020721,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 1796.96446001617,
+      "other_ms": 79.82229198387358,
+      "tuple_set_ms": 0.003706998541019857,
+      "join_ms": 12.529082996479701,
+      "query_ms": 3617.0376002948615,
+      "matches_scored": 7,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9500506222248077,
+          "network_id": "t00003-1",
+          "search_ids": [
+            179386
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.9500506222248077,
+          "network_id": "t00003-1",
+          "search_ids": [
+            183990
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8538587093353271,
+          "network_id": "t00003-5",
+          "search_ids": [
+            179386,
+            184909,
+            1510754
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.8538587093353271,
+          "network_id": "t00003-5",
+          "search_ids": [
+            182846,
+            187477,
+            1508208
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.8538587093353271,
+          "network_id": "t00003-5",
+          "search_ids": [
+            183990,
+            188714,
+            1509689
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.8286572396755219,
+          "network_id": "t00003-7",
+          "search_ids": [
+            179386,
+            426114
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.8286572396755219,
+          "network_id": "t00003-7",
+          "search_ids": [
+            179386,
+            426262
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.8286572396755219,
+          "network_id": "t00003-7",
+          "search_ids": [
+            179386,
+            426264
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.8286572396755219,
+          "network_id": "t00003-7",
+          "search_ids": [
+            182846,
+            1103716
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.8286572396755219,
+          "network_id": "t00003-7",
+          "search_ids": [
+            182846,
+            1103717
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "4",
+      "query": "bohemian rhapsody",
+      "fold": 3,
+      "networks_scored": 9,
+      "networks_evaluated": 7,
+      "judged": 1,
+      "scoring_ms": 2746.15208719988,
+      "sql_ms": 45.00720697978977,
+      "index_ms": 2461.296379200212,
+      "model_ms": 271.94854200206464,
+      "other_ms": 16.034917010983918,
+      "tuple_set_ms": 1.2572079940582626,
+      "join_ms": 43.74999898573151,
+      "query_ms": 2794.2870451930503,
+      "matches_scored": 6,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.983362078666687,
+          "network_id": "t00004-1",
+          "search_ids": [
+            183500
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.5962445139884949,
+          "network_id": "t00004-3",
+          "search_ids": [
+            440595
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.5962445139884949,
+          "network_id": "t00004-3",
+          "search_ids": [
+            497276
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.5962445139884949,
+          "network_id": "t00004-3",
+          "search_ids": [
+            741097
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.5962445139884949,
+          "network_id": "t00004-3",
+          "search_ids": [
+            1438221
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.5962445139884949,
+          "network_id": "t00004-3",
+          "search_ids": [
+            1485112
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.5205361377447844,
+          "network_id": "t00004-5",
+          "search_ids": [
+            183500,
+            188237,
+            1509213
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.3223740588873625,
+          "network_id": "t00004-8",
+          "search_ids": [
+            179025,
+            184551,
+            497276,
+            1505632
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.3223740588873625,
+          "network_id": "t00004-8",
+          "search_ids": [
+            179280,
+            184828,
+            440595,
+            1510839
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.3223740588873625,
+          "network_id": "t00004-8",
+          "search_ids": [
+            180445,
+            185924,
+            1438221,
+            1509752
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "5",
+      "query": "1755 lisbon earthquake",
+      "fold": 4,
+      "networks_scored": 48,
+      "networks_evaluated": 13,
+      "judged": 1,
+      "scoring_ms": 3697.6530332962284,
+      "sql_ms": 61.643334018299356,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 1539.4901640174794,
+      "other_ms": 66.8107519595651,
+      "tuple_set_ms": 0.014414996257983148,
+      "join_ms": 61.62891902204137,
+      "query_ms": 3759.571908295038,
+      "matches_scored": 11,
+      "repeated_networks": 3,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9898020227750143,
+          "network_id": "t00005-1",
+          "search_ids": [
+            180394
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.8549124399820963,
+          "network_id": "t00005-10",
+          "search_ids": [
+            180394,
+            1496814
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.853909432888031,
+          "network_id": "t00005-11",
+          "search_ids": [
+            180394,
+            1496815
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7299363414446512,
+          "network_id": "t00005-14",
+          "search_ids": [
+            183721,
+            962072
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7289333343505859,
+          "network_id": "t00005-15",
+          "search_ids": [
+            182852,
+            273731
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.7190198500951132,
+          "network_id": "t00005-12",
+          "search_ids": [
+            179251,
+            451138
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.7190198500951132,
+          "network_id": "t00005-12",
+          "search_ids": [
+            180820,
+            1381749
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6768823936581612,
+          "network_id": "t00005-7",
+          "search_ids": [
+            180394,
+            185705,
+            1510004
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.5940437515576681,
+          "network_id": "t00005-3",
+          "search_ids": [
+            273731
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.5940437515576681,
+          "network_id": "t00005-3",
+          "search_ids": [
+            288868
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "6",
+      "query": "nuba",
+      "fold": 0,
+      "networks_scored": 3,
+      "networks_evaluated": 3,
+      "judged": 1,
+      "scoring_ms": 1984.8416798027756,
+      "sql_ms": 0.005832996976096183,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 394.56274999974994,
+      "other_ms": 4.218876005325001,
+      "tuple_set_ms": 0.005832996976096183,
+      "join_ms": 0.0,
+      "query_ms": 1984.898929802148,
+      "matches_scored": 3,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9626272320747375,
+          "network_id": "t00006-1",
+          "search_ids": [
+            181675
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.2367759644985199,
+          "network_id": "t00006-3",
+          "search_ids": [
+            942979
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.2367759644985199,
+          "network_id": "t00006-3",
+          "search_ids": [
+            1100233
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.004283070098608732,
+          "network_id": "t00006-2",
+          "search_ids": [
+            184593
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.004283070098608732,
+          "network_id": "t00006-2",
+          "search_ids": [
+            184692
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.004283070098608732,
+          "network_id": "t00006-2",
+          "search_ids": [
+            186868
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.004283070098608732,
+          "network_id": "t00006-2",
+          "search_ids": [
+            186925
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.004283070098608732,
+          "network_id": "t00006-2",
+          "search_ids": [
+            187291
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.004283070098608732,
+          "network_id": "t00006-2",
+          "search_ids": [
+            187497
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.004283070098608732,
+          "network_id": "t00006-2",
+          "search_ids": [
+            188179
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "7",
+      "query": "piccadilly circus",
+      "fold": 2,
+      "networks_scored": 12,
+      "networks_evaluated": 9,
+      "judged": 1,
+      "scoring_ms": 2233.527891297126,
+      "sql_ms": 56.82137398980558,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 483.7859610124724,
+      "other_ms": 24.009997992834542,
+      "tuple_set_ms": 1.2509579973993823,
+      "join_ms": 55.5704159924062,
+      "query_ms": 2292.3353912949096,
+      "matches_scored": 7,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9512381851673126,
+          "network_id": "t00007-1",
+          "search_ids": [
+            181423
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.7045361995697021,
+          "network_id": "t00007-3",
+          "search_ids": [
+            344098
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.7045361995697021,
+          "network_id": "t00007-3",
+          "search_ids": [
+            554984
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7045361995697021,
+          "network_id": "t00007-3",
+          "search_ids": [
+            899111
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7045361995697021,
+          "network_id": "t00007-3",
+          "search_ids": [
+            968361
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.5384811908006668,
+          "network_id": "t00007-5",
+          "search_ids": [
+            181423,
+            186656,
+            1508998
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.43064098060131073,
+          "network_id": "t00007-9",
+          "search_ids": [
+            180446,
+            189885,
+            554984,
+            1505830
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.43064098060131073,
+          "network_id": "t00007-9",
+          "search_ids": [
+            183257,
+            188061,
+            968361,
+            1509033
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.43064098060131073,
+          "network_id": "t00007-9",
+          "search_ids": [
+            183496,
+            185303,
+            344098,
+            1510405
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.43064098060131073,
+          "network_id": "t00007-9",
+          "search_ids": [
+            183610,
+            188367,
+            899111,
+            1507324
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "8",
+      "query": "1840",
+      "fold": 3,
+      "networks_scored": 1,
+      "networks_evaluated": 1,
+      "judged": 1,
+      "scoring_ms": 3196.962046201952,
+      "sql_ms": 0.02349999704165384,
+      "index_ms": 2461.296379200212,
+      "model_ms": 704.6204150101403,
+      "other_ms": 31.079585991392378,
+      "tuple_set_ms": 0.02349999704165384,
+      "join_ms": 0.0,
+      "query_ms": 3197.0198801987863,
+      "matches_scored": 1,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184570
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184604
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184607
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184628
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184637
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184644
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184680
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184698
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184707
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.029093941673636436,
+          "network_id": "t00008-1",
+          "search_ids": [
+            184717
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "9",
+      "query": "robert falcon scott",
+      "fold": 3,
+      "networks_scored": 97,
+      "networks_evaluated": 35,
+      "judged": 1,
+      "scoring_ms": 10271.971129198937,
+      "sql_ms": 146.27929303242126,
+      "index_ms": 2461.296379200212,
+      "model_ms": 7484.6687079407275,
+      "other_ms": 327.0212900242768,
+      "tuple_set_ms": 1.2658740160986781,
+      "join_ms": 145.0134190163226,
+      "query_ms": 10419.265670197638,
+      "matches_scored": 14,
+      "repeated_networks": 13,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9842907786369324,
+          "network_id": "t00009-1",
+          "search_ids": [
+            183416
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.7514689067999522,
+          "network_id": "t00009-10",
+          "search_ids": [
+            183416,
+            189377,
+            1506360
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.6136223276456197,
+          "network_id": "t00009-3",
+          "search_ids": [
+            257969
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.6136223276456197,
+          "network_id": "t00009-3",
+          "search_ids": [
+            265642
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.6136223276456197,
+          "network_id": "t00009-3",
+          "search_ids": [
+            326455
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.6136223276456197,
+          "network_id": "t00009-3",
+          "search_ids": [
+            412951
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.6136223276456197,
+          "network_id": "t00009-3",
+          "search_ids": [
+            457401
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6136223276456197,
+          "network_id": "t00009-3",
+          "search_ids": [
+            514973
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6136223276456197,
+          "network_id": "t00009-3",
+          "search_ids": [
+            659761
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6136223276456197,
+          "network_id": "t00009-3",
+          "search_ids": [
+            696142
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "10",
+      "query": "monty python",
+      "fold": 2,
+      "networks_scored": 9,
+      "networks_evaluated": 5,
+      "judged": 1,
+      "scoring_ms": 2160.719350303407,
+      "sql_ms": 20.41016499424586,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 414.48678999586264,
+      "other_ms": 18.640462010807823,
+      "tuple_set_ms": 0.009123992640525103,
+      "join_ms": 20.401041001605336,
+      "query_ms": 2181.2554753007134,
+      "matches_scored": 6,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9058173894882202,
+          "network_id": "t00010-1",
+          "search_ids": [
+            184191
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.8053048253059387,
+          "network_id": "t00010-7",
+          "search_ids": [
+            183870,
+            843643
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8053048253059387,
+          "network_id": "t00010-7",
+          "search_ids": [
+            184191,
+            771715
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7077554017305374,
+          "network_id": "t00010-5",
+          "search_ids": [
+            183870,
+            188598,
+            1507099
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7077554017305374,
+          "network_id": "t00010-5",
+          "search_ids": [
+            183886,
+            188612,
+            1509585
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.7077554017305374,
+          "network_id": "t00010-5",
+          "search_ids": [
+            184191,
+            188906,
+            1509885
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.6956359446048737,
+          "network_id": "t00010-3",
+          "search_ids": [
+            256506
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6956359446048737,
+          "network_id": "t00010-3",
+          "search_ids": [
+            276659
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6956359446048737,
+          "network_id": "t00010-3",
+          "search_ids": [
+            334736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6956359446048737,
+          "network_id": "t00010-3",
+          "search_ids": [
+            391973
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "11",
+      "query": "war",
+      "fold": 1,
+      "networks_scored": 4,
+      "networks_evaluated": 1,
+      "judged": 1,
+      "scoring_ms": 10298.577088202,
+      "sql_ms": 0.004624998837243766,
+      "index_ms": 2959.560629200132,
+      "model_ms": 7031.014792009955,
+      "other_ms": 308.03400099102873,
+      "tuple_set_ms": 0.004624998837243766,
+      "join_ms": 0.0,
+      "query_ms": 10298.614047199953,
+      "matches_scored": 4,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179038
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179090
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179126
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179196
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179315
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179328
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179356
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179392
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179433
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.9722005128860474,
+          "network_id": "t00011-1",
+          "search_ids": [
+            179505
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "12",
+      "query": "1760",
+      "fold": 3,
+      "networks_scored": 2,
+      "networks_evaluated": 1,
+      "judged": 1,
+      "scoring_ms": 2756.996337198507,
+      "sql_ms": 0.011542004358489066,
+      "index_ms": 2461.296379200212,
+      "model_ms": 282.6082489846158,
+      "other_ms": 13.123084012477193,
+      "tuple_set_ms": 0.011542004358489066,
+      "join_ms": 0.0,
+      "query_ms": 2757.0392542016634,
+      "matches_scored": 2,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            184544
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            184648
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            184707
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            184734
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            184746
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            184781
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            184997
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            185079
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            185101
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.026660999283194542,
+          "network_id": "t00012-1",
+          "search_ids": [
+            185120
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "13",
+      "query": "malwa madhya pradesh",
+      "fold": 2,
+      "networks_scored": 27,
+      "networks_evaluated": 27,
+      "judged": 1,
+      "scoring_ms": 2097.0249752965174,
+      "sql_ms": 206.41666497976985,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 353.4543310015579,
+      "other_ms": 17.85529601329472,
+      "tuple_set_ms": 1.258084987057373,
+      "join_ms": 205.15857999271248,
+      "query_ms": 2305.4443502944196,
+      "matches_scored": 9,
+      "repeated_networks": 0,
+      "stop_reason": "no network left",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9112128019332886,
+          "network_id": "t00013-1",
+          "search_ids": [
+            184159
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.7733545899391174,
+          "network_id": "t00013-7",
+          "search_ids": [
+            184159,
+            188878,
+            1509857
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.685943067073822,
+          "network_id": "t00013-3",
+          "search_ids": [
+            232739
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.6178005933761597,
+          "network_id": "t00013-18",
+          "search_ids": [
+            180270,
+            185609,
+            232739,
+            1510089
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.20183667354285717,
+          "network_id": "t00013-2",
+          "search_ids": [
+            185609
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.20183667354285717,
+          "network_id": "t00013-2",
+          "search_ids": [
+            185822
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.20183667354285717,
+          "network_id": "t00013-2",
+          "search_ids": [
+            188878
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.20183667354285717,
+          "network_id": "t00013-2",
+          "search_ids": [
+            189703
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "14",
+      "query": "international english",
+      "fold": 4,
+      "networks_scored": 18,
+      "networks_evaluated": 4,
+      "judged": 1,
+      "scoring_ms": 19194.48715829494,
+      "sql_ms": 2.747125006862916,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 16373.574832032318,
+      "other_ms": 729.4569179575774,
+      "tuple_set_ms": 0.4057500045746565,
+      "join_ms": 2.3413750022882596,
+      "query_ms": 19197.406533296453,
+      "matches_scored": 8,
+      "repeated_networks": 3,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9897284507751465,
+          "network_id": "t00014-1",
+          "search_ids": [
+            182943
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            173355,
+            1505915,
+            1508846
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            173355,
+            1508176,
+            1508846
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            174287,
+            1506141,
+            1507599
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            174287,
+            1506141,
+            1508898
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            174287,
+            1506141,
+            1510082
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            174287,
+            1507155,
+            1507599
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            174287,
+            1507155,
+            1508898
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            174287,
+            1507155,
+            1510082
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.9151042103767395,
+          "network_id": "t00014-16",
+          "search_ids": [
+            174287,
+            1507599,
+            1507928
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "15",
+      "query": "swan",
+      "fold": 4,
+      "networks_scored": 3,
+      "networks_evaluated": 2,
+      "judged": 1,
+      "scoring_ms": 2407.287575303053,
+      "sql_ms": 0.003458997525740415,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 301.7765829936252,
+      "other_ms": 13.917208008933812,
+      "tuple_set_ms": 0.003458997525740415,
+      "join_ms": 0.0,
+      "query_ms": 2407.324908299779,
+      "matches_scored": 3,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9903736114501953,
+          "network_id": "t00015-1",
+          "search_ids": [
+            182541
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            504768
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            548022
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            742699
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            887434
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            907838
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            926596
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            976781
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            1016342
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6110080480575562,
+          "network_id": "t00015-3",
+          "search_ids": [
+            1039562
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "16",
+      "query": "tianjin china district beijing",
+      "fold": 0,
+      "networks_scored": 240,
+      "networks_evaluated": 56,
+      "judged": 1,
+      "scoring_ms": 8734.811887804972,
+      "sql_ms": 1120.8545439876616,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 6850.527888047509,
+      "other_ms": 300.0003599736374,
+      "tuple_set_ms": 0.006042006134521216,
+      "join_ms": 1120.848501981527,
+      "query_ms": 9857.494262808905,
+      "matches_scored": 14,
+      "repeated_networks": 193,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.8236723989248276,
+          "network_id": "t00016-49",
+          "search_ids": [
+            179772,
+            184251,
+            188963,
+            1440372,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.8236723989248276,
+          "network_id": "t00016-49",
+          "search_ids": [
+            181582,
+            184251,
+            188963,
+            443535,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8236723989248276,
+          "network_id": "t00016-48",
+          "search_ids": [
+            181789,
+            184251,
+            188963,
+            760035,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.8236723989248276,
+          "network_id": "t00016-49",
+          "search_ids": [
+            181789,
+            184251,
+            188963,
+            1276941,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.8236723989248276,
+          "network_id": "t00016-48",
+          "search_ids": [
+            183733,
+            184251,
+            188963,
+            760081,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.8215486854314804,
+          "network_id": "t00016-70",
+          "search_ids": [
+            183727,
+            184251,
+            188963,
+            760065,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.8215486854314804,
+          "network_id": "t00016-71",
+          "search_ids": [
+            183727,
+            184251,
+            188963,
+            914199,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.7280637919902802,
+          "network_id": "t00016-202",
+          "search_ids": [
+            184251,
+            188963,
+            760035,
+            760065,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.7280637919902802,
+          "network_id": "t00016-202",
+          "search_ids": [
+            184251,
+            188963,
+            760065,
+            760081,
+            1506736
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.7207201421260834,
+          "network_id": "t00016-21",
+          "search_ids": [
+            184251,
+            188963,
+            760035,
+            1506736
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "17",
+      "query": "amazon basin brazil",
+      "fold": 4,
+      "networks_scored": 64,
+      "networks_evaluated": 17,
+      "judged": 1,
+      "scoring_ms": 5793.933033301437,
+      "sql_ms": 963.1135870222352,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 3547.5806280082907,
+      "other_ms": 155.5070769682061,
+      "tuple_set_ms": 0.005707006494048983,
+      "join_ms": 963.1078800157411,
+      "query_ms": 6757.828950298426,
+      "matches_scored": 10,
+      "repeated_networks": 40,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9890570839246114,
+          "network_id": "t00017-37",
+          "search_ids": [
+            180288,
+            183717,
+            550012
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9890570839246114,
+          "network_id": "t00017-38",
+          "search_ids": [
+            180288,
+            183717,
+            874308
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8904802004496256,
+          "network_id": "t00017-25",
+          "search_ids": [
+            180283,
+            183717,
+            189903,
+            551064,
+            1505846
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.8904802004496256,
+          "network_id": "t00017-26",
+          "search_ids": [
+            180283,
+            183717,
+            189903,
+            874591,
+            1505846
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.8904802004496256,
+          "network_id": "t00017-25",
+          "search_ids": [
+            180288,
+            183717,
+            189908,
+            550012,
+            1505852
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.8904802004496256,
+          "network_id": "t00017-26",
+          "search_ids": [
+            180288,
+            183717,
+            189908,
+            874308,
+            1505852
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.8904802004496256,
+          "network_id": "t00017-25",
+          "search_ids": [
+            180333,
+            183717,
+            189819,
+            570096,
+            1510814
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.8904802004496256,
+          "network_id": "t00017-26",
+          "search_ids": [
+            180333,
+            183717,
+            189819,
+            874312,
+            1510814
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.8303499420483907,
+          "network_id": "t00017-7",
+          "search_ids": [
+            180288,
+            550012
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.7703347007433573,
+          "network_id": "t00017-13",
+          "search_ids": [
+            183717,
+            188476,
+            874308,
+            1507134
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "18",
+      "query": "gas tungsten arc welding metal shield",
+      "fold": 1,
+      "networks_scored": 1023,
+      "networks_evaluated": 71,
+      "judged": 1,
+      "scoring_ms": 10871.643629203027,
+      "sql_ms": 4485.271002005902,
+      "index_ms": 2959.560629200132,
+      "model_ms": 7589.120912998624,
+      "other_ms": 326.915501995245,
+      "tuple_set_ms": 0.019624989363364875,
+      "join_ms": 4485.251377016539,
+      "query_ms": 15360.868046199903,
+      "matches_scored": 19,
+      "repeated_networks": 624,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.8054042458534241,
+          "network_id": "t00018-495",
+          "search_ids": [
+            180058,
+            180259,
+            185894,
+            1444467,
+            1509888
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.8054042458534241,
+          "network_id": "t00018-496",
+          "search_ids": [
+            180058,
+            180259,
+            185894,
+            1444787,
+            1509888
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8054042458534241,
+          "network_id": "t00018-524",
+          "search_ids": [
+            180259,
+            182855,
+            185894,
+            1080006,
+            1509888
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.8054042458534241,
+          "network_id": "t00018-523",
+          "search_ids": [
+            180259,
+            182855,
+            185894,
+            1444483,
+            1509888
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.796265184879303,
+          "network_id": "t00018-120",
+          "search_ids": [
+            180259,
+            185894,
+            1444467,
+            1509888
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.796265184879303,
+          "network_id": "t00018-120",
+          "search_ids": [
+            180259,
+            185894,
+            1444483,
+            1509888
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.7960271835327148,
+          "network_id": "t00018-74",
+          "search_ids": [
+            180058,
+            185891,
+            1444787,
+            1509884
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.7868881225585938,
+          "network_id": "t00018-623",
+          "search_ids": [
+            180058,
+            185891,
+            1444755,
+            1444787,
+            1509884
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.7868881225585938,
+          "network_id": "t00018-623",
+          "search_ids": [
+            180259,
+            185894,
+            1444467,
+            1444471,
+            1509888
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.7868881225585938,
+          "network_id": "t00018-623",
+          "search_ids": [
+            180259,
+            185894,
+            1444471,
+            1444483,
+            1509888
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "19",
+      "query": "moorhen gallinula bird",
+      "fold": 1,
+      "networks_scored": 20,
+      "networks_evaluated": 20,
+      "judged": 1,
+      "scoring_ms": 4898.702338193834,
+      "sql_ms": 328.74400197761133,
+      "index_ms": 2959.560629200132,
+      "model_ms": 1859.5284999464639,
+      "other_ms": 81.75470706919441,
+      "tuple_set_ms": 1.2502920071710832,
+      "join_ms": 327.49370997044025,
+      "query_ms": 5229.587838193402,
+      "matches_scored": 9,
+      "repeated_networks": 7,
+      "stop_reason": "no network left",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.6542677879333496,
+          "network_id": "t00019-14",
+          "search_ids": [
+            183636,
+            184211,
+            188926,
+            767080,
+            1506849
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.528079609076182,
+          "network_id": "t00019-11",
+          "search_ids": [
+            184211,
+            188926,
+            767080,
+            1506849
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.4277287522951762,
+          "network_id": "t00019-4",
+          "search_ids": [
+            184211,
+            188926,
+            1506849
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "score": 0.40817983945210773,
+          "network_id": "t00019-19",
+          "search_ids": [
+            184211,
+            188926,
+            653139,
+            767080,
+            1506849
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.2187501663963,
+          "network_id": "t00019-6",
+          "search_ids": [
+            183217,
+            188025,
+            976664,
+            1507572
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.2187501663963,
+          "network_id": "t00019-6",
+          "search_ids": [
+            183217,
+            188025,
+            976757,
+            1507572
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.2187501663963,
+          "network_id": "t00019-6",
+          "search_ids": [
+            183217,
+            188025,
+            976787,
+            1507572
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.11839930961529414,
+          "network_id": "t00019-1",
+          "search_ids": [
+            188025
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.11839930961529414,
+          "network_id": "t00019-1",
+          "search_ids": [
+            188926
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "20",
+      "query": "european hawfinch",
+      "fold": 2,
+      "networks_scored": 11,
+      "networks_evaluated": 11,
+      "judged": 1,
+      "scoring_ms": 8221.875058300793,
+      "sql_ms": 273.79095901414985,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 6227.909045046545,
+      "other_ms": 268.0359959413181,
+      "tuple_set_ms": 1.2874580133939162,
+      "join_ms": 272.50350100075593,
+      "query_ms": 8497.45405830181,
+      "matches_scored": 6,
+      "repeated_networks": 4,
+      "stop_reason": "no network left",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.780947744846344,
+          "network_id": "t00020-2",
+          "search_ids": [
+            180225,
+            189512,
+            1506204
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.3146703833481297,
+          "network_id": "t00020-1",
+          "search_ids": [
+            189512
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "21",
+      "query": "hilda of whitby christian saint",
+      "fold": 2,
+      "networks_scored": 257,
+      "networks_evaluated": 257,
+      "judged": 1,
+      "scoring_ms": 8559.195183300471,
+      "sql_ms": 2660.0782140230876,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 6549.621706079051,
+      "other_ms": 290.2517889015144,
+      "tuple_set_ms": 1.301377014897298,
+      "join_ms": 2658.7768370081903,
+      "query_ms": 11227.66976730345,
+      "matches_scored": 14,
+      "repeated_networks": 196,
+      "stop_reason": "no network left",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.6598252952098846,
+          "network_id": "t00021-4",
+          "search_ids": [
+            181609,
+            189591,
+            1510579
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.5138849467039108,
+          "network_id": "t00021-9",
+          "search_ids": [
+            179534,
+            184983,
+            408290,
+            1510672
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.5138849467039108,
+          "network_id": "t00021-9",
+          "search_ids": [
+            179927,
+            185337,
+            337250,
+            1510296
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.301478068344295,
+          "network_id": "t00021-3",
+          "search_ids": [
+            179682,
+            185121,
+            1510647
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.19438512157648802,
+          "network_id": "t00021-1",
+          "search_ids": [
+            184983
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.19438512157648802,
+          "network_id": "t00021-1",
+          "search_ids": [
+            185121
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.19438512157648802,
+          "network_id": "t00021-1",
+          "search_ids": [
+            185337
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.19438512157648802,
+          "network_id": "t00021-1",
+          "search_ids": [
+            189591
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "22",
+      "query": "roman eifel aqueduct",
+      "fold": 1,
+      "networks_scored": 60,
+      "networks_evaluated": 44,
+      "judged": 1,
+      "scoring_ms": 8061.481170197658,
+      "sql_ms": 805.3278389998013,
+      "index_ms": 2959.560629200132,
+      "model_ms": 4892.6511210083845,
+      "other_ms": 212.957996991463,
+      "tuple_set_ms": 1.3114590037730522,
+      "join_ms": 804.0163799960283,
+      "query_ms": 8870.497586199781,
+      "matches_scored": 10,
+      "repeated_networks": 34,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9598398208618164,
+          "network_id": "t00022-38",
+          "search_ids": [
+            179364,
+            181511,
+            427922
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9598398208618164,
+          "network_id": "t00022-39",
+          "search_ids": [
+            174287,
+            179364,
+            182093,
+            1505905,
+            1508180
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9598398208618164,
+          "network_id": "t00022-39",
+          "search_ids": [
+            174287,
+            179364,
+            183122,
+            1505905,
+            1510341
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9598398208618164,
+          "network_id": "t00022-39",
+          "search_ids": [
+            174287,
+            179364,
+            183481,
+            1505905,
+            1510377
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.9338007767995199,
+          "network_id": "t00022-6",
+          "search_ids": [
+            179364,
+            427922
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.8446222345034281,
+          "network_id": "t00022-50",
+          "search_ids": [
+            179364,
+            359167,
+            427922
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.7639654576778412,
+          "network_id": "t00022-2",
+          "search_ids": [
+            179364,
+            184897,
+            1505905
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 8,
+          "score": 0.6159848421812057,
+          "network_id": "t00022-17",
+          "search_ids": [
+            179364,
+            184897,
+            427922,
+            1505905
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.5813367466131846,
+          "network_id": "t00022-12",
+          "search_ids": [
+            179829,
+            185231,
+            359167,
+            1510473
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.5251466304374238,
+          "network_id": "t00022-54",
+          "search_ids": [
+            179364,
+            184897,
+            359167,
+            427922,
+            1505905
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "23",
+      "query": "fsa financial services authority",
+      "fold": 3,
+      "networks_scored": 63,
+      "networks_evaluated": 63,
+      "judged": 1,
+      "scoring_ms": 13751.603129201249,
+      "sql_ms": 269.4709140341729,
+      "index_ms": 2461.296379200212,
+      "model_ms": 10814.800504987943,
+      "other_ms": 478.33599797741044,
+      "tuple_set_ms": 1.3983740209368989,
+      "join_ms": 268.072540013236,
+      "query_ms": 14023.903796199738,
+      "matches_scored": 13,
+      "repeated_networks": 9,
+      "stop_reason": "no network left",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.7489122813567519,
+          "network_id": "t00023-2",
+          "search_ids": [
+            181982,
+            187112,
+            1508564
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.5921122496947646,
+          "network_id": "t00023-15",
+          "search_ids": [
+            181707,
+            189620,
+            616178,
+            1506167
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.5921122496947646,
+          "network_id": "t00023-15",
+          "search_ids": [
+            182947,
+            187848,
+            1018002,
+            1507831
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.5921122496947646,
+          "network_id": "t00023-15",
+          "search_ids": [
+            183818,
+            188545,
+            855441,
+            1507190
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.3087127944454551,
+          "network_id": "t00023-1",
+          "search_ids": [
+            187112
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.3087127944454551,
+          "network_id": "t00023-1",
+          "search_ids": [
+            187848
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.3087127944454551,
+          "network_id": "t00023-1",
+          "search_ids": [
+            188545
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.3087127944454551,
+          "network_id": "t00023-1",
+          "search_ids": [
+            189620
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "24",
+      "query": "lance armstrong tour de france",
+      "fold": 1,
+      "networks_scored": 1202,
+      "networks_evaluated": 23,
+      "judged": 1,
+      "scoring_ms": 25883.345712196024,
+      "sql_ms": 1012.8960050060414,
+      "index_ms": 2959.560629200132,
+      "model_ms": 21964.85695899173,
+      "other_ms": 959.7809939950821,
+      "tuple_set_ms": 0.009540985047351569,
+      "join_ms": 1012.886464020994,
+      "query_ms": 26897.094587192987,
+      "matches_scored": 19,
+      "repeated_networks": 951,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9581094026565552,
+          "network_id": "t00024-562",
+          "search_ids": [
+            183266,
+            184528,
+            706545
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9581094026565552,
+          "network_id": "t00024-561",
+          "search_ids": [
+            183266,
+            184528,
+            966102
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9408102393150329,
+          "network_id": "t00024-13",
+          "search_ids": [
+            184528,
+            706545
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9309930920600891,
+          "network_id": "t00024-1073",
+          "search_ids": [
+            184528,
+            706538,
+            706545
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.9309930920600891,
+          "network_id": "t00024-1074",
+          "search_ids": [
+            184528,
+            706545,
+            1136094
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.9309930920600891,
+          "network_id": "t00024-1074",
+          "search_ids": [
+            184528,
+            706545,
+            1186145
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.9309930920600891,
+          "network_id": "t00024-1074",
+          "search_ids": [
+            184528,
+            706545,
+            1279477
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.9309930920600891,
+          "network_id": "t00024-1074",
+          "search_ids": [
+            184528,
+            706545,
+            1382760
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.9309930920600891,
+          "network_id": "t00024-1074",
+          "search_ids": [
+            184528,
+            706545,
+            1385726
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.9309930920600891,
+          "network_id": "t00024-1074",
+          "search_ids": [
+            184528,
+            706545,
+            1468797
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "25",
+      "query": "soviet history of russia",
+      "fold": 2,
+      "networks_scored": 63,
+      "networks_evaluated": 14,
+      "judged": 1,
+      "scoring_ms": 19186.710558303457,
+      "sql_ms": 22.515375996590592,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 16729.328669098322,
+      "other_ms": 729.9470389043563,
+      "tuple_set_ms": 0.014960009139031172,
+      "join_ms": 22.50041598745156,
+      "query_ms": 19209.509142299066,
+      "matches_scored": 12,
+      "repeated_networks": 9,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9498358170191447,
+          "network_id": "t00025-1",
+          "search_ids": [
+            180970
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9262619217236837,
+          "network_id": "t00025-4",
+          "search_ids": [
+            180970,
+            189695,
+            1506099
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9262619217236837,
+          "network_id": "t00025-4",
+          "search_ids": [
+            181517,
+            189550,
+            1506240
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "score": 0.92357337474823,
+          "network_id": "t00025-7",
+          "search_ids": [
+            184225,
+            188900,
+            1509879
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.9084443847338358,
+          "network_id": "t00025-10",
+          "search_ids": [
+            180970,
+            598108
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.9084443847338358,
+          "network_id": "t00025-10",
+          "search_ids": [
+            181517,
+            634822
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.9084443847338358,
+          "network_id": "t00025-10",
+          "search_ids": [
+            181517,
+            634856
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.9084443847338358,
+          "network_id": "t00025-10",
+          "search_ids": [
+            181517,
+            634885
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.9084443847338358,
+          "network_id": "t00025-10",
+          "search_ids": [
+            181517,
+            635124
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.8999994794527689,
+          "network_id": "t00025-8",
+          "search_ids": [
+            180221,
+            188876,
+            1506803
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "26",
+      "query": "separation of powers",
+      "fold": 0,
+      "networks_scored": 9,
+      "networks_evaluated": 9,
+      "judged": 1,
+      "scoring_ms": 5585.501095801737,
+      "sql_ms": 18.146542010072153,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 3827.3048310293234,
+      "other_ms": 172.35354296281002,
+      "tuple_set_ms": 0.10775200644275174,
+      "join_ms": 18.0387900036294,
+      "query_ms": 5603.916386802302,
+      "matches_scored": 6,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9677334725856781,
+          "network_id": "t00026-1",
+          "search_ids": [
+            182426
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.9480767548084259,
+          "network_id": "t00026-6",
+          "search_ids": [
+            182426,
+            1508452
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.927965521812439,
+          "network_id": "t00026-3",
+          "search_ids": [
+            1508452
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.8796325325965881,
+          "network_id": "t00026-5",
+          "search_ids": [
+            182426,
+            187481,
+            1508452
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.8599758148193359,
+          "network_id": "t00026-8",
+          "search_ids": [
+            187481,
+            1508452
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.6897545456886292,
+          "network_id": "t00026-2",
+          "search_ids": [
+            184544
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.6897545456886292,
+          "network_id": "t00026-2",
+          "search_ids": [
+            184610
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6897545456886292,
+          "network_id": "t00026-2",
+          "search_ids": [
+            184637
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6897545456886292,
+          "network_id": "t00026-2",
+          "search_ids": [
+            184656
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6897545456886292,
+          "network_id": "t00026-2",
+          "search_ids": [
+            184823
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "27",
+      "query": "bank of china",
+      "fold": 1,
+      "networks_scored": 15,
+      "networks_evaluated": 4,
+      "judged": 1,
+      "scoring_ms": 9890.900837200752,
+      "sql_ms": 47.74104199896101,
+      "index_ms": 2959.560629200132,
+      "model_ms": 6648.177538001619,
+      "other_ms": 283.543377998285,
+      "tuple_set_ms": 1.4327499957289547,
+      "join_ms": 46.308292003232054,
+      "query_ms": 9939.022587198997,
+      "matches_scored": 7,
+      "repeated_networks": 4,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9618247449398041,
+          "network_id": "t00027-1",
+          "search_ids": [
+            183570
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.9467456042766571,
+          "network_id": "t00027-6",
+          "search_ids": [
+            179626,
+            389423
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9467456042766571,
+          "network_id": "t00027-6",
+          "search_ids": [
+            181627,
+            1251479
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9467456042766571,
+          "network_id": "t00027-6",
+          "search_ids": [
+            183570,
+            903574
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.9467456042766571,
+          "network_id": "t00027-6",
+          "search_ids": [
+            183570,
+            903576
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.9240928292274475,
+          "network_id": "t00027-5",
+          "search_ids": [
+            181582,
+            443298
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.9240928292274475,
+          "network_id": "t00027-5",
+          "search_ids": [
+            183570,
+            903573
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.9240928292274475,
+          "network_id": "t00027-5",
+          "search_ids": [
+            183570,
+            903581
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.9090136885643005,
+          "network_id": "t00027-12",
+          "search_ids": [
+            179074,
+            554102,
+            554384
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.9090136885643005,
+          "network_id": "t00027-12",
+          "search_ids": [
+            179074,
+            554119,
+            554384
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "28",
+      "query": "zelda series",
+      "fold": 3,
+      "networks_scored": 12,
+      "networks_evaluated": 12,
+      "judged": 1,
+      "scoring_ms": 9807.89046219943,
+      "sql_ms": 87.0400019994122,
+      "index_ms": 2461.296379200212,
+      "model_ms": 7040.401836973615,
+      "other_ms": 308.29928602906875,
+      "tuple_set_ms": 1.2976669895579107,
+      "join_ms": 85.74233500985429,
+      "query_ms": 9897.037504202308,
+      "matches_scored": 7,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.984412282705307,
+          "network_id": "t00028-1",
+          "search_ids": [
+            184314
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.5720072910189629,
+          "network_id": "t00028-5",
+          "search_ids": [
+            184314,
+            189012,
+            1509993
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.5506926327943802,
+          "network_id": "t00028-3",
+          "search_ids": [
+            492182
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.5506926327943802,
+          "network_id": "t00028-3",
+          "search_ids": [
+            1233675
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.320232130587101,
+          "network_id": "t00028-9",
+          "search_ids": [
+            179423,
+            184579,
+            492182,
+            1511040
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.320232130587101,
+          "network_id": "t00028-9",
+          "search_ids": [
+            181729,
+            186911,
+            1233675,
+            1508812
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.31998687237501144,
+          "network_id": "t00028-10",
+          "search_ids": [
+            182483,
+            187527,
+            1093126,
+            1508108
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.08952637016773224,
+          "network_id": "t00028-2",
+          "search_ids": [
+            184579
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.08952637016773224,
+          "network_id": "t00028-2",
+          "search_ids": [
+            185682
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.08952637016773224,
+          "network_id": "t00028-2",
+          "search_ids": [
+            186377
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "29",
+      "query": "solomons battle",
+      "fold": 1,
+      "networks_scored": 12,
+      "networks_evaluated": 9,
+      "judged": 1,
+      "scoring_ms": 6787.065338206594,
+      "sql_ms": 69.1451269958634,
+      "index_ms": 2959.560629200132,
+      "model_ms": 3668.056335998699,
+      "other_ms": 161.35712101095123,
+      "tuple_set_ms": 1.4123340006335638,
+      "join_ms": 67.73279299522983,
+      "query_ms": 6858.119213205646,
+      "matches_scored": 7,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9665710628032684,
+          "network_id": "t00029-1",
+          "search_ids": [
+            183656
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.7709149420261383,
+          "network_id": "t00029-6",
+          "search_ids": [
+            183783,
+            861606
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.7652381658554077,
+          "network_id": "t00029-7",
+          "search_ids": [
+            183656,
+            882797
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7652381658554077,
+          "network_id": "t00029-7",
+          "search_ids": [
+            183656,
+            882943
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.5695820450782776,
+          "network_id": "t00029-3",
+          "search_ids": [
+            861606
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.5695820450782776,
+          "network_id": "t00029-3",
+          "search_ids": [
+            869139
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.4906847644597292,
+          "network_id": "t00029-5",
+          "search_ids": [
+            183656,
+            188437,
+            1507248
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.48515074409078807,
+          "network_id": "t00029-4",
+          "search_ids": [
+            181556,
+            186792,
+            1508836
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.48515074409078807,
+          "network_id": "t00029-4",
+          "search_ids": [
+            183783,
+            188519,
+            1507171
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.29502864368259907,
+          "network_id": "t00029-9",
+          "search_ids": [
+            183754,
+            188493,
+            869139,
+            1509469
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "30",
+      "query": "george v",
+      "fold": 3,
+      "networks_scored": 5,
+      "networks_evaluated": 1,
+      "judged": 1,
+      "scoring_ms": 7566.517712196946,
+      "sql_ms": 0.002959000994451344,
+      "index_ms": 2461.296379200212,
+      "model_ms": 4891.608787002042,
+      "other_ms": 213.64221199473832,
+      "tuple_set_ms": 0.002959000994451344,
+      "join_ms": 0.0,
+      "query_ms": 7566.550337197987,
+      "matches_scored": 5,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            179123
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            179125
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            179193
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            179244
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 5,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            179460
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            179950
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            179997
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            180007
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            180018
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.9843471050262451,
+          "network_id": "t00030-2",
+          "search_ids": [
+            180458
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "31",
+      "query": "amda seyon i",
+      "fold": 0,
+      "networks_scored": 4,
+      "networks_evaluated": 4,
+      "judged": 1,
+      "scoring_ms": 1614.7929298072995,
+      "sql_ms": 3.574289999960456,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 26.80116699775681,
+      "other_ms": 1.9629190137493424,
+      "tuple_set_ms": 0.004706998879555613,
+      "join_ms": 3.5695830010809004,
+      "query_ms": 1618.4498468115635,
+      "matches_scored": 4,
+      "repeated_networks": 0,
+      "stop_reason": "no network left",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9597436487674713,
+          "network_id": "t00031-1",
+          "search_ids": [
+            179000
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.481523048132658,
+          "network_id": "t00031-4",
+          "search_ids": [
+            179000,
+            189881,
+            1505825
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.003040919778868556,
+          "network_id": "t00031-2",
+          "search_ids": [
+            185745
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.003040919778868556,
+          "network_id": "t00031-2",
+          "search_ids": [
+            189881
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "32",
+      "query": "galveston hurricane",
+      "fold": 0,
+      "networks_scored": 16,
+      "networks_evaluated": 6,
+      "judged": 1,
+      "scoring_ms": 2426.7996377944655,
+      "sql_ms": 32.029375979618635,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 804.3071280117147,
+      "other_ms": 36.71262200077763,
+      "tuple_set_ms": 1.2735009877360426,
+      "join_ms": 30.755874991882592,
+      "query_ms": 2459.160596792208,
+      "matches_scored": 8,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9787037670612335,
+          "network_id": "t00032-1",
+          "search_ids": [
+            179022
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.9638895690441132,
+          "network_id": "t00032-10",
+          "search_ids": [
+            179022,
+            1509756
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9266078770160675,
+          "network_id": "t00032-8",
+          "search_ids": [
+            179022,
+            1437577
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9266078770160675,
+          "network_id": "t00032-8",
+          "search_ids": [
+            179022,
+            1437581
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.8902586102485657,
+          "network_id": "t00032-7",
+          "search_ids": [
+            180212,
+            252379
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.8902586102485657,
+          "network_id": "t00032-7",
+          "search_ids": [
+            180955,
+            603474
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.8381627202033997,
+          "network_id": "t00032-3",
+          "search_ids": [
+            252379
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.8381627202033997,
+          "network_id": "t00032-3",
+          "search_ids": [
+            256263
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.8381627202033997,
+          "network_id": "t00032-3",
+          "search_ids": [
+            603474
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.8381627202033997,
+          "network_id": "t00032-3",
+          "search_ids": [
+            649543
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "33",
+      "query": "dover cliffs",
+      "fold": 2,
+      "networks_scored": 9,
+      "networks_evaluated": 6,
+      "judged": 1,
+      "scoring_ms": 3013.847266297671,
+      "sql_ms": 46.035124018089846,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 1230.3321679864894,
+      "other_ms": 57.34858299547341,
+      "tuple_set_ms": 1.256958013982512,
+      "join_ms": 44.778166004107334,
+      "query_ms": 3061.4339332998497,
+      "matches_scored": 6,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9456512629985809,
+          "network_id": "t00033-1",
+          "search_ids": [
+            179030
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.8077763020992279,
+          "network_id": "t00033-5",
+          "search_ids": [
+            179030,
+            184567,
+            1511028
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8077763020992279,
+          "network_id": "t00033-5",
+          "search_ids": [
+            180613,
+            186007,
+            1509695
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7933076620101929,
+          "network_id": "t00033-7",
+          "search_ids": [
+            180613,
+            1421292
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7915137410163879,
+          "network_id": "t00033-6",
+          "search_ids": [
+            179030,
+            494090
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.6536387801170349,
+          "network_id": "t00033-8",
+          "search_ids": [
+            179030,
+            184567,
+            494090,
+            1511028
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.6536387801170349,
+          "network_id": "t00033-8",
+          "search_ids": [
+            180393,
+            185275,
+            349500,
+            1510376
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6536387801170349,
+          "network_id": "t00033-8",
+          "search_ids": [
+            180434,
+            184922,
+            423461,
+            1510769
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6536387801170349,
+          "network_id": "t00033-8",
+          "search_ids": [
+            180613,
+            186007,
+            1421292,
+            1509695
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6536387801170349,
+          "network_id": "t00033-8",
+          "search_ids": [
+            182078,
+            189467,
+            652681,
+            1506301
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "34",
+      "query": "somalia war",
+      "fold": 2,
+      "networks_scored": 16,
+      "networks_evaluated": 7,
+      "judged": 1,
+      "scoring_ms": 9492.90397529985,
+      "sql_ms": 43.31274801370455,
+      "index_ms": 1727.7180582997971,
+      "model_ms": 7437.938589988335,
+      "other_ms": 327.6459539993084,
+      "tuple_set_ms": 1.2553740089060739,
+      "join_ms": 42.057374004798476,
+      "query_ms": 9536.615350301145,
+      "matches_scored": 8,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9524410963058472,
+          "network_id": "t00034-1",
+          "search_ids": [
+            179038
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.9361861348152161,
+          "network_id": "t00034-10",
+          "search_ids": [
+            179038,
+            1511110
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8535925149917603,
+          "network_id": "t00034-8",
+          "search_ids": [
+            182193,
+            1140171
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.8535925149917603,
+          "network_id": "t00034-8",
+          "search_ids": [
+            182193,
+            1140174
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.8535925149917603,
+          "network_id": "t00034-8",
+          "search_ids": [
+            182193,
+            1140185
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.8497268259525299,
+          "network_id": "t00034-6",
+          "search_ids": [
+            179038,
+            184562,
+            1511110
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.8497268259525299,
+          "network_id": "t00034-6",
+          "search_ids": [
+            182193,
+            187314,
+            1508322
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.8351362347602844,
+          "network_id": "t00034-7",
+          "search_ids": [
+            179038,
+            495152
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.8188812732696533,
+          "network_id": "t00034-16",
+          "search_ids": [
+            179038,
+            495152,
+            1511110
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.8188812732696533,
+          "network_id": "t00034-16",
+          "search_ids": [
+            180277,
+            551849,
+            1505843
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "35",
+      "query": "william pitt",
+      "fold": 1,
+      "networks_scored": 20,
+      "networks_evaluated": 9,
+      "judged": 1,
+      "scoring_ms": 9148.476587195182,
+      "sql_ms": 52.68350198457483,
+      "index_ms": 2959.560629200132,
+      "model_ms": 5927.6341200384195,
+      "other_ms": 261.7841279716231,
+      "tuple_set_ms": 1.326249992416706,
+      "join_ms": 51.357251992158126,
+      "query_ms": 9201.66237919475,
+      "matches_scored": 9,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9621627032756805,
+          "network_id": "t00035-1",
+          "search_ids": [
+            179043
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.900307834148407,
+          "network_id": "t00035-4",
+          "search_ids": [
+            1506536
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8995017111301422,
+          "network_id": "t00035-11",
+          "search_ids": [
+            179043,
+            493668
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.8417291939258575,
+          "network_id": "t00035-3",
+          "search_ids": [
+            219577
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.8417291939258575,
+          "network_id": "t00035-3",
+          "search_ids": [
+            220805
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.8417291939258575,
+          "network_id": "t00035-3",
+          "search_ids": [
+            247386
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.8417291939258575,
+          "network_id": "t00035-3",
+          "search_ids": [
+            254083
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.8417291939258575,
+          "network_id": "t00035-3",
+          "search_ids": [
+            258314
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.8417291939258575,
+          "network_id": "t00035-3",
+          "search_ids": [
+            285724
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.8417291939258575,
+          "network_id": "t00035-3",
+          "search_ids": [
+            380024
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "36",
+      "query": "soviet casualties world war ii",
+      "fold": 3,
+      "networks_scored": 482,
+      "networks_evaluated": 44,
+      "judged": 11,
+      "scoring_ms": 32099.64758819624,
+      "sql_ms": 1939.276880963007,
+      "index_ms": 2461.296379200212,
+      "model_ms": 28401.87921813049,
+      "other_ms": 1239.2582348984433,
+      "tuple_set_ms": 0.009041992598213255,
+      "join_ms": 1939.2678389704088,
+      "query_ms": 34041.71071319215,
+      "matches_scored": 18,
+      "repeated_networks": 258,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.7861890587955713,
+          "network_id": "t00036-285",
+          "search_ids": [
+            179392,
+            182671,
+            187690,
+            425779,
+            1507950
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.7861890587955713,
+          "network_id": "t00036-284",
+          "search_ids": [
+            179392,
+            184225,
+            188900,
+            773186,
+            1509879
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.7861890587955713,
+          "network_id": "t00036-284",
+          "search_ids": [
+            179433,
+            181292,
+            186605,
+            1297388,
+            1507570
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7861890587955713,
+          "network_id": "t00036-285",
+          "search_ids": [
+            179433,
+            182671,
+            187690,
+            461941,
+            1507950
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7861890587955713,
+          "network_id": "t00036-284",
+          "search_ids": [
+            179433,
+            182671,
+            187690,
+            1056210,
+            1507950
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.7861890587955713,
+          "network_id": "t00036-284",
+          "search_ids": [
+            179433,
+            184225,
+            188900,
+            773187,
+            1509879
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.6561452601104975,
+          "network_id": "t00036-291",
+          "search_ids": [
+            179433,
+            181292,
+            184738,
+            1297388,
+            1510895
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6251975301653147,
+          "network_id": "t00036-45",
+          "search_ids": [
+            179392,
+            184912,
+            425779,
+            1510757
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6251975301653147,
+          "network_id": "t00036-45",
+          "search_ids": [
+            179433,
+            184738,
+            461941,
+            1510895
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6056019220501184,
+          "network_id": "t00036-244",
+          "search_ids": [
+            179315,
+            181292,
+            186605,
+            1297387,
+            1507570
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "37",
+      "query": "dam lake mead",
+      "fold": 1,
+      "networks_scored": 76,
+      "networks_evaluated": 17,
+      "judged": 8,
+      "scoring_ms": 6268.536296201637,
+      "sql_ms": 602.6665400131606,
+      "index_ms": 2959.560629200132,
+      "model_ms": 3173.9200839729165,
+      "other_ms": 135.64729301288025,
+      "tuple_set_ms": 0.0052090108511038125,
+      "join_ms": 602.6613310023095,
+      "query_ms": 6871.794546199089,
+      "matches_scored": 11,
+      "repeated_networks": 43,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9564493497212728,
+          "network_id": "t00037-47",
+          "search_ids": [
+            180106,
+            183238,
+            972112
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9564493497212728,
+          "network_id": "t00037-46",
+          "search_ids": [
+            181966,
+            183238,
+            631593
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9564493497212728,
+          "network_id": "t00037-47",
+          "search_ids": [
+            181966,
+            183238,
+            971788
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9219129880269369,
+          "network_id": "t00037-6",
+          "search_ids": [
+            183238,
+            971788
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.9219129880269369,
+          "network_id": "t00037-6",
+          "search_ids": [
+            183238,
+            972112
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.897331158320109,
+          "network_id": "t00037-7",
+          "search_ids": [
+            181966,
+            631593
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.896614154179891,
+          "network_id": "t00037-51",
+          "search_ids": [
+            183238,
+            399730,
+            971788
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.896614154179891,
+          "network_id": "t00037-51",
+          "search_ids": [
+            183238,
+            608190,
+            971788
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.896614154179891,
+          "network_id": "t00037-51",
+          "search_ids": [
+            183238,
+            631593,
+            971788
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.896614154179891,
+          "network_id": "t00037-51",
+          "search_ids": [
+            183238,
+            971788,
+            1476344
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "38",
+      "query": "irrational number",
+      "fold": 4,
+      "networks_scored": 12,
+      "networks_evaluated": 6,
+      "judged": 13,
+      "scoring_ms": 12764.8908253017,
+      "sql_ms": 32.426375000795815,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 10218.27733903774,
+      "other_ms": 455.33449495997047,
+      "tuple_set_ms": 1.2711659946944565,
+      "join_ms": 31.15520900610136,
+      "query_ms": 12797.665867298201,
+      "matches_scored": 7,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9883652925491333,
+          "network_id": "t00038-1",
+          "search_ids": [
+            183158
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.8824875950813293,
+          "network_id": "t00038-7",
+          "search_ids": [
+            183158,
+            984785
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8824875950813293,
+          "network_id": "t00038-7",
+          "search_ids": [
+            183158,
+            984795
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.8824875950813293,
+          "network_id": "t00038-7",
+          "search_ids": [
+            183158,
+            984796
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.8044134676456451,
+          "network_id": "t00038-6",
+          "search_ids": [
+            181312,
+            1295013
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.8044134676456451,
+          "network_id": "t00038-6",
+          "search_ids": [
+            181681,
+            1241985
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.8044134676456451,
+          "network_id": "t00038-6",
+          "search_ids": [
+            182034,
+            1172604
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.8044134676456451,
+          "network_id": "t00038-6",
+          "search_ids": [
+            182580,
+            659668
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.8044134676456451,
+          "network_id": "t00038-6",
+          "search_ids": [
+            183295,
+            673581
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6985357701778412,
+          "network_id": "t00038-3",
+          "search_ids": [
+            435201
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "39",
+      "query": "mona lisa artist",
+      "fold": 0,
+      "networks_scored": 18,
+      "networks_evaluated": 4,
+      "judged": 8,
+      "scoring_ms": 4336.161637800251,
+      "sql_ms": 53.303460008464754,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 2635.953786004393,
+      "other_ms": 115.63083699002163,
+      "tuple_set_ms": 1.2480840014177375,
+      "join_ms": 52.055376007047016,
+      "query_ms": 4390.999553802976,
+      "matches_scored": 8,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.8397075136502584,
+          "network_id": "t00039-2",
+          "search_ids": [
+            183941,
+            188665,
+            1507034
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            179215,
+            185903,
+            1442858,
+            1509729
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            180382,
+            189862,
+            559785,
+            1505805
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            180400,
+            185710,
+            1494223,
+            1506708
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            180752,
+            185624,
+            223545,
+            1510098
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            180880,
+            186245,
+            1366242,
+            1507234
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            180979,
+            186325,
+            1351847,
+            1509269
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            181334,
+            186586,
+            1301589,
+            1509065
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            181584,
+            185696,
+            1502082,
+            1509996
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.7326368888219198,
+          "network_id": "t00039-8",
+          "search_ids": [
+            181598,
+            189506,
+            644682,
+            1506193
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "40",
+      "query": "spanish flu",
+      "fold": 4,
+      "networks_scored": 4,
+      "networks_evaluated": 4,
+      "judged": 11,
+      "scoring_ms": 5281.845533294836,
+      "sql_ms": 30.486251002002973,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 3058.0870829580817,
+      "other_ms": 133.60433303023456,
+      "tuple_set_ms": 1.2419600097928196,
+      "join_ms": 29.244290992210153,
+      "query_ms": 5313.805325290014,
+      "matches_scored": 5,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.2870007767342031,
+          "network_id": "t00040-3",
+          "search_ids": [
+            179196,
+            184613,
+            484904,
+            1511071
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.2870007767342031,
+          "network_id": "t00040-3",
+          "search_ids": [
+            181348,
+            189654,
+            609064,
+            1506061
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.2870007767342031,
+          "network_id": "t00040-3",
+          "search_ids": [
+            184040,
+            188736,
+            811244,
+            1509713
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.09562738379463553,
+          "network_id": "t00040-1",
+          "search_ids": [
+            184613
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.09562738379463553,
+          "network_id": "t00040-1",
+          "search_ids": [
+            184722
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.09562738379463553,
+          "network_id": "t00040-1",
+          "search_ids": [
+            185023
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.09562738379463553,
+          "network_id": "t00040-1",
+          "search_ids": [
+            185133
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.09562738379463553,
+          "network_id": "t00040-1",
+          "search_ids": [
+            185577
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.09562738379463553,
+          "network_id": "t00040-1",
+          "search_ids": [
+            185583
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 10,
+          "score": 0.09562738379463553,
+          "network_id": "t00040-1",
+          "search_ids": [
+            185648
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "41",
+      "query": "exxon valdez oil spill",
+      "fold": 4,
+      "networks_scored": 135,
+      "networks_evaluated": 50,
+      "judged": 8,
+      "scoring_ms": 5391.54569930397,
+      "sql_ms": 342.599253039225,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 3166.3485820463393,
+      "other_ms": 134.8425389151089,
+      "tuple_set_ms": 0.023207983758766204,
+      "join_ms": 342.57604505546624,
+      "query_ms": 5735.4180323003675,
+      "matches_scored": 14,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.991264745593071,
+          "network_id": "t00041-1",
+          "search_ids": [
+            179279
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.8271528035402298,
+          "network_id": "t00041-10",
+          "search_ids": [
+            179279,
+            184807,
+            1510811
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 3,
+          "score": 0.6415841281414032,
+          "network_id": "t00041-3",
+          "search_ids": [
+            192720
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.6415841281414032,
+          "network_id": "t00041-3",
+          "search_ids": [
+            296742
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.6415841281414032,
+          "network_id": "t00041-3",
+          "search_ids": [
+            448424
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.6415841281414032,
+          "network_id": "t00041-3",
+          "search_ids": [
+            636453
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.6415841281414032,
+          "network_id": "t00041-3",
+          "search_ids": [
+            930797
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6415841281414032,
+          "network_id": "t00041-3",
+          "search_ids": [
+            1119110
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6415841281414032,
+          "network_id": "t00041-3",
+          "search_ids": [
+            1270150
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6415841281414032,
+          "network_id": "t00041-3",
+          "search_ids": [
+            1376054
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "42",
+      "query": "einstein special relativity",
+      "fold": 4,
+      "networks_scored": 78,
+      "networks_evaluated": 15,
+      "judged": 11,
+      "scoring_ms": 11246.240033301001,
+      "sql_ms": 536.3086629804457,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 8759.02867399418,
+      "other_ms": 396.18316302949097,
+      "tuple_set_ms": 0.005541995051316917,
+      "join_ms": 536.3031209853943,
+      "query_ms": 11783.148158303811,
+      "matches_scored": 11,
+      "repeated_networks": 47,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9887356956799825,
+          "network_id": "t00042-47",
+          "search_ids": [
+            180205,
+            182417,
+            533380
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9887356956799825,
+          "network_id": "t00042-48",
+          "search_ids": [
+            180205,
+            182417,
+            1105069
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9887356956799825,
+          "network_id": "t00042-47",
+          "search_ids": [
+            180205,
+            182966,
+            533384
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9887356956799825,
+          "network_id": "t00042-48",
+          "search_ids": [
+            180205,
+            182966,
+            1016114
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7567279636859894,
+          "network_id": "t00042-7",
+          "search_ids": [
+            182417,
+            1105069
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.7567279636859894,
+          "network_id": "t00042-7",
+          "search_ids": [
+            182966,
+            1016114
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.6807169492046038,
+          "network_id": "t00042-41",
+          "search_ids": [
+            179769,
+            180205,
+            189985,
+            1435292,
+            1505787
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.6807169492046038,
+          "network_id": "t00042-40",
+          "search_ids": [
+            180205,
+            182417,
+            189985,
+            533380,
+            1505787
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.6807169492046038,
+          "network_id": "t00042-40",
+          "search_ids": [
+            180205,
+            182966,
+            189985,
+            533384,
+            1505787
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.6807169492046038,
+          "network_id": "t00042-40",
+          "search_ids": [
+            180205,
+            184455,
+            189985,
+            533406,
+            1505787
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "43",
+      "query": "pride and prejudice author",
+      "fold": 4,
+      "networks_scored": 18,
+      "networks_evaluated": 18,
+      "judged": 9,
+      "scoring_ms": 11502.080158299941,
+      "sql_ms": 137.73671003582422,
+      "index_ms": 2091.6276582996943,
+      "model_ms": 9018.071626960591,
+      "other_ms": 394.8094959996524,
+      "tuple_set_ms": 1.3239160107332282,
+      "join_ms": 136.412794025091,
+      "query_ms": 11642.245491295762,
+      "matches_scored": 8,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.6860891953110695,
+          "network_id": "t00043-2",
+          "search_ids": [
+            181368,
+            186653,
+            1508992
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.46335053195556003,
+          "network_id": "t00043-8",
+          "search_ids": [
+            181276,
+            186590,
+            1300241,
+            1509071
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.46335053195556003,
+          "network_id": "t00043-8",
+          "search_ids": [
+            181652,
+            186844,
+            1249662,
+            1507808
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.46335053195556003,
+          "network_id": "t00043-8",
+          "search_ids": [
+            181684,
+            186879,
+            1240954,
+            1508780
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.46335053195556003,
+          "network_id": "t00043-8",
+          "search_ids": [
+            182712,
+            187732,
+            1047055,
+            1508000
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.03373773582279682,
+          "network_id": "t00043-1",
+          "search_ids": [
+            184850
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.03373773582279682,
+          "network_id": "t00043-1",
+          "search_ids": [
+            185012
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.03373773582279682,
+          "network_id": "t00043-1",
+          "search_ids": [
+            186524
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.03373773582279682,
+          "network_id": "t00043-1",
+          "search_ids": [
+            186590
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 10,
+          "score": 0.03373773582279682,
+          "network_id": "t00043-1",
+          "search_ids": [
+            186653
+          ],
+          "relevant": true
+        }
+      ]
+    },
+    {
+      "topic_id": "44",
+      "query": "atomic numbers lanthanides",
+      "fold": 0,
+      "networks_scored": 17,
+      "networks_evaluated": 17,
+      "judged": 5,
+      "scoring_ms": 7467.855720800435,
+      "sql_ms": 313.228874001652,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 5638.571128998592,
+      "other_ms": 244.9531219972414,
+      "tuple_set_ms": 1.2713749893009663,
+      "join_ms": 311.95749901235104,
+      "query_ms": 7782.864595797582,
+      "matches_scored": 8,
+      "repeated_networks": 7,
+      "stop_reason": "no network left",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.44717080642779666,
+          "network_id": "t00044-1",
+          "search_ids": [
+            184862
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.44717080642779666,
+          "network_id": "t00044-1",
+          "search_ids": [
+            186459
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.44717080642779666,
+          "network_id": "t00044-1",
+          "search_ids": [
+            186667
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 4,
+          "score": 0.44717080642779666,
+          "network_id": "t00044-1",
+          "search_ids": [
+            187929
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.44717080642779666,
+          "network_id": "t00044-1",
+          "search_ids": [
+            188141
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 6,
+          "score": 0.44717080642779666,
+          "network_id": "t00044-1",
+          "search_ids": [
+            189976
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.32566160211960477,
+          "network_id": "t00044-4",
+          "search_ids": [
+            180157,
+            189976,
+            534661,
+            1505781
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.32566160211960477,
+          "network_id": "t00044-4",
+          "search_ids": [
+            181377,
+            186667,
+            1284364,
+            1507638
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "45",
+      "query": "smallpox vaccination",
+      "fold": 3,
+      "networks_scored": 18,
+      "networks_evaluated": 9,
+      "judged": 10,
+      "scoring_ms": 2954.8048792035843,
+      "sql_ms": 277.03600100358017,
+      "index_ms": 2461.296379200212,
+      "model_ms": 472.664581007848,
+      "other_ms": 21.40212599624647,
+      "tuple_set_ms": 1.273957997909747,
+      "join_ms": 275.7620430056704,
+      "query_ms": 3232.3990872078866,
+      "matches_scored": 7,
+      "repeated_networks": 8,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9832857549190521,
+          "network_id": "t00045-11",
+          "search_ids": [
+            180974,
+            182500,
+            1088270
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.9832857549190521,
+          "network_id": "t00045-12",
+          "search_ids": [
+            180974,
+            182500,
+            1352222
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.799942135810852,
+          "network_id": "t00045-4",
+          "search_ids": [
+            180974,
+            1352222
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7393500059843063,
+          "network_id": "t00045-5",
+          "search_ids": [
+            182500,
+            1088270
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.5560063868761063,
+          "network_id": "t00045-15",
+          "search_ids": [
+            179344,
+            432950,
+            432993
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.5560063868761063,
+          "network_id": "t00045-15",
+          "search_ids": [
+            180198,
+            253180,
+            253183
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.5560063868761063,
+          "network_id": "t00045-15",
+          "search_ids": [
+            180350,
+            1383760,
+            1383761
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.5560063868761063,
+          "network_id": "t00045-15",
+          "search_ids": [
+            180416,
+            1493647,
+            1493648
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.5560063868761063,
+          "network_id": "t00045-15",
+          "search_ids": [
+            181090,
+            1326561,
+            1326978
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.5560063868761063,
+          "network_id": "t00045-15",
+          "search_ids": [
+            181234,
+            236326,
+            236327
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "46",
+      "query": "page AlleborgoBot",
+      "fold": 0,
+      "networks_scored": 10,
+      "networks_evaluated": 8,
+      "judged": 13,
+      "scoring_ms": 8996.501803803403,
+      "sql_ms": 36.6887920172303,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 7107.587004975358,
+      "other_ms": 303.33949400665006,
+      "tuple_set_ms": 1.3160830058041029,
+      "join_ms": 35.372709011426196,
+      "query_ms": 9033.726761799335,
+      "matches_scored": 7,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.8016789257526398,
+          "network_id": "t00046-1",
+          "search_ids": [
+            1510099
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 2,
+          "score": 0.7828898429870605,
+          "network_id": "t00046-6",
+          "search_ids": [
+            174344,
+            1510099
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.7749886214733124,
+          "network_id": "t00046-9",
+          "search_ids": [
+            190000,
+            1505658
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.759741872549057,
+          "network_id": "t00046-7",
+          "search_ids": [
+            179754,
+            1505658
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.759741872549057,
+          "network_id": "t00046-7",
+          "search_ids": [
+            180118,
+            1510179
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.759741872549057,
+          "network_id": "t00046-7",
+          "search_ids": [
+            180200,
+            1510216
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.759741872549057,
+          "network_id": "t00046-7",
+          "search_ids": [
+            180316,
+            1510102
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.759741872549057,
+          "network_id": "t00046-7",
+          "search_ids": [
+            180373,
+            1510099
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.759741872549057,
+          "network_id": "t00046-7",
+          "search_ids": [
+            180409,
+            1509979
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.759741872549057,
+          "network_id": "t00046-7",
+          "search_ids": [
+            180423,
+            1509989
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "47",
+      "query": "mwuser nuclear weapon",
+      "fold": 0,
+      "networks_scored": 16,
+      "networks_evaluated": 7,
+      "judged": 8,
+      "scoring_ms": 4760.920679798437,
+      "sql_ms": 31.136793018958997,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 3047.009504000016,
+      "other_ms": 129.03849597933004,
+      "tuple_set_ms": 0.4305830007069744,
+      "join_ms": 30.706210018252023,
+      "query_ms": 4793.296263798402,
+      "matches_scored": 9,
+      "repeated_networks": 0,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.828200896581014,
+          "network_id": "t00047-1",
+          "search_ids": [
+            173355,
+            181788,
+            1508712
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.8045238455136617,
+          "network_id": "t00047-5",
+          "search_ids": [
+            173355,
+            181788,
+            186944,
+            1508712
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.8045238455136617,
+          "network_id": "t00047-5",
+          "search_ids": [
+            174287,
+            179204,
+            184744,
+            1505755
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.7855078975359598,
+          "network_id": "t00047-7",
+          "search_ids": [
+            173355,
+            181788,
+            1225127,
+            1508712
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.7855078975359598,
+          "network_id": "t00047-7",
+          "search_ids": [
+            173355,
+            181788,
+            1225255,
+            1508712
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.7855078975359598,
+          "network_id": "t00047-7",
+          "search_ids": [
+            173355,
+            181788,
+            1225268,
+            1508712
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.7855078975359598,
+          "network_id": "t00047-7",
+          "search_ids": [
+            174287,
+            179204,
+            459927,
+            1505755
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.7855078975359598,
+          "network_id": "t00047-7",
+          "search_ids": [
+            174287,
+            179204,
+            459964,
+            1505755
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.7798828482627869,
+          "network_id": "t00047-14",
+          "search_ids": [
+            173501,
+            189091,
+            1506714
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.7790268858273824,
+          "network_id": "t00047-4",
+          "search_ids": [
+            173501,
+            1506714
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "48",
+      "query": "international development world bank",
+      "fold": 1,
+      "networks_scored": 335,
+      "networks_evaluated": 75,
+      "judged": 1,
+      "scoring_ms": 33032.149921201926,
+      "sql_ms": 1953.392081981292,
+      "index_ms": 2959.560629200132,
+      "model_ms": 28811.166251929535,
+      "other_ms": 1263.550208088418,
+      "tuple_set_ms": 0.014251003449317068,
+      "join_ms": 1953.3778309778427,
+      "query_ms": 34987.66917119938,
+      "matches_scored": 15,
+      "repeated_networks": 249,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9525938630104065,
+          "network_id": "t00048-165",
+          "search_ids": [
+            179428,
+            183093,
+            998907
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.9384354054927826,
+          "network_id": "t00048-163",
+          "search_ids": [
+            179428,
+            183093,
+            998907,
+            1507775
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9318190217018127,
+          "network_id": "t00048-9",
+          "search_ids": [
+            183093,
+            998907
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9296945333480835,
+          "network_id": "t00048-54",
+          "search_ids": [
+            183093,
+            998907,
+            1507775
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.9215191006660461,
+          "network_id": "t00048-279",
+          "search_ids": [
+            183093,
+            998907,
+            1431502
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.9206109195947647,
+          "network_id": "t00048-217",
+          "search_ids": [
+            183093,
+            998907,
+            998928
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.9206109195947647,
+          "network_id": "t00048-217",
+          "search_ids": [
+            183093,
+            998907,
+            998945
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.9193946123123169,
+          "network_id": "t00048-267",
+          "search_ids": [
+            183093,
+            998907,
+            1431502,
+            1507775
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.9184864312410355,
+          "network_id": "t00048-205",
+          "search_ids": [
+            183093,
+            998907,
+            998928,
+            1507775
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.9184864312410355,
+          "network_id": "t00048-205",
+          "search_ids": [
+            183093,
+            998907,
+            998945,
+            1507775
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "49",
+      "query": "england liverpool",
+      "fold": 3,
+      "networks_scored": 24,
+      "networks_evaluated": 3,
+      "judged": 1,
+      "scoring_ms": 8728.194046195858,
+      "sql_ms": 236.61416700633708,
+      "index_ms": 2461.296379200212,
+      "model_ms": 5998.2096280000405,
+      "other_ms": 269.4350389938336,
+      "tuple_set_ms": 0.0046670029405504465,
+      "join_ms": 236.60950000339653,
+      "query_ms": 8965.555213200423,
+      "matches_scored": 8,
+      "repeated_networks": 11,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-14",
+          "search_ids": [
+            179400,
+            183497,
+            439449
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-15",
+          "search_ids": [
+            179400,
+            183497,
+            975766
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-15",
+          "search_ids": [
+            179953,
+            183400,
+            938198
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-15",
+          "search_ids": [
+            181140,
+            183400,
+            938208
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-15",
+          "search_ids": [
+            181140,
+            183497,
+            975773
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-16",
+          "search_ids": [
+            173355,
+            181140,
+            183400,
+            1507465,
+            1510802
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-16",
+          "search_ids": [
+            173355,
+            181140,
+            183497,
+            1507579,
+            1510802
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-16",
+          "search_ids": [
+            173355,
+            181590,
+            183400,
+            1507465,
+            1510816
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-16",
+          "search_ids": [
+            173355,
+            181590,
+            183497,
+            1507579,
+            1510816
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.9801236689090729,
+          "network_id": "t00049-16",
+          "search_ids": [
+            173355,
+            181717,
+            183400,
+            1506179,
+            1507465
+          ],
+          "relevant": false
+        }
+      ]
+    },
+    {
+      "topic_id": "50",
+      "query": "oral civilization",
+      "fold": 0,
+      "networks_scored": 18,
+      "networks_evaluated": 11,
+      "judged": 1,
+      "scoring_ms": 4182.386428799509,
+      "sql_ms": 278.6564999987604,
+      "index_ms": 1586.1114708000969,
+      "model_ms": 2486.9779990185634,
+      "other_ms": 109.85275098209968,
+      "tuple_set_ms": 1.2471660011215135,
+      "join_ms": 277.4093339976389,
+      "query_ms": 4461.59872079952,
+      "matches_scored": 7,
+      "repeated_networks": 8,
+      "stop_reason": "reached k",
+      "answers": [
+        {
+          "rank": 1,
+          "score": 0.9694132506847382,
+          "network_id": "t00050-12",
+          "search_ids": [
+            179788,
+            180908,
+            363621
+          ],
+          "relevant": true
+        },
+        {
+          "rank": 2,
+          "score": 0.7198198139667511,
+          "network_id": "t00050-4",
+          "search_ids": [
+            179788,
+            363621
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 3,
+          "score": 0.5828811526298523,
+          "network_id": "t00050-2",
+          "search_ids": [
+            179788,
+            185213,
+            1506207
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 4,
+          "score": 0.5828811526298523,
+          "network_id": "t00050-2",
+          "search_ids": [
+            183913,
+            188645,
+            1507008
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 5,
+          "score": 0.5828811526298523,
+          "network_id": "t00050-2",
+          "search_ids": [
+            184056,
+            188773,
+            1509750
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 6,
+          "score": 0.5072274804115295,
+          "network_id": "t00050-15",
+          "search_ids": [
+            179788,
+            363460,
+            363621
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 7,
+          "score": 0.5072274804115295,
+          "network_id": "t00050-15",
+          "search_ids": [
+            179788,
+            363574,
+            363621
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 8,
+          "score": 0.5072274804115295,
+          "network_id": "t00050-15",
+          "search_ids": [
+            179788,
+            363621,
+            363853
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 9,
+          "score": 0.5072274804115295,
+          "network_id": "t00050-16",
+          "search_ids": [
+            179788,
+            363621,
+            1014191
+          ],
+          "relevant": false
+        },
+        {
+          "rank": 10,
+          "score": 0.5072274804115295,
+          "network_id": "t00050-15",
+          "search_ids": [
+            180220,
+            784098,
+            784122
+          ],
+          "relevant": false
+        }
+      ]
+    }
+  ]
+}

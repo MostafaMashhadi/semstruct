@@ -1,0 +1,256 @@
+{
+  "dataset": "wikipedia",
+  "order": "size",
+  "topics": [
+    {
+      "topic_id": "6",
+      "query": "nuba",
+      "matches": []
+    },
+    {
+      "topic_id": "16",
+      "query": "tianjin china district beijing",
+      "matches": []
+    },
+    {
+      "topic_id": "26",
+      "query": "separation of powers",
+      "matches": []
+    },
+    {
+      "topic_id": "31",
+      "query": "amda seyon i",
+      "matches": []
+    },
+    {
+      "topic_id": "32",
+      "query": "galveston hurricane",
+      "matches": []
+    },
+    {
+      "topic_id": "39",
+      "query": "mona lisa artist",
+      "matches": []
+    },
+    {
+      "topic_id": "44",
+      "query": "atomic numbers lanthanides",
+      "matches": []
+    },
+    {
+      "topic_id": "46",
+      "query": "page AlleborgoBot",
+      "matches": []
+    },
+    {
+      "topic_id": "47",
+      "query": "mwuser nuclear weapon",
+      "matches": []
+    },
+    {
+      "topic_id": "50",
+      "query": "oral civilization",
+      "matches": []
+    },
+    {
+      "topic_id": "11",
+      "query": "war",
+      "matches": []
+    },
+    {
+      "topic_id": "18",
+      "query": "gas tungsten arc welding metal shield",
+      "matches": []
+    },
+    {
+      "topic_id": "19",
+      "query": "moorhen gallinula bird",
+      "matches": []
+    },
+    {
+      "topic_id": "22",
+      "query": "roman eifel aqueduct",
+      "matches": []
+    },
+    {
+      "topic_id": "24",
+      "query": "lance armstrong tour de france",
+      "matches": []
+    },
+    {
+      "topic_id": "27",
+      "query": "bank of china",
+      "matches": []
+    },
+    {
+      "topic_id": "29",
+      "query": "solomons battle",
+      "matches": []
+    },
+    {
+      "topic_id": "35",
+      "query": "william pitt",
+      "matches": []
+    },
+    {
+      "topic_id": "37",
+      "query": "dam lake mead",
+      "matches": []
+    },
+    {
+      "topic_id": "48",
+      "query": "international development world bank",
+      "matches": []
+    },
+    {
+      "topic_id": "2",
+      "query": "sparrow",
+      "matches": []
+    },
+    {
+      "topic_id": "3",
+      "query": "exploration of mars",
+      "matches": []
+    },
+    {
+      "topic_id": "7",
+      "query": "piccadilly circus",
+      "matches": []
+    },
+    {
+      "topic_id": "10",
+      "query": "monty python",
+      "matches": []
+    },
+    {
+      "topic_id": "13",
+      "query": "malwa madhya pradesh",
+      "matches": []
+    },
+    {
+      "topic_id": "20",
+      "query": "european hawfinch",
+      "matches": []
+    },
+    {
+      "topic_id": "21",
+      "query": "hilda of whitby christian saint",
+      "matches": []
+    },
+    {
+      "topic_id": "25",
+      "query": "soviet history of russia",
+      "matches": []
+    },
+    {
+      "topic_id": "33",
+      "query": "dover cliffs",
+      "matches": []
+    },
+    {
+      "topic_id": "34",
+      "query": "somalia war",
+      "matches": []
+    },
+    {
+      "topic_id": "4",
+      "query": "bohemian rhapsody",
+      "matches": []
+    },
+    {
+      "topic_id": "8",
+      "query": "1840",
+      "matches": []
+    },
+    {
+      "topic_id": "9",
+      "query": "robert falcon scott",
+      "matches": []
+    },
+    {
+      "topic_id": "12",
+      "query": "1760",
+      "matches": []
+    },
+    {
+      "topic_id": "23",
+      "query": "fsa financial services authority",
+      "matches": []
+    },
+    {
+      "topic_id": "28",
+      "query": "zelda series",
+      "matches": []
+    },
+    {
+      "topic_id": "30",
+      "query": "george v",
+      "matches": []
+    },
+    {
+      "topic_id": "36",
+      "query": "soviet casualties world war ii",
+      "matches": []
+    },
+    {
+      "topic_id": "45",
+      "query": "smallpox vaccination",
+      "matches": []
+    },
+    {
+      "topic_id": "49",
+      "query": "england liverpool",
+      "matches": []
+    },
+    {
+      "topic_id": "1",
+      "query": "microscope",
+      "matches": []
+    },
+    {
+      "topic_id": "5",
+      "query": "1755 lisbon earthquake",
+      "matches": []
+    },
+    {
+      "topic_id": "14",
+      "query": "international english",
+      "matches": []
+    },
+    {
+      "topic_id": "15",
+      "query": "swan",
+      "matches": []
+    },
+    {
+      "topic_id": "17",
+      "query": "amazon basin brazil",
+      "matches": []
+    },
+    {
+      "topic_id": "38",
+      "query": "irrational number",
+      "matches": []
+    },
+    {
+      "topic_id": "40",
+      "query": "spanish flu",
+      "matches": []
+    },
+    {
+      "topic_id": "41",
+      "query": "exxon valdez oil spill",
+      "matches": []
+    },
+    {
+      "topic_id": "42",
+      "query": "einstein special relativity",
+      "matches": []
+    },
+    {
+      "topic_id": "43",
+      "query": "pride and prejudice author",
+      "matches": []
+    }
+  ]
+}

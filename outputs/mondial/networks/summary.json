@@ -1,7 +1,7 @@
 {
   "dataset": "mondial",
   "topics": 50,
-  "networks": 2698,
+  "networks": 3823,
   "topics_without_networks": [
     "27",
     "34"

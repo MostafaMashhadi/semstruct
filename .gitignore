@@ -19,6 +19,13 @@ outputs/models/
 # IMDb networks exceed GitHub's 100 MB limit. Regenerate with semstruct cns --dataset imdb.
 outputs/imdb/networks/primary-cns.json
 
+# Per-pair scores of the held-out topics are large. Regenerate them with semstruct evaluate.
+outputs/*/ranker/*/scores.jsonl
+
+# Every network of every ICN run. The structure is also in outputs/<dataset>/networks/primary-cns.json,
+# and rows.json keeps the row count of each network.
+outputs/*/icn/*/networks.json
+
 exports/
 
 *.sqlite

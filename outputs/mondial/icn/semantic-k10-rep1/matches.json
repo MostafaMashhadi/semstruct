@@ -1,0 +1,4174 @@
+{
+  "dataset": "mondial",
+  "order": "semantic",
+  "topics": [
+    {
+      "topic_id": "6",
+      "query": "alexandria",
+      "matches": [
+        {
+          "keyword": "alexandria",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Alexandria | attribute: city.name | relation: city",
+          "probability": 0.10937660187482834,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "alexandria",
+          "role": "value",
+          "relation": "located",
+          "attribute": "city",
+          "text": "value: Alexandria | attribute: located.city | relation: located",
+          "probability": 0.342593252658844,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "alexandria",
+          "role": "value",
+          "relation": "province",
+          "attribute": "capital",
+          "text": "value: Alexandria | attribute: province.capital | relation: province",
+          "probability": 0.13949406147003174,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "16",
+      "query": "arab cooperation council",
+      "matches": [
+        {
+          "keyword": "arab",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Arab League | attribute: organization.name | relation: organization",
+          "probability": 0.025858469307422638,
+          "cells_scored": 8
+        },
+        {
+          "keyword": "cooperation",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Arab Cooperation Council | attribute: organization.name | relation: organization",
+          "probability": 0.04054193198680878,
+          "cells_scored": 12
+        },
+        {
+          "keyword": "council",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Economic and Social Council | attribute: organization.name | relation: organization",
+          "probability": 0.17943359911441803,
+          "cells_scored": 12
+        },
+        {
+          "keyword": "arab",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: United Arab Emirates | attribute: city.province | relation: city",
+          "probability": 0.019801700487732887,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arab",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: United Arab Emirates | attribute: country.name | relation: country",
+          "probability": 0.02744721621274948,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arab",
+          "role": "value",
+          "relation": "ethnic_group",
+          "attribute": "name",
+          "text": "value: Arab | attribute: ethnic_group.name | relation: ethnic_group",
+          "probability": 0.8627009391784668,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "arab",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: United Arab Emirates | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0045732129365205765,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arab",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: United Arab Emirates | attribute: located.province | relation: located",
+          "probability": 0.010038080625236034,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arab",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: United Arab Emirates | attribute: province.name | relation: province",
+          "probability": 0.007250665221363306,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "26",
+      "query": "cameroon economy",
+      "matches": [
+        {
+          "keyword": "cameroon",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Cameroon | attribute: country.name | relation: country",
+          "probability": 0.8308143019676208,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "economy",
+          "role": "relation",
+          "relation": "economy",
+          "attribute": "",
+          "text": "name: economy | attributes: country, gdp, agriculture, service, industry, inflation | joined: country",
+          "probability": 0.9996117949485779,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cameroon",
+          "role": "value",
+          "relation": "ethnic_group",
+          "attribute": "name",
+          "text": "value: Cameroon Highlanders | attribute: ethnic_group.name | relation: ethnic_group",
+          "probability": 0.009839857928454876,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "31",
+      "query": "spain galician",
+      "matches": [
+        {
+          "keyword": "spain",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Port-of-Spain | attribute: city.name | relation: city",
+          "probability": 0.011244136840105057,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "galician",
+          "role": "value",
+          "relation": "language",
+          "attribute": "name",
+          "text": "value: Galician | attribute: language.name | relation: language",
+          "probability": 0.9978461265563965,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "spain",
+          "role": "value",
+          "relation": "country",
+          "attribute": "capital",
+          "text": "value: Port-of-Spain | attribute: country.capital | relation: country",
+          "probability": 0.045189257711172104,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "spain",
+          "role": "value",
+          "relation": "located",
+          "attribute": "city",
+          "text": "value: Port-of-Spain | attribute: located.city | relation: located",
+          "probability": 0.027168720960617065,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "spain",
+          "role": "value",
+          "relation": "province",
+          "attribute": "capital",
+          "text": "value: Port-of-Spain | attribute: province.capital | relation: province",
+          "probability": 0.010467953979969025,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "32",
+      "query": "uzbekistan eastern orthodox",
+      "matches": [
+        {
+          "keyword": "uzbekistan",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Uzbekistan | attribute: country.name | relation: country",
+          "probability": 0.8634470105171204,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "eastern",
+          "role": "value",
+          "relation": "religion",
+          "attribute": "name",
+          "text": "value: Eastern Orthodox | attribute: religion.name | relation: religion",
+          "probability": 0.07892771810293198,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "orthodox",
+          "role": "value",
+          "relation": "religion",
+          "attribute": "name",
+          "text": "value: Orthodox | attribute: religion.name | relation: religion",
+          "probability": 0.8827572464942932,
+          "cells_scored": 10
+        },
+        {
+          "keyword": "eastern",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Eastern | attribute: city.province | relation: city",
+          "probability": 0.014208867214620113,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "eastern",
+          "role": "value",
+          "relation": "ethnic_group",
+          "attribute": "name",
+          "text": "value: Eastern Hamitic | attribute: ethnic_group.name | relation: ethnic_group",
+          "probability": 0.0214337557554245,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "eastern",
+          "role": "value",
+          "relation": "geo_lake",
+          "attribute": "province",
+          "text": "value: Eastern | attribute: geo_lake.province | relation: geo_lake",
+          "probability": 0.01531574409455061,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "eastern",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: Eastern | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.02714221552014351,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "eastern",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Eastern | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.007812916301190853,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "eastern",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Organization of Eastern Caribbean States | attribute: organization.name | relation: organization",
+          "probability": 0.017999686300754547,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "eastern",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Eastern | attribute: province.name | relation: province",
+          "probability": 0.019207781180739403,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "39",
+      "query": "czech republic cote divoire organization",
+      "matches": [
+        {
+          "keyword": "czech",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Czech Republic | attribute: country.name | relation: country",
+          "probability": 0.8995903730392456,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Dominican Republic | attribute: country.name | relation: country",
+          "probability": 0.8114516139030457,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "cote",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: organization.province | relation: organization",
+          "probability": 0.11541982740163803,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "divoire",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: organization.province | relation: organization",
+          "probability": 0.32984498143196106,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "relation",
+          "relation": "organization",
+          "attribute": "",
+          "text": "name: organization | attributes: abbreviation, name, city, country, province, established | joined: city, is_member",
+          "probability": 0.9996021389961243,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cote",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: city.province | relation: city",
+          "probability": 0.01795424148440361,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "divoire",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: city.province | relation: city",
+          "probability": 0.0422772541642189,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "attribute",
+          "relation": "is_member",
+          "attribute": "organization",
+          "text": "name: organization | type: character varying(12) | key: primary key, foreign key | relation: is_member",
+          "probability": 0.9687188267707825,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: United Nations Industrial Development Organization | attribute: organization.name | relation: organization",
+          "probability": 0.9521300792694092,
+          "cells_scored": 28
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Central African Republic | attribute: organization.province | relation: organization",
+          "probability": 0.020829305052757263,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Chuvash Republic | attribute: city.province | relation: city",
+          "probability": 0.02037549577653408,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "czech",
+          "role": "value",
+          "relation": "ethnic_group",
+          "attribute": "name",
+          "text": "value: Czech | attribute: ethnic_group.name | relation: ethnic_group",
+          "probability": 0.7530269026756287,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cote",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Cote dIvoire | attribute: country.name | relation: country",
+          "probability": 0.9749687910079956,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "divoire",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Cote dIvoire | attribute: country.name | relation: country",
+          "probability": 0.9793660640716553,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "province",
+          "text": "value: Dominican Republic | attribute: geo_island.province | relation: geo_island",
+          "probability": 0.003587137209251523,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: Dominican Republic | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.008150048553943634,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cote",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.007473040372133255,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "divoire",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.020246831700205803,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Chuvash Republic | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.0045987810008227825,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "cote",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Cote | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0038393617141991854,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "divoire",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0060448432341217995,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Dominican Republic | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.002328231930732727,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cote",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: located.province | relation: located",
+          "probability": 0.01817486435174942,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "divoire",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Cote dIvoire | attribute: located.province | relation: located",
+          "probability": 0.02838667295873165,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cote",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Cote dIvoire | attribute: province.name | relation: province",
+          "probability": 0.022812742739915848,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "divoire",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Cote dIvoire | attribute: province.name | relation: province",
+          "probability": 0.16455064713954926,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Dominican Republic | attribute: located.province | relation: located",
+          "probability": 0.009357891976833344,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "politics",
+          "attribute": "government",
+          "text": "value: republic | attribute: politics.government | relation: politics",
+          "probability": 0.11590850353240967,
+          "cells_scored": 16
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Udmurt Republic | attribute: province.name | relation: province",
+          "probability": 0.021469537168741226,
+          "cells_scored": 4
+        }
+      ]
+    },
+    {
+      "topic_id": "44",
+      "query": "vanuatu afghanistan",
+      "matches": [
+        {
+          "keyword": "afghanistan",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Afghanistan | attribute: city.province | relation: city",
+          "probability": 0.004160669166594744,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "vanuatu",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Vanuatu | attribute: country.name | relation: country",
+          "probability": 0.9636468887329102,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "vanuatu",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Vanuatu | attribute: city.province | relation: city",
+          "probability": 0.004029362928122282,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "afghanistan",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Afghanistan | attribute: country.name | relation: country",
+          "probability": 0.9696122407913208,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "vanuatu",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "island",
+          "text": "value: Vanuatu | attribute: geo_island.island | relation: geo_island",
+          "probability": 0.033199116587638855,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "afghanistan",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Afghanistan | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.004514003172516823,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "vanuatu",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Vanuatu | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0034581804648041725,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "vanuatu",
+          "role": "value",
+          "relation": "island",
+          "attribute": "name",
+          "text": "value: Vanuatu | attribute: island.name | relation: island",
+          "probability": 0.007577409502118826,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "vanuatu",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Vanuatu | attribute: province.name | relation: province",
+          "probability": 0.016093961894512177,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "afghanistan",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Afghanistan | attribute: province.name | relation: province",
+          "probability": 0.007097146939486265,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "46",
+      "query": "hutu africa",
+      "matches": [
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: South Africa | attribute: city.province | relation: city",
+          "probability": 0.009061114862561226,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "hutu",
+          "role": "value",
+          "relation": "ethnic_group",
+          "attribute": "name",
+          "text": "value: Hutu | attribute: ethnic_group.name | relation: ethnic_group",
+          "probability": 0.07861033827066422,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "continent",
+          "attribute": "name",
+          "text": "value: Africa | attribute: continent.name | relation: continent",
+          "probability": 0.01979530043900013,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: South Africa | attribute: country.name | relation: country",
+          "probability": 0.4391486942768097,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "encompasses",
+          "attribute": "continent",
+          "text": "value: Africa | attribute: encompasses.continent | relation: encompasses",
+          "probability": 0.13193584978580475,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "province",
+          "text": "value: South Africa | attribute: geo_desert.province | relation: geo_desert",
+          "probability": 0.008952445350587368,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: South Africa | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.005277913063764572,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: South Africa | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.0037290286272764206,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: South Africa | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0027908256743103266,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Economic Commission for Africa | attribute: organization.name | relation: organization",
+          "probability": 0.009526780806481838,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "africa",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: South Africa | attribute: province.name | relation: province",
+          "probability": 0.004819139838218689,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "47",
+      "query": "serb europe",
+      "matches": [
+        {
+          "keyword": "europe",
+          "role": "value",
+          "relation": "continent",
+          "attribute": "name",
+          "text": "value: Europe | attribute: continent.name | relation: continent",
+          "probability": 0.46388548612594604,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "serb",
+          "role": "value",
+          "relation": "ethnic_group",
+          "attribute": "name",
+          "text": "value: Serb | attribute: ethnic_group.name | relation: ethnic_group",
+          "probability": 0.8412310481071472,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "europe",
+          "role": "value",
+          "relation": "encompasses",
+          "attribute": "continent",
+          "text": "value: Europe | attribute: encompasses.continent | relation: encompasses",
+          "probability": 0.859311580657959,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "europe",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Council of Europe | attribute: organization.name | relation: organization",
+          "probability": 0.0136198028922081,
+          "cells_scored": 3
+        }
+      ]
+    },
+    {
+      "topic_id": "50",
+      "query": "egypt nile",
+      "matches": [
+        {
+          "keyword": "egypt",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Egypt | attribute: country.name | relation: country",
+          "probability": 0.18384766578674316,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "nile",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "river",
+          "text": "value: Nile | attribute: geo_river.river | relation: geo_river",
+          "probability": 0.46971046924591064,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "nile",
+          "role": "value",
+          "relation": "located",
+          "attribute": "river",
+          "text": "value: Nile | attribute: located.river | relation: located",
+          "probability": 0.07765691727399826,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "nile",
+          "role": "value",
+          "relation": "river",
+          "attribute": "river",
+          "text": "value: Nile | attribute: river.river | relation: river",
+          "probability": 0.3460997939109802,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "11",
+      "query": "Lake Kariba",
+      "matches": [
+        {
+          "keyword": "kariba",
+          "role": "value",
+          "relation": "geo_lake",
+          "attribute": "lake",
+          "text": "value: Lake Kariba | attribute: geo_lake.lake | relation: geo_lake",
+          "probability": 0.11827169358730316,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lake",
+          "role": "attribute",
+          "relation": "geo_lake",
+          "attribute": "lake",
+          "text": "name: lake | type: character varying(25) | key: primary key, foreign key | relation: geo_lake",
+          "probability": 0.13930745422840118,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "geo_lake",
+          "attribute": "lake",
+          "text": "value: F.D.R. Lake | attribute: geo_lake.lake | relation: geo_lake",
+          "probability": 0.19713371992111206,
+          "cells_scored": 62
+        },
+        {
+          "keyword": "kariba",
+          "role": "value",
+          "relation": "lake",
+          "attribute": "name",
+          "text": "value: Lake Kariba | attribute: lake.name | relation: lake",
+          "probability": 0.12558555603027344,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lake",
+          "role": "relation",
+          "relation": "lake",
+          "attribute": "",
+          "text": "name: lake | attributes: name, area | joined: geo_lake, located, river",
+          "probability": 0.9997441172599792,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "lake",
+          "attribute": "name",
+          "text": "value: F.D.R. Lake | attribute: lake.name | relation: lake",
+          "probability": 0.20637737214565277,
+          "cells_scored": 62
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Salt Lake City | attribute: city.name | relation: city",
+          "probability": 0.08380202203989029,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lake",
+          "role": "attribute",
+          "relation": "located",
+          "attribute": "lake",
+          "text": "name: lake | type: character varying(25) | key: foreign key | relation: located",
+          "probability": 0.23249824345111847,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "located",
+          "attribute": "lake",
+          "text": "value: Lake Erie | attribute: located.lake | relation: located",
+          "probability": 0.1415950506925583,
+          "cells_scored": 14
+        },
+        {
+          "keyword": "lake",
+          "role": "value",
+          "relation": "province",
+          "attribute": "capital",
+          "text": "value: Salt Lake City | attribute: province.capital | relation: province",
+          "probability": 0.10499753803014755,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lake",
+          "role": "attribute",
+          "relation": "river",
+          "attribute": "lake",
+          "text": "name: lake | type: character varying(20) | key: foreign key | relation: river",
+          "probability": 0.2533261477947235,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "18",
+      "query": "islamic conference",
+      "matches": [
+        {
+          "keyword": "conference",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: United Nations Conference on Trade and Development | attribute: organization.name | relation: organization",
+          "probability": 0.015057733282446861,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "islamic",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Islamic Development Bank | attribute: organization.name | relation: organization",
+          "probability": 0.016391227021813393,
+          "cells_scored": 2
+        }
+      ]
+    },
+    {
+      "topic_id": "19",
+      "query": "30 group",
+      "matches": [
+        {
+          "keyword": "30",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "abbreviation",
+          "text": "value: G-30 | attribute: organization.abbreviation | relation: organization",
+          "probability": 0.09221049398183823,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "group",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Rio Group | attribute: organization.name | relation: organization",
+          "probability": 0.02729930728673935,
+          "cells_scored": 20
+        },
+        {
+          "keyword": "group",
+          "role": "value",
+          "relation": "is_member",
+          "attribute": "organization",
+          "text": "value: Mekong Group | attribute: is_member.organization | relation: is_member",
+          "probability": 0.012461929582059383,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "22",
+      "query": "mongolia china",
+      "matches": [
+        {
+          "keyword": "mongolia",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Mongolia | attribute: city.province | relation: city",
+          "probability": 0.02276986464858055,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: China | attribute: country.name | relation: country",
+          "probability": 0.9793553948402405,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "sea",
+          "text": "value: East China Sea | attribute: geo_sea.sea | relation: geo_sea",
+          "probability": 0.004026956390589476,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "merges_with",
+          "attribute": "sea2",
+          "text": "value: East China Sea | attribute: merges_with.sea2 | relation: merges_with",
+          "probability": 0.004871130455285311,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "river",
+          "attribute": "sea",
+          "text": "value: South China Sea | attribute: river.sea | relation: river",
+          "probability": 0.006776034832000732,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "sea",
+          "attribute": "name",
+          "text": "value: South China Sea | attribute: sea.name | relation: sea",
+          "probability": 0.006379672791808844,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "mongolia",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Mongolia | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.005767228081822395,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mongolia",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Mongolia | attribute: country.name | relation: country",
+          "probability": 0.981846272945404,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mongolia",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Mongolia | attribute: province.name | relation: province",
+          "probability": 0.008975807577371597,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "24",
+      "query": "kuwait saudi arabia",
+      "matches": [
+        {
+          "keyword": "arabia",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Saudi Arabia | attribute: city.province | relation: city",
+          "probability": 0.006854493636637926,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saudi",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Saudi Arabia | attribute: city.province | relation: city",
+          "probability": 0.008212625049054623,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kuwait",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Kuwait | attribute: country.name | relation: country",
+          "probability": 0.9466995596885681,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kuwait",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Kuwait | attribute: city.name | relation: city",
+          "probability": 0.03480588644742966,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arabia",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Saudi Arabia | attribute: country.name | relation: country",
+          "probability": 0.9476356506347656,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saudi",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Saudi Arabia | attribute: country.name | relation: country",
+          "probability": 0.950974702835083,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kuwait",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Kuwait | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0032837020698934793,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arabia",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Saudi Arabia | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0029891133308410645,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saudi",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Saudi Arabia | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0029385972302407026,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kuwait",
+          "role": "value",
+          "relation": "located",
+          "attribute": "city",
+          "text": "value: Kuwait | attribute: located.city | relation: located",
+          "probability": 0.09287749230861664,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kuwait",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: United Nations Iraq-Kuwait Observation Mission | attribute: organization.name | relation: organization",
+          "probability": 0.00587764335796237,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arabia",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Saudi Arabia | attribute: organization.province | relation: organization",
+          "probability": 0.004217564128339291,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saudi",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Saudi Arabia | attribute: organization.province | relation: organization",
+          "probability": 0.004285360686480999,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kuwait",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Kuwait | attribute: province.name | relation: province",
+          "probability": 0.005271215457469225,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arabia",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Saudi Arabia | attribute: province.name | relation: province",
+          "probability": 0.004680655896663666,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saudi",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Saudi Arabia | attribute: province.name | relation: province",
+          "probability": 0.004483850672841072,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "27",
+      "query": "nigeria gdp",
+      "matches": []
+    },
+    {
+      "topic_id": "29",
+      "query": "kiribati politics",
+      "matches": [
+        {
+          "keyword": "kiribati",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Kiribati | attribute: city.province | relation: city",
+          "probability": 0.04700949043035507,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "politics",
+          "role": "relation",
+          "relation": "politics",
+          "attribute": "",
+          "text": "name: politics | attributes: country, independence, government | joined: country",
+          "probability": 0.9997089505195618,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kiribati",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Kiribati | attribute: country.name | relation: country",
+          "probability": 0.724938154220581,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kiribati",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "island",
+          "text": "value: Kiribati | attribute: geo_island.island | relation: geo_island",
+          "probability": 0.9819819331169128,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kiribati",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Kiribati | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.024724848568439484,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kiribati",
+          "role": "value",
+          "relation": "island",
+          "attribute": "name",
+          "text": "value: Kiribati | attribute: island.name | relation: island",
+          "probability": 0.05765106901526451,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kiribati",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Kiribati | attribute: province.name | relation: province",
+          "probability": 0.10608198493719101,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "35",
+      "query": "slovakia german",
+      "matches": [
+        {
+          "keyword": "slovakia",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Slovakia | attribute: city.province | relation: city",
+          "probability": 0.030263233929872513,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "german",
+          "role": "value",
+          "relation": "ethnic_group",
+          "attribute": "name",
+          "text": "value: German | attribute: ethnic_group.name | relation: ethnic_group",
+          "probability": 0.030840368941426277,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "german",
+          "role": "value",
+          "relation": "language",
+          "attribute": "name",
+          "text": "value: German | attribute: language.name | relation: language",
+          "probability": 0.9980394244194031,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "slovakia",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Slovakia | attribute: country.name | relation: country",
+          "probability": 0.8240507245063782,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "slovakia",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Slovakia | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.01169752236455679,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "slovakia",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Slovakia | attribute: province.name | relation: province",
+          "probability": 0.018491987138986588,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "37",
+      "query": "saint kitts cambodia",
+      "matches": [
+        {
+          "keyword": "cambodia",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Cambodia | attribute: city.province | relation: city",
+          "probability": 0.008585619740188122,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kitts",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Saint Kitts and Nevis | attribute: country.name | relation: country",
+          "probability": 0.8741049766540527,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Saint Lucia | attribute: country.name | relation: country",
+          "probability": 0.7098276615142822,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "kitts",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Saint Kitts and Nevis | attribute: city.province | relation: city",
+          "probability": 0.018376430496573448,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Saint Helens | attribute: city.name | relation: city",
+          "probability": 0.020021283999085426,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "cambodia",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Cambodia | attribute: country.name | relation: country",
+          "probability": 0.8405364155769348,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kitts",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "province",
+          "text": "value: Saint Kitts and Nevis | attribute: geo_island.province | relation: geo_island",
+          "probability": 0.005381615832448006,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "province",
+          "text": "value: Saint Vincent and the Grenadines | attribute: geo_island.province | relation: geo_island",
+          "probability": 0.007259865757077932,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "cambodia",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Cambodia | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.004274184349924326,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kitts",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Saint Kitts and Nevis | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.004403009079396725,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Saint Vincent and the Grenadines | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.00518325250595808,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "cambodia",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Cambodia | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.003056538989767432,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "kitts",
+          "role": "value",
+          "relation": "island",
+          "attribute": "name",
+          "text": "value: Saint Kitts | attribute: island.name | relation: island",
+          "probability": 0.007595910225063562,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "island",
+          "attribute": "name",
+          "text": "value: Saint Kitts | attribute: island.name | relation: island",
+          "probability": 0.007155270781368017,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "kitts",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Saint Kitts and Nevis | attribute: located.province | relation: located",
+          "probability": 0.008628190495073795,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Saint Lucia | attribute: located.province | relation: located",
+          "probability": 0.012797064147889614,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "kitts",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Saint Kitts and Nevis | attribute: province.name | relation: province",
+          "probability": 0.008419360034167767,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Saint Kitts and Nevis | attribute: province.name | relation: province",
+          "probability": 0.006669603753834963,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "cambodia",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Cambodia | attribute: province.name | relation: province",
+          "probability": 0.004826419986784458,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "saint",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Saint Lucia | attribute: organization.province | relation: organization",
+          "probability": 0.004908145871013403,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "48",
+      "query": "uzbek asia",
+      "matches": [
+        {
+          "keyword": "asia",
+          "role": "value",
+          "relation": "continent",
+          "attribute": "name",
+          "text": "value: Asia | attribute: continent.name | relation: continent",
+          "probability": 0.09134673327207565,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "uzbek",
+          "role": "value",
+          "relation": "ethnic_group",
+          "attribute": "name",
+          "text": "value: Uzbek | attribute: ethnic_group.name | relation: ethnic_group",
+          "probability": 0.014265919104218483,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "uzbek",
+          "role": "value",
+          "relation": "language",
+          "attribute": "name",
+          "text": "value: Uzbek | attribute: language.name | relation: language",
+          "probability": 0.9939326643943787,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "asia",
+          "role": "value",
+          "relation": "encompasses",
+          "attribute": "continent",
+          "text": "value: Asia | attribute: encompasses.continent | relation: encompasses",
+          "probability": 0.9589866399765015,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "asia",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Economic and Social Commission for Asia and the Pacific | attribute: organization.name | relation: organization",
+          "probability": 0.00543083343654871,
+          "cells_scored": 3
+        }
+      ]
+    },
+    {
+      "topic_id": "2",
+      "query": "netherlands",
+      "matches": [
+        {
+          "keyword": "netherlands",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Netherlands | attribute: country.name | relation: country",
+          "probability": 0.5607519745826721,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "3",
+      "query": "georgia",
+      "matches": [
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Georgia | attribute: city.province | relation: city",
+          "probability": 0.07023309916257858,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Georgia | attribute: country.name | relation: country",
+          "probability": 0.4986235797405243,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: Georgia | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.06424415856599808,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Georgia | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.03297479823231697,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Georgia | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.021687926724553108,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "island",
+          "attribute": "name",
+          "text": "value: South Georgia | attribute: island.name | relation: island",
+          "probability": 0.04418523237109184,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Georgia | attribute: located.province | relation: located",
+          "probability": 0.056731462478637695,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: United Nations Observer Mission in Georgia | attribute: organization.name | relation: organization",
+          "probability": 0.036868661642074585,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "georgia",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Georgia | attribute: province.name | relation: province",
+          "probability": 0.04786313697695732,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "7",
+      "query": "sonsonate",
+      "matches": [
+        {
+          "keyword": "sonsonate",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Sonsonate | attribute: city.name | relation: city",
+          "probability": 0.21541203558444977,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "10",
+      "query": "city granada",
+      "matches": [
+        {
+          "keyword": "city",
+          "role": "relation",
+          "relation": "city",
+          "attribute": "",
+          "text": "name: city | attributes: name, country, province, population, longitude, latitude | joined: country, located, organization, province",
+          "probability": 0.9995417594909668,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "granada",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Granada | attribute: city.name | relation: city",
+          "probability": 0.16385580599308014,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "city",
+          "role": "value",
+          "relation": "country",
+          "attribute": "capital",
+          "text": "value: Panama City | attribute: country.capital | relation: country",
+          "probability": 0.4091898202896118,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "city",
+          "role": "attribute",
+          "relation": "located",
+          "attribute": "city",
+          "text": "name: city | type: character varying(35) | key: foreign key | relation: located",
+          "probability": 0.12928105890750885,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "city",
+          "role": "value",
+          "relation": "located",
+          "attribute": "city",
+          "text": "value: Jefferson City | attribute: located.city | relation: located",
+          "probability": 0.09792706370353699,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "city",
+          "role": "attribute",
+          "relation": "organization",
+          "attribute": "city",
+          "text": "name: city | type: character varying(35) | key: foreign key | relation: organization",
+          "probability": 0.0892757847905159,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "city",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "city",
+          "text": "value: Mexico City | attribute: organization.city | relation: organization",
+          "probability": 0.06220361217856407,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "city",
+          "role": "value",
+          "relation": "province",
+          "attribute": "capital",
+          "text": "value: Carson City | attribute: province.capital | relation: province",
+          "probability": 0.11046721041202545,
+          "cells_scored": 8
+        }
+      ]
+    },
+    {
+      "topic_id": "13",
+      "query": "Arabian Sea",
+      "matches": [
+        {
+          "keyword": "arabian",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "sea",
+          "text": "value: Arabian Sea | attribute: geo_sea.sea | relation: geo_sea",
+          "probability": 0.06057270988821983,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sea",
+          "role": "attribute",
+          "relation": "geo_sea",
+          "attribute": "sea",
+          "text": "name: sea | type: character varying(25) | key: primary key, foreign key | relation: geo_sea",
+          "probability": 0.082487091422081,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sea",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "sea",
+          "text": "value: Sunda Sea | attribute: geo_sea.sea | relation: geo_sea",
+          "probability": 0.056275565177202225,
+          "cells_scored": 16
+        },
+        {
+          "keyword": "arabian",
+          "role": "value",
+          "relation": "merges_with",
+          "attribute": "sea1",
+          "text": "value: Arabian Sea | attribute: merges_with.sea1 | relation: merges_with",
+          "probability": 0.05992099642753601,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sea",
+          "role": "value",
+          "relation": "merges_with",
+          "attribute": "sea2",
+          "text": "value: Sunda Sea | attribute: merges_with.sea2 | relation: merges_with",
+          "probability": 0.05743573606014252,
+          "cells_scored": 12
+        },
+        {
+          "keyword": "arabian",
+          "role": "value",
+          "relation": "sea",
+          "attribute": "name",
+          "text": "value: Arabian Sea | attribute: sea.name | relation: sea",
+          "probability": 0.06135011836886406,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sea",
+          "role": "relation",
+          "relation": "sea",
+          "attribute": "",
+          "text": "name: sea | attributes: name, depth | joined: geo_sea, located, merges_with, river",
+          "probability": 0.9992266893386841,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sea",
+          "role": "value",
+          "relation": "sea",
+          "attribute": "name",
+          "text": "value: Sunda Sea | attribute: sea.name | relation: sea",
+          "probability": 0.05705097317695618,
+          "cells_scored": 16
+        },
+        {
+          "keyword": "sea",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Southend on Sea | attribute: city.name | relation: city",
+          "probability": 0.09690625220537186,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arabian",
+          "role": "value",
+          "relation": "desert",
+          "attribute": "name",
+          "text": "value: Arabian Desert | attribute: desert.name | relation: desert",
+          "probability": 0.1837458312511444,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "arabian",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "desert",
+          "text": "value: Arabian Desert | attribute: geo_desert.desert | relation: geo_desert",
+          "probability": 0.31930047273635864,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sea",
+          "role": "attribute",
+          "relation": "located",
+          "attribute": "sea",
+          "text": "name: sea | type: character varying(25) | key: foreign key | relation: located",
+          "probability": 0.14204178750514984,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sea",
+          "role": "value",
+          "relation": "located",
+          "attribute": "sea",
+          "text": "value: Norwegian Sea | attribute: located.sea | relation: located",
+          "probability": 0.09275007247924805,
+          "cells_scored": 7
+        },
+        {
+          "keyword": "sea",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Black Sea Economic Cooperation Zone | attribute: organization.name | relation: organization",
+          "probability": 0.04673434793949127,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "sea",
+          "role": "attribute",
+          "relation": "river",
+          "attribute": "sea",
+          "text": "name: sea | type: character varying(25) | key: foreign key | relation: river",
+          "probability": 0.10203788429498672,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sea",
+          "role": "value",
+          "relation": "river",
+          "attribute": "sea",
+          "text": "value: Sea of Azov | attribute: river.sea | relation: river",
+          "probability": 0.07237294316291809,
+          "cells_scored": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "20",
+      "query": "caribbean economic",
+      "matches": [
+        {
+          "keyword": "caribbean",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Caribbean Community and Common Market | attribute: organization.name | relation: organization",
+          "probability": 0.042868830263614655,
+          "cells_scored": 6
+        },
+        {
+          "keyword": "economic",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Economic Cooperation Organization | attribute: organization.name | relation: organization",
+          "probability": 0.2148384153842926,
+          "cells_scored": 23
+        },
+        {
+          "keyword": "caribbean",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "sea",
+          "text": "value: Caribbean Sea | attribute: geo_sea.sea | relation: geo_sea",
+          "probability": 0.03204525262117386,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "caribbean",
+          "role": "value",
+          "relation": "located",
+          "attribute": "sea",
+          "text": "value: Caribbean Sea | attribute: located.sea | relation: located",
+          "probability": 0.06237642467021942,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "caribbean",
+          "role": "value",
+          "relation": "merges_with",
+          "attribute": "sea2",
+          "text": "value: Caribbean Sea | attribute: merges_with.sea2 | relation: merges_with",
+          "probability": 0.039680954068899155,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "caribbean",
+          "role": "value",
+          "relation": "sea",
+          "attribute": "name",
+          "text": "value: Caribbean Sea | attribute: sea.name | relation: sea",
+          "probability": 0.0364583395421505,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "21",
+      "query": "slovakia hungary",
+      "matches": [
+        {
+          "keyword": "slovakia",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Slovakia | attribute: city.province | relation: city",
+          "probability": 0.06459794193506241,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "hungary",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Hungary | attribute: country.name | relation: country",
+          "probability": 0.6242192983627319,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "slovakia",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Slovakia | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.030418384820222855,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "slovakia",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Slovakia | attribute: province.name | relation: province",
+          "probability": 0.04839622601866722,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "slovakia",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Slovakia | attribute: country.name | relation: country",
+          "probability": 0.666123628616333,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "25",
+      "query": "lebanon syria",
+      "matches": [
+        {
+          "keyword": "syria",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Syria | attribute: city.province | relation: city",
+          "probability": 0.05562002584338188,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lebanon",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Lebanon | attribute: country.name | relation: country",
+          "probability": 0.48378369212150574,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lebanon",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Lebanon | attribute: city.province | relation: city",
+          "probability": 0.055440422147512436,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "syria",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Syria | attribute: country.name | relation: country",
+          "probability": 0.4872249662876129,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lebanon",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Lebanon | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.01975822076201439,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "syria",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Syria | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.020808899775147438,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lebanon",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Lebanon | attribute: located.province | relation: located",
+          "probability": 0.04575992375612259,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lebanon",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: United Nations Interim Force in Lebanon | attribute: organization.name | relation: organization",
+          "probability": 0.03526441752910614,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "syria",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Syria | attribute: organization.province | relation: organization",
+          "probability": 0.027311600744724274,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "lebanon",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Lebanon | attribute: province.name | relation: province",
+          "probability": 0.04098556935787201,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "syria",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Syria | attribute: province.name | relation: province",
+          "probability": 0.044414784759283066,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "33",
+      "query": "haiti religion",
+      "matches": [
+        {
+          "keyword": "haiti",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Haiti | attribute: city.province | relation: city",
+          "probability": 0.05237174034118652,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "religion",
+          "role": "relation",
+          "relation": "religion",
+          "attribute": "",
+          "text": "name: religion | attributes: country, name, percentage | joined: country",
+          "probability": 0.9994572997093201,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "haiti",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Haiti | attribute: country.name | relation: country",
+          "probability": 0.49009889364242554,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "haiti",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "province",
+          "text": "value: Haiti | attribute: geo_island.province | relation: geo_island",
+          "probability": 0.02910514920949936,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "haiti",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Haiti | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.019506612792611122,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "haiti",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Haiti | attribute: located.province | relation: located",
+          "probability": 0.04771706834435463,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "haiti",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: United Nations Mission in Haiti | attribute: organization.name | relation: organization",
+          "probability": 0.045281410217285156,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "haiti",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Haiti | attribute: province.name | relation: province",
+          "probability": 0.040552735328674316,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "34",
+      "query": "suriname ethnic_group",
+      "matches": []
+    },
+    {
+      "topic_id": "4",
+      "query": "country china",
+      "matches": [
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: China | attribute: country.name | relation: country",
+          "probability": 0.6541694402694702,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "relation",
+          "relation": "country",
+          "attribute": "",
+          "text": "name: country | attributes: name, code, capital, province, area, population | joined: borders, city, economy, encompasses, ethnic_group, is_member, language, politics, population, province, religion",
+          "probability": 0.9995379447937012,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "sea",
+          "text": "value: East China Sea | attribute: geo_sea.sea | relation: geo_sea",
+          "probability": 0.12020537257194519,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "geo_sea",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: geo_sea",
+          "probability": 0.08367275446653366,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "city",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: city",
+          "probability": 0.10388632863759995,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Basque Country | attribute: city.province | relation: city",
+          "probability": 0.16216449439525604,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "merges_with",
+          "attribute": "sea2",
+          "text": "value: East China Sea | attribute: merges_with.sea2 | relation: merges_with",
+          "probability": 0.0861547589302063,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "river",
+          "attribute": "sea",
+          "text": "value: East China Sea | attribute: river.sea | relation: river",
+          "probability": 0.11126352846622467,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "china",
+          "role": "value",
+          "relation": "sea",
+          "attribute": "name",
+          "text": "value: East China Sea | attribute: sea.name | relation: sea",
+          "probability": 0.11502282321453094,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "economy",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: economy",
+          "probability": 0.10311120748519897,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "encompasses",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: encompasses",
+          "probability": 0.1041645035147667,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "ethnic_group",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: ethnic_group",
+          "probability": 0.10520593822002411,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "geo_desert",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: geo_desert",
+          "probability": 0.10449710488319397,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "geo_island",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: geo_island",
+          "probability": 0.09159792959690094,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "geo_lake",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: geo_lake",
+          "probability": 0.09847051650285721,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "geo_mountain",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: geo_mountain",
+          "probability": 0.09906093031167984,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "geo_river",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: geo_river",
+          "probability": 0.09151040762662888,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "is_member",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: is_member",
+          "probability": 0.08865594863891602,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "language",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: language",
+          "probability": 0.16982042789459229,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "located",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: foreign key | relation: located",
+          "probability": 0.13619700074195862,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "organization",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: foreign key | relation: organization",
+          "probability": 0.10731671750545502,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "politics",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: politics",
+          "probability": 0.09606396406888962,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "population",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: population",
+          "probability": 0.09146716445684433,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "province",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: province",
+          "probability": 0.11740545928478241,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Basque Country | attribute: province.name | relation: province",
+          "probability": 0.20165446400642395,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "country",
+          "role": "attribute",
+          "relation": "religion",
+          "attribute": "country",
+          "text": "name: country | type: character varying(4) | key: primary key, foreign key | relation: religion",
+          "probability": 0.09478980302810669,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "8",
+      "query": "xiaogan",
+      "matches": [
+        {
+          "keyword": "xiaogan",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Xiaogan | attribute: city.name | relation: city",
+          "probability": 0.2704959809780121,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "9",
+      "query": "city glendale",
+      "matches": [
+        {
+          "keyword": "city",
+          "role": "relation",
+          "relation": "city",
+          "attribute": "",
+          "text": "name: city | attributes: name, country, province, population, longitude, latitude | joined: country, located, organization, province",
+          "probability": 0.9995948672294617,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "glendale",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Glendale | attribute: city.name | relation: city",
+          "probability": 0.21074329316616058,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "city",
+          "role": "value",
+          "relation": "country",
+          "attribute": "capital",
+          "text": "value: Panama City | attribute: country.capital | relation: country",
+          "probability": 0.7250349521636963,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "city",
+          "role": "attribute",
+          "relation": "located",
+          "attribute": "city",
+          "text": "name: city | type: character varying(35) | key: foreign key | relation: located",
+          "probability": 0.23089447617530823,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "city",
+          "role": "value",
+          "relation": "located",
+          "attribute": "city",
+          "text": "value: Kansas City | attribute: located.city | relation: located",
+          "probability": 0.21088866889476776,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "city",
+          "role": "attribute",
+          "relation": "organization",
+          "attribute": "city",
+          "text": "name: city | type: character varying(35) | key: foreign key | relation: organization",
+          "probability": 0.1769304871559143,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "city",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "city",
+          "text": "value: Guatemala City | attribute: organization.city | relation: organization",
+          "probability": 0.12784132361412048,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "city",
+          "role": "value",
+          "relation": "province",
+          "attribute": "capital",
+          "text": "value: Carson City | attribute: province.capital | relation: province",
+          "probability": 0.20968320965766907,
+          "cells_scored": 8
+        }
+      ]
+    },
+    {
+      "topic_id": "12",
+      "query": "Niger",
+      "matches": [
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Niger | attribute: city.province | relation: city",
+          "probability": 0.09219559282064438,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Niger | attribute: country.name | relation: country",
+          "probability": 0.6096881628036499,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "province",
+          "text": "value: Niger | attribute: geo_desert.province | relation: geo_desert",
+          "probability": 0.17396624386310577,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "geo_lake",
+          "attribute": "province",
+          "text": "value: Niger | attribute: geo_lake.province | relation: geo_lake",
+          "probability": 0.0833892896771431,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: Niger | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.20227737724781036,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "river",
+          "text": "value: Niger | attribute: geo_river.river | relation: geo_river",
+          "probability": 0.2203160524368286,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "located",
+          "attribute": "river",
+          "text": "value: Niger | attribute: located.river | relation: located",
+          "probability": 0.15214021503925323,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Niger | attribute: province.name | relation: province",
+          "probability": 0.09904221445322037,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "river",
+          "attribute": "river",
+          "text": "value: Niger | attribute: river.river | relation: river",
+          "probability": 0.1927666962146759,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "23",
+      "query": "niger algeria",
+      "matches": [
+        {
+          "keyword": "algeria",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Algeria | attribute: city.province | relation: city",
+          "probability": 0.08832516521215439,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Niger | attribute: country.name | relation: country",
+          "probability": 0.6464696526527405,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Niger | attribute: city.province | relation: city",
+          "probability": 0.09063094854354858,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "algeria",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Algeria | attribute: country.name | relation: country",
+          "probability": 0.6426291465759277,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "province",
+          "text": "value: Niger | attribute: geo_desert.province | relation: geo_desert",
+          "probability": 0.13925321400165558,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "algeria",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "province",
+          "text": "value: Algeria | attribute: geo_desert.province | relation: geo_desert",
+          "probability": 0.13870206475257874,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "geo_lake",
+          "attribute": "province",
+          "text": "value: Niger | attribute: geo_lake.province | relation: geo_lake",
+          "probability": 0.07736256718635559,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: Niger | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.16737887263298035,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "algeria",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: Algeria | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.16375811398029327,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "river",
+          "text": "value: Niger | attribute: geo_river.river | relation: geo_river",
+          "probability": 0.1886252611875534,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "algeria",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Algeria | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.06922881305217743,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "located",
+          "attribute": "river",
+          "text": "value: Niger | attribute: located.river | relation: located",
+          "probability": 0.1511048823595047,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "algeria",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Algeria | attribute: located.province | relation: located",
+          "probability": 0.10516621172428131,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Niger | attribute: province.name | relation: province",
+          "probability": 0.09885723143815994,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "algeria",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Algeria | attribute: province.name | relation: province",
+          "probability": 0.09680145233869553,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "niger",
+          "role": "value",
+          "relation": "river",
+          "attribute": "river",
+          "text": "value: Niger | attribute: river.river | relation: river",
+          "probability": 0.16992008686065674,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "28",
+      "query": "mongolia republic",
+      "matches": [
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Udmurt Republic | attribute: city.province | relation: city",
+          "probability": 0.11626990884542465,
+          "cells_scored": 4
+        },
+        {
+          "keyword": "mongolia",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Mongolia | attribute: country.name | relation: country",
+          "probability": 0.8215898275375366,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mongolia",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Mongolia | attribute: city.province | relation: city",
+          "probability": 0.0985473170876503,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Czech Republic | attribute: country.name | relation: country",
+          "probability": 0.8176184892654419,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "province",
+          "text": "value: Dominican Republic | attribute: geo_island.province | relation: geo_island",
+          "probability": 0.07750154286623001,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: Dominican Republic | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.12449416518211365,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mongolia",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Mongolia | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.08127080649137497,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Chuvash Republic | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.09934476763010025,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Dominican Republic | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0695868507027626,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Dominican Republic | attribute: located.province | relation: located",
+          "probability": 0.11530974507331848,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Central African Republic | attribute: organization.province | relation: organization",
+          "probability": 0.0830070823431015,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "politics",
+          "attribute": "government",
+          "text": "value: republic under multiparty democratic rule dropped Marxism Leninism December 1989 | attribute: politics.government | relation: politics",
+          "probability": 0.5217143893241882,
+          "cells_scored": 16
+        },
+        {
+          "keyword": "mongolia",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Mongolia | attribute: province.name | relation: province",
+          "probability": 0.11559554934501648,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "republic",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Udmurt Republic | attribute: province.name | relation: province",
+          "probability": 0.13655522465705872,
+          "cells_scored": 4
+        }
+      ]
+    },
+    {
+      "topic_id": "30",
+      "query": "poland language",
+      "matches": [
+        {
+          "keyword": "poland",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Poland | attribute: country.name | relation: country",
+          "probability": 0.7645512819290161,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "language",
+          "role": "relation",
+          "relation": "language",
+          "attribute": "",
+          "text": "name: language | attributes: country, name, percentage | joined: country",
+          "probability": 0.999504566192627,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "36",
+      "query": "poland cape verde organization",
+      "matches": [
+        {
+          "keyword": "cape",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Cape Town | attribute: city.name | relation: city",
+          "probability": 0.10581445693969727,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "verde",
+          "role": "value",
+          "relation": "city",
+          "attribute": "name",
+          "text": "value: Rio Verde | attribute: city.name | relation: city",
+          "probability": 0.09177857637405396,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "poland",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Poland | attribute: country.name | relation: country",
+          "probability": 0.4482704997062683,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "attribute",
+          "relation": "is_member",
+          "attribute": "organization",
+          "text": "name: organization | type: character varying(12) | key: primary key, foreign key | relation: is_member",
+          "probability": 0.533991277217865,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "relation",
+          "relation": "organization",
+          "attribute": "",
+          "text": "name: organization | attributes: abbreviation, name, city, country, province, established | joined: city, is_member",
+          "probability": 0.9992045760154724,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: United Nations Educational, Scientific, and Cultural Organization | attribute: organization.name | relation: organization",
+          "probability": 0.5474151968955994,
+          "cells_scored": 28
+        },
+        {
+          "keyword": "cape",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Cape Verde | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.07209524512290955,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "verde",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Cape Verde | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.06566257774829865,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cape",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Cape Verde | attribute: located.province | relation: located",
+          "probability": 0.10209514945745468,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "verde",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Cape Verde | attribute: located.province | relation: located",
+          "probability": 0.09646014869213104,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cape",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Cape Verde | attribute: province.name | relation: province",
+          "probability": 0.09999949485063553,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "verde",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Cape Verde | attribute: province.name | relation: province",
+          "probability": 0.09191010147333145,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "cape",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Cape Verde | attribute: country.name | relation: country",
+          "probability": 0.594990611076355,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "verde",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Cape Verde | attribute: country.name | relation: country",
+          "probability": 0.6507952213287354,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "45",
+      "query": "libya australia",
+      "matches": [
+        {
+          "keyword": "libya",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Libya | attribute: city.province | relation: city",
+          "probability": 0.09535592049360275,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "continent",
+          "attribute": "name",
+          "text": "value: Australia/Oceania | attribute: continent.name | relation: continent",
+          "probability": 0.3601091802120209,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Australia Capital Territory | attribute: city.province | relation: city",
+          "probability": 0.08759567141532898,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "libya",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Libya | attribute: country.name | relation: country",
+          "probability": 0.6657348871231079,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Australia | attribute: country.name | relation: country",
+          "probability": 0.25291404128074646,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "encompasses",
+          "attribute": "continent",
+          "text": "value: Australia/Oceania | attribute: encompasses.continent | relation: encompasses",
+          "probability": 0.3506041169166565,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "libya",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "province",
+          "text": "value: Libya | attribute: geo_desert.province | relation: geo_desert",
+          "probability": 0.1587623506784439,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "province",
+          "text": "value: Western Australia | attribute: geo_desert.province | relation: geo_desert",
+          "probability": 0.10226418077945709,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "province",
+          "text": "value: South Australia | attribute: geo_island.province | relation: geo_island",
+          "probability": 0.06755038350820541,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "geo_lake",
+          "attribute": "province",
+          "text": "value: Western Australia | attribute: geo_lake.province | relation: geo_lake",
+          "probability": 0.07000180333852768,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "libya",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Libya | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.08532596379518509,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Western Australia | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.06331127882003784,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "libya",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Libya | attribute: located.province | relation: located",
+          "probability": 0.11834686994552612,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Western Australia | attribute: located.province | relation: located",
+          "probability": 0.10411906987428665,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: Australia-New Zealand-United States Security Treaty | attribute: organization.name | relation: organization",
+          "probability": 0.07246509194374084,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "libya",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Libya | attribute: province.name | relation: province",
+          "probability": 0.10847599804401398,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "australia",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Australia Capital Territory | attribute: province.name | relation: province",
+          "probability": 0.09470809251070023,
+          "cells_scored": 3
+        }
+      ]
+    },
+    {
+      "topic_id": "49",
+      "query": "rhein germany",
+      "matches": [
+        {
+          "keyword": "germany",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Germany | attribute: country.name | relation: country",
+          "probability": 0.16323764622211456,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "rhein",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "river",
+          "text": "value: Rhein | attribute: geo_river.river | relation: geo_river",
+          "probability": 0.29855504631996155,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "rhein",
+          "role": "value",
+          "relation": "located",
+          "attribute": "river",
+          "text": "value: Rhein | attribute: located.river | relation: located",
+          "probability": 0.19713719189167023,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "rhein",
+          "role": "value",
+          "relation": "river",
+          "attribute": "river",
+          "text": "value: Rhein | attribute: river.river | relation: river",
+          "probability": 0.2306387722492218,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "1",
+      "query": "thailand",
+      "matches": [
+        {
+          "keyword": "thailand",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Thailand | attribute: city.province | relation: city",
+          "probability": 0.03594855219125748,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "thailand",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Thailand | attribute: country.name | relation: country",
+          "probability": 0.7945537567138672,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "thailand",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Thailand | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.024846171960234642,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "thailand",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Thailand | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.013790110126137733,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "thailand",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Thailand | attribute: organization.province | relation: organization",
+          "probability": 0.021807098761200905,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "thailand",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Thailand | attribute: province.name | relation: province",
+          "probability": 0.0478365495800972,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "5",
+      "query": "bangladesh",
+      "matches": [
+        {
+          "keyword": "bangladesh",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Bangladesh | attribute: city.province | relation: city",
+          "probability": 0.02245081216096878,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "bangladesh",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Bangladesh | attribute: country.name | relation: country",
+          "probability": 0.7144181728363037,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "bangladesh",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Bangladesh | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.011036421172320843,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "bangladesh",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Bangladesh | attribute: province.name | relation: province",
+          "probability": 0.03263695910573006,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "14",
+      "query": "Asauad",
+      "matches": [
+        {
+          "keyword": "asauad",
+          "role": "value",
+          "relation": "desert",
+          "attribute": "name",
+          "text": "value: Asauad | attribute: desert.name | relation: desert",
+          "probability": 0.5644679665565491,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "asauad",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "desert",
+          "text": "value: Asauad | attribute: geo_desert.desert | relation: geo_desert",
+          "probability": 0.6986699104309082,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "15",
+      "query": "Sardegna",
+      "matches": [
+        {
+          "keyword": "sardegna",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Sardegna | attribute: city.province | relation: city",
+          "probability": 0.14938876032829285,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sardegna",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Sardegna | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.09497922658920288,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sardegna",
+          "role": "value",
+          "relation": "island",
+          "attribute": "name",
+          "text": "value: Sardegna | attribute: island.name | relation: island",
+          "probability": 0.338413804769516,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sardegna",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Sardegna | attribute: province.name | relation: province",
+          "probability": 0.3259403705596924,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "17",
+      "query": "world labor",
+      "matches": [
+        {
+          "keyword": "labor",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: International Labor Organization | attribute: organization.name | relation: organization",
+          "probability": 0.09990943223237991,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "world",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: World Intellectual Property Organization | attribute: organization.name | relation: organization",
+          "probability": 0.02329716458916664,
+          "cells_scored": 9
+        }
+      ]
+    },
+    {
+      "topic_id": "38",
+      "query": "marshall islands grenadines organization",
+      "matches": [
+        {
+          "keyword": "grenadines",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Saint Vincent and the Grenadines | attribute: city.province | relation: city",
+          "probability": 0.025135595351457596,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "islands",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Marshall Islands | attribute: country.name | relation: country",
+          "probability": 0.7608575224876404,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "marshall",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Marshall Islands | attribute: country.name | relation: country",
+          "probability": 0.8172141313552856,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "attribute",
+          "relation": "is_member",
+          "attribute": "organization",
+          "text": "name: organization | type: character varying(12) | key: primary key, foreign key | relation: is_member",
+          "probability": 0.9006494283676147,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "islands",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Cocos Islands | attribute: city.province | relation: city",
+          "probability": 0.017898550257086754,
+          "cells_scored": 5
+        },
+        {
+          "keyword": "marshall",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Marshall Islands | attribute: city.province | relation: city",
+          "probability": 0.017940273508429527,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "grenadines",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Saint Vincent and the Grenadines | attribute: country.name | relation: country",
+          "probability": 0.8835351467132568,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "relation",
+          "relation": "organization",
+          "attribute": "",
+          "text": "name: organization | attributes: abbreviation, name, city, country, province, established | joined: city, is_member",
+          "probability": 0.9997206330299377,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "organization",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: International Labor Organization | attribute: organization.name | relation: organization",
+          "probability": 0.9497960209846497,
+          "cells_scored": 28
+        },
+        {
+          "keyword": "grenadines",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "province",
+          "text": "value: Saint Vincent and the Grenadines | attribute: geo_island.province | relation: geo_island",
+          "probability": 0.03942066431045532,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "islands",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Marshall Islands | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.011606104671955109,
+          "cells_scored": 3
+        },
+        {
+          "keyword": "marshall",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Marshall Islands | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.01128586009144783,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "grenadines",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Saint Vincent and the Grenadines | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.014535319991409779,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "grenadines",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Saint Vincent and the Grenadines | attribute: located.province | relation: located",
+          "probability": 0.03323844075202942,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "islands",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Cocos Islands | attribute: province.name | relation: province",
+          "probability": 0.026728477329015732,
+          "cells_scored": 5
+        },
+        {
+          "keyword": "marshall",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Marshall Islands | attribute: province.name | relation: province",
+          "probability": 0.02060549333691597,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "grenadines",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Saint Vincent and the Grenadines | attribute: province.name | relation: province",
+          "probability": 0.03122413158416748,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "islands",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "province",
+          "text": "value: Canary Islands | attribute: geo_island.province | relation: geo_island",
+          "probability": 0.015335221774876118,
+          "cells_scored": 2
+        },
+        {
+          "keyword": "islands",
+          "role": "attribute",
+          "relation": "island",
+          "attribute": "islands",
+          "text": "name: islands | type: character varying(25) | key: none | relation: island",
+          "probability": 0.045808568596839905,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "islands",
+          "role": "value",
+          "relation": "island",
+          "attribute": "islands",
+          "text": "value: Hawaii Islands | attribute: island.islands | relation: island",
+          "probability": 0.04397277161478996,
+          "cells_scored": 10
+        }
+      ]
+    },
+    {
+      "topic_id": "40",
+      "query": "panama oman",
+      "matches": [
+        {
+          "keyword": "oman",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Oman | attribute: city.province | relation: city",
+          "probability": 0.04430694505572319,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "panama",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Panama | attribute: country.name | relation: country",
+          "probability": 0.6114150285720825,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "panama",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Panama | attribute: city.province | relation: city",
+          "probability": 0.03743281960487366,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "oman",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Oman | attribute: country.name | relation: country",
+          "probability": 0.6657523512840271,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "panama",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Panama | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.010866315104067326,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "oman",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Oman | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.012131798081099987,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "panama",
+          "role": "value",
+          "relation": "located",
+          "attribute": "city",
+          "text": "value: Panama City | attribute: located.city | relation: located",
+          "probability": 0.13039544224739075,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "panama",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Panama | attribute: province.name | relation: province",
+          "probability": 0.03838878870010376,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "oman",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Oman | attribute: province.name | relation: province",
+          "probability": 0.04415396600961685,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "41",
+      "query": "iceland mali",
+      "matches": [
+        {
+          "keyword": "mali",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Mali | attribute: city.province | relation: city",
+          "probability": 0.014866483397781849,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Iceland | attribute: country.name | relation: country",
+          "probability": 0.14509135484695435,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Iceland | attribute: city.province | relation: city",
+          "probability": 0.03174108266830444,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mali",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Mali | attribute: country.name | relation: country",
+          "probability": 0.3673252463340759,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mali",
+          "role": "value",
+          "relation": "geo_desert",
+          "attribute": "province",
+          "text": "value: Mali | attribute: geo_desert.province | relation: geo_desert",
+          "probability": 0.057385314255952835,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "island",
+          "text": "value: Iceland | attribute: geo_island.island | relation: geo_island",
+          "probability": 0.23472942411899567,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "geo_mountain",
+          "attribute": "province",
+          "text": "value: Iceland | attribute: geo_mountain.province | relation: geo_mountain",
+          "probability": 0.144973024725914,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Iceland | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.03714025393128395,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mali",
+          "role": "value",
+          "relation": "geo_river",
+          "attribute": "province",
+          "text": "value: Mali | attribute: geo_river.province | relation: geo_river",
+          "probability": 0.014088818803429604,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Iceland | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.023168709129095078,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "island",
+          "attribute": "name",
+          "text": "value: Iceland | attribute: island.name | relation: island",
+          "probability": 0.07811407744884491,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Iceland | attribute: located.province | relation: located",
+          "probability": 0.16672085225582123,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mali",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Mali | attribute: located.province | relation: located",
+          "probability": 0.04687945917248726,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "iceland",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Iceland | attribute: province.name | relation: province",
+          "probability": 0.02767522633075714,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mali",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Mali | attribute: province.name | relation: province",
+          "probability": 0.014205154962837696,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "42",
+      "query": "guyana sierra leone",
+      "matches": [
+        {
+          "keyword": "leone",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Sierra Leone | attribute: city.province | relation: city",
+          "probability": 0.00866286363452673,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sierra",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Sierra Leone | attribute: city.province | relation: city",
+          "probability": 0.008603272028267384,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "guyana",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Guyana | attribute: country.name | relation: country",
+          "probability": 0.6730040907859802,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "guyana",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Guyana | attribute: city.province | relation: city",
+          "probability": 0.013846969231963158,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "leone",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Sierra Leone | attribute: country.name | relation: country",
+          "probability": 0.7915494441986084,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sierra",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Sierra Leone | attribute: country.name | relation: country",
+          "probability": 0.7387804985046387,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "guyana",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Guyana | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.006509746890515089,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "leone",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Sierra Leone | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.0049257115460932255,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sierra",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Sierra Leone | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.004993948619812727,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "guyana",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Guyana | attribute: located.province | relation: located",
+          "probability": 0.015486459247767925,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "leone",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Sierra Leone | attribute: located.province | relation: located",
+          "probability": 0.007972762919962406,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sierra",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Sierra Leone | attribute: located.province | relation: located",
+          "probability": 0.008301920257508755,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "guyana",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "province",
+          "text": "value: Guyana | attribute: organization.province | relation: organization",
+          "probability": 0.008543191477656364,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "guyana",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Guyana | attribute: province.name | relation: province",
+          "probability": 0.016146501526236534,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "leone",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Sierra Leone | attribute: province.name | relation: province",
+          "probability": 0.011239959858357906,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "sierra",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Sierra Leone | attribute: province.name | relation: province",
+          "probability": 0.010355756618082523,
+          "cells_scored": 1
+        }
+      ]
+    },
+    {
+      "topic_id": "43",
+      "query": "mauritius india",
+      "matches": [
+        {
+          "keyword": "mauritius",
+          "role": "value",
+          "relation": "city",
+          "attribute": "province",
+          "text": "value: Mauritius | attribute: city.province | relation: city",
+          "probability": 0.020810090005397797,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "india",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: India | attribute: country.name | relation: country",
+          "probability": 0.6254521608352661,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "india",
+          "role": "value",
+          "relation": "organization",
+          "attribute": "name",
+          "text": "value: United Nations Military Observer Group in India and Pakistan | attribute: organization.name | relation: organization",
+          "probability": 0.00616956502199173,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mauritius",
+          "role": "value",
+          "relation": "geo_island",
+          "attribute": "island",
+          "text": "value: Mauritius | attribute: geo_island.island | relation: geo_island",
+          "probability": 0.01609220914542675,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mauritius",
+          "role": "value",
+          "relation": "geo_sea",
+          "attribute": "province",
+          "text": "value: Mauritius | attribute: geo_sea.province | relation: geo_sea",
+          "probability": 0.008457930758595467,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mauritius",
+          "role": "value",
+          "relation": "island",
+          "attribute": "name",
+          "text": "value: Mauritius | attribute: island.name | relation: island",
+          "probability": 0.015273144468665123,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mauritius",
+          "role": "value",
+          "relation": "located",
+          "attribute": "province",
+          "text": "value: Mauritius | attribute: located.province | relation: located",
+          "probability": 0.02815014123916626,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mauritius",
+          "role": "value",
+          "relation": "country",
+          "attribute": "name",
+          "text": "value: Mauritius | attribute: country.name | relation: country",
+          "probability": 0.6330183148384094,
+          "cells_scored": 1
+        },
+        {
+          "keyword": "mauritius",
+          "role": "value",
+          "relation": "province",
+          "attribute": "name",
+          "text": "value: Mauritius | attribute: province.name | relation: province",
+          "probability": 0.023369086906313896,
+          "cells_scored": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+wikipedia | pooled | folds 1/5 | fine-tuned | precision 0.241 | recall 0.460 | f1 0.316 | scoring 3461.7 ms | ranker results
+wikipedia | pooled | folds 1/5 | pre-trained | precision 0.016 | recall 0.391 | f1 0.031 | scoring 3787.1 ms | ranker results
+wikipedia | pooled | folds 2/5 | fine-tuned | precision 0.143 | recall 0.478 | f1 0.220 | scoring 6621.8 ms | ranker results
+wikipedia | pooled | folds 2/5 | pre-trained | precision 0.014 | recall 0.425 | f1 0.027 | scoring 7233.1 ms | ranker results
+wikipedia | pooled | folds 3/5 | fine-tuned | precision 0.136 | recall 0.570 | f1 0.219 | scoring 5896.4 ms | ranker results
+wikipedia | pooled | folds 3/5 | pre-trained | precision 0.015 | recall 0.426 | f1 0.028 | scoring 6436.2 ms | ranker results
+wikipedia | pooled | folds 4/5 | fine-tuned | precision 0.145 | recall 0.525 | f1 0.227 | scoring 6200.5 ms | ranker results
+wikipedia | pooled | folds 4/5 | pre-trained | precision 0.013 | recall 0.389 | f1 0.026 | scoring 6761.2 ms | ranker results
+wikipedia | pooled | folds 5/5 | fine-tuned | precision 0.163 | recall 0.440 | f1 0.238 | scoring 6167.8 ms | ranker results
+wikipedia | pooled | folds 5/5 | pre-trained | precision 0.015 | recall 0.425 | f1 0.030 | scoring 6732.1 ms | ranker results

@@ -47,7 +47,7 @@ Primary candidate networks are generated for the 50 Coffman topics. Each topic i
 1. Preprocess the keyword query and retrieve a short list of schema and content elements.
 2. Score each element with the fine-tuned model. No gradient step is taken at query time.
 3. Also score each keyword separately with the same classifier. `semstruct.ranker.scoring.keyword_relevance` does this.
-4. Build Integrated Candidate Networks from the high-scoring elements, subject to foreign-key connectivity.
+4. Build candidate networks from the matched elements, subject to foreign-key connectivity. A relation may occur in two nodes when two keyword groups on it lie in different rows, for example `country`, `borders`, `country`. Such a network stores its join edges with the foreign key of each edge.
 5. Rank those networks by semantic score, structural cost, and keyword coverage.
 6. Execute the top networks and rank the joined answers.
 

@@ -55,11 +55,11 @@ Each fold tests 10 Coffman topics. Eight of the rest choose the checkpoint and t
 
 | Database | System | Precision | Recall | F1 | Scoring |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Mondial | Fine-tuned | 0.455 | 0.787 | 0.576 | 57 ms |
-| Mondial | Pre-trained | 0.257 | 0.667 | 0.371 | 90 ms |
+| Mondial | Fine-tuned | 0.591 | 0.849 | 0.697 | 71 ms |
+| Mondial | Pre-trained | 0.257 | 0.667 | 0.371 | 93 ms |
 | IMDb | Fine-tuned | 0.038 | 0.709 | 0.072 | 42.6 s |
 | IMDb | Pre-trained | 0.000 | 0.420 | 0.001 | 46.5 s |
-| Wikipedia | Fine-tuned | 0.171 | 0.415 | 0.243 | 6.4 s |
-| Wikipedia | Pre-trained | 0.015 | 0.425 | 0.030 | 6.9 s |
+| Wikipedia | Fine-tuned | 0.170 | 0.409 | 0.241 | 6.2 s |
+| Wikipedia | Pre-trained | 0.015 | 0.425 | 0.030 | 6.8 s |
 
 <p class="note">These are keyword-element decisions, not end-to-end ICN retrieval. Wikipedia sits beside the Mondial and IMDb article rows.</p>

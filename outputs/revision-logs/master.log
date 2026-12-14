@@ -1,0 +1,90 @@
+START 09:46:18 train-mondial
+END   11:26:32 train-mondial (exit 0)
+START 11:26:32 evaluate-mondial
+END   11:53:35 evaluate-mondial (exit 0)
+START 11:53:35 train-wikipedia
+END   12:47:42 train-wikipedia (exit 0)
+START 12:47:42 evaluate-wikipedia
+END   13:36:48 evaluate-wikipedia (exit 0)
+START 13:36:48 icn-mondial-semantic-k10
+END   13:36:59 icn-mondial-semantic-k10 (exit 0)
+START 13:36:59 icn-mondial-size-k10
+END   13:37:02 icn-mondial-size-k10 (exit 0)
+START 13:37:02 icn-mondial-semantic-k10-rep1
+END   13:37:02 icn-mondial-semantic-k10-rep1 (exit 0)
+START 13:37:02 icn-mondial-size-k10-rep1
+END   13:37:02 icn-mondial-size-k10-rep1 (exit 0)
+START 13:37:02 icn-mondial-semantic-k10-rep2
+END   13:37:02 icn-mondial-semantic-k10-rep2 (exit 0)
+START 13:37:02 icn-mondial-size-k10-rep2
+END   13:37:02 icn-mondial-size-k10-rep2 (exit 0)
+START 13:37:02 icn-mondial-semantic-k1000
+END   13:37:10 icn-mondial-semantic-k1000 (exit 0)
+START 13:37:10 icn-mondial-size-k1000
+END   13:37:14 icn-mondial-size-k1000 (exit 0)
+START 13:37:14 icn-wikipedia-semantic-k10
+END   13:45:06 icn-wikipedia-semantic-k10 (exit 0)
+START 13:45:06 icn-wikipedia-size-k10
+END   13:47:22 icn-wikipedia-size-k10 (exit 0)
+START 13:47:22 icn-wikipedia-semantic-k10-rep1
+END   13:47:22 icn-wikipedia-semantic-k10-rep1 (exit 0)
+START 13:47:22 icn-wikipedia-size-k10-rep1
+END   13:47:22 icn-wikipedia-size-k10-rep1 (exit 0)
+START 13:47:22 icn-wikipedia-semantic-k10-rep2
+END   13:47:22 icn-wikipedia-semantic-k10-rep2 (exit 0)
+START 13:47:22 icn-wikipedia-size-k10-rep2
+END   13:47:22 icn-wikipedia-size-k10-rep2 (exit 0)
+START 13:47:22 icn-wikipedia-semantic-k1000
+END   13:55:07 icn-wikipedia-semantic-k1000 (exit 0)
+START 13:55:07 icn-wikipedia-size-k1000
+END   13:57:42 icn-wikipedia-size-k1000 (exit 0)
+START 13:57:42 train-mondial-schema-only
+END   15:01:25 train-mondial-schema-only (exit 0)
+START 15:01:25 evaluate-mondial-schema-only
+END   15:01:50 evaluate-mondial-schema-only (exit 0)
+START 15:01:50 icn-mondial-schema-only-semantic-k10
+END   15:01:58 icn-mondial-schema-only-semantic-k10 (exit 0)
+START 15:01:58 icn-mondial-schema-only-semantic-k1000
+END   15:02:06 icn-mondial-schema-only-semantic-k1000 (exit 0)
+START 15:02:06 train-mondial-content-only
+END   15:51:57 train-mondial-content-only (exit 0)
+START 15:51:57 evaluate-mondial-content-only
+END   15:52:23 evaluate-mondial-content-only (exit 0)
+START 15:52:23 icn-mondial-content-only-semantic-k10
+END   15:52:29 icn-mondial-content-only-semantic-k10 (exit 0)
+START 15:52:29 icn-mondial-content-only-semantic-k1000
+END   15:52:37 icn-mondial-content-only-semantic-k1000 (exit 0)
+START 15:52:37 train-wikipedia-schema-only
+END   16:37:02 train-wikipedia-schema-only (exit 0)
+START 16:37:02 evaluate-wikipedia-schema-only
+END   16:56:44 evaluate-wikipedia-schema-only (exit 0)
+START 16:56:44 icn-wikipedia-schema-only-semantic-k10
+END   17:04:04 icn-wikipedia-schema-only-semantic-k10 (exit 0)
+START 17:04:04 icn-wikipedia-schema-only-semantic-k1000
+END   17:11:46 icn-wikipedia-schema-only-semantic-k1000 (exit 0)
+START 17:11:46 train-wikipedia-content-only
+END   17:58:56 train-wikipedia-content-only (exit 0)
+START 17:58:56 evaluate-wikipedia-content-only
+END   18:18:36 evaluate-wikipedia-content-only (exit 0)
+START 18:18:36 icn-wikipedia-content-only-semantic-k10
+END   18:25:51 icn-wikipedia-content-only-semantic-k10 (exit 0)
+START 18:25:51 icn-wikipedia-content-only-semantic-k1000
+END   18:33:34 icn-wikipedia-content-only-semantic-k1000 (exit 0)
+ALL DONE 18:33:34
+START 18:34:12 icn-mondial-semantic-k10-rep1
+END   18:34:19 icn-mondial-semantic-k10-rep1 (exit 0)
+START 18:34:19 icn-mondial-size-k10-rep1
+END   18:34:23 icn-mondial-size-k10-rep1 (exit 0)
+START 18:34:23 icn-mondial-semantic-k10-rep2
+END   18:34:29 icn-mondial-semantic-k10-rep2 (exit 0)
+START 18:34:29 icn-mondial-size-k10-rep2
+END   18:34:32 icn-mondial-size-k10-rep2 (exit 0)
+START 18:34:32 icn-wikipedia-semantic-k10-rep1
+END   18:41:56 icn-wikipedia-semantic-k10-rep1 (exit 0)
+START 18:41:56 icn-wikipedia-size-k10-rep1
+END   18:43:51 icn-wikipedia-size-k10-rep1 (exit 0)
+START 18:43:51 icn-wikipedia-semantic-k10-rep2
+END   18:51:14 icn-wikipedia-semantic-k10-rep2 (exit 0)
+START 18:51:14 icn-wikipedia-size-k10-rep2
+END   18:53:09 icn-wikipedia-size-k10-rep2 (exit 0)
+REPEATS DONE 18:53:09

@@ -1,0 +1,13 @@
+wikipedia | fold 0 of 5 | train | device mps | seed 42 | train pairs 1194 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-0-schema-only
+wikipedia | fold 0 of 5 | variant schema-only | train pairs before filters 4179 | synthetic queries removed 8
+wikipedia | fold 0 of 5 | step 50/225 | epoch 0.67 | loss 0.5810
+wikipedia | fold 0 of 5 | epoch 1 | validation precision 0.273 | recall 0.288 | f1 0.280 | best
+wikipedia | fold 0 of 5 | step 100/225 | epoch 1.33 | loss 0.3793
+wikipedia | fold 0 of 5 | step 150/225 | epoch 2.00 | loss 0.3814
+wikipedia | fold 0 of 5 | epoch 2 | validation precision 0.136 | recall 0.144 | f1 0.140
+wikipedia | fold 0 of 5 | step 200/225 | epoch 2.67 | loss 0.3380
+wikipedia | fold 0 of 5 | epoch 3 | validation precision 0.182 | recall 0.192 | f1 0.187
+wikipedia | fold 0 of 5 | early stop | epoch 3 | patience 2
+wikipedia | fold 0 of 5 | saved | best validation f1 0.280 | step 75 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-0-schema-only | elapsed 155s
+wikipedia | fold 0 of 5 | evaluate | fine-tuned | threshold 0.920 | test topics 10 | precision 0.028 | recall 0.483 | f1 0.054 | scoring 3475.1 ms
+wikipedia | fold 0 of 5 | evaluate | pre-trained | threshold 0.798 | test topics 10 | precision 0.016 | recall 0.391 | f1 0.031 | scoring 3781.0 ms

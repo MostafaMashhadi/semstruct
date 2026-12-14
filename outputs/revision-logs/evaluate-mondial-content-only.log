@@ -1,0 +1,106 @@
+W1214 15:52:01.004000 9676 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9292.80it/s]
+mondial | fold 0 of 5 | evaluate | fine-tuned | threshold 0.087 | test topics 10 | precision 0.437 | recall 0.827 | f1 0.571 | scoring 56.1 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 8716.89it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+mondial | fold 0 of 5 | evaluate | pre-trained | threshold 0.798 | test topics 10 | precision 0.269 | recall 0.880 | f1 0.413 | scoring 66.3 ms
+mondial | pooled | folds 1/5 | fine-tuned | precision 0.437 | recall 0.827 | f1 0.571 | scoring 56.1 ms | ranker results
+mondial | pooled | folds 1/5 | pre-trained | precision 0.269 | recall 0.880 | f1 0.413 | scoring 66.3 ms | ranker results
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 8859.77it/s]
+mondial | fold 1 of 5 | evaluate | fine-tuned | threshold 0.182 | test topics 10 | precision 0.305 | recall 0.779 | f1 0.438 | scoring 68.0 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 14792.64it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+mondial | fold 1 of 5 | evaluate | pre-trained | threshold 0.810 | test topics 10 | precision 0.209 | recall 0.588 | f1 0.309 | scoring 83.7 ms
+mondial | pooled | folds 2/5 | fine-tuned | precision 0.364 | recall 0.804 | f1 0.501 | scoring 62.0 ms | ranker results
+mondial | pooled | folds 2/5 | pre-trained | precision 0.243 | recall 0.741 | f1 0.366 | scoring 75.0 ms | ranker results
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9133.94it/s]
+mondial | fold 2 of 5 | evaluate | fine-tuned | threshold 0.372 | test topics 10 | precision 0.667 | recall 0.326 | f1 0.438 | scoring 47.1 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 14980.73it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+mondial | fold 2 of 5 | evaluate | pre-trained | threshold 0.807 | test topics 10 | precision 0.216 | recall 0.674 | f1 0.328 | scoring 58.5 ms
+mondial | pooled | folds 3/5 | fine-tuned | precision 0.383 | recall 0.694 | f1 0.493 | scoring 57.0 ms | ranker results
+mondial | pooled | folds 3/5 | pre-trained | precision 0.237 | recall 0.726 | f1 0.357 | scoring 69.5 ms | ranker results
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 8513.59it/s]
+mondial | fold 3 of 5 | evaluate | fine-tuned | threshold 0.268 | test topics 10 | precision 0.518 | recall 0.894 | f1 0.656 | scoring 57.9 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 16280.34it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+mondial | fold 3 of 5 | evaluate | pre-trained | threshold 0.798 | test topics 10 | precision 0.321 | recall 0.818 | f1 0.462 | scoring 71.2 ms
+mondial | pooled | folds 4/5 | fine-tuned | precision 0.417 | recall 0.746 | f1 0.535 | scoring 57.2 ms | ranker results
+mondial | pooled | folds 4/5 | pre-trained | precision 0.256 | recall 0.750 | f1 0.382 | scoring 69.9 ms | ranker results
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9376.31it/s]
+mondial | fold 4 of 5 | evaluate | fine-tuned | threshold 0.207 | test topics 10 | precision 0.586 | recall 0.903 | f1 0.710 | scoring 50.2 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 19481.21it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+mondial | fold 4 of 5 | evaluate | pre-trained | threshold 0.816 | test topics 10 | precision 0.265 | recall 0.375 | f1 0.310 | scoring 61.0 ms
+mondial | pooled | folds 5/5 | fine-tuned | precision 0.450 | recall 0.781 | f1 0.571 | scoring 55.8 ms | ranker results
+mondial | pooled | folds 5/5 | pre-trained | precision 0.257 | recall 0.667 | f1 0.371 | scoring 68.2 ms | ranker results

@@ -1,0 +1,19 @@
+{
+  "dataset": "wikipedia",
+  "order": "semantic",
+  "max_answers": 10,
+  "tag": "",
+  "variant": "schema-only",
+  "model_folder": "/Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia",
+  "seed": 42,
+  "batch_size": 16,
+  "max_length": 128,
+  "max_value_chars": 80,
+  "device": "mps",
+  "platform": "macOS-27.2-arm64-arm-64bit",
+  "python": "3.12.12",
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "started": "2026-12-14 16:56:47",
+  "elapsed_seconds": 437.2
+}

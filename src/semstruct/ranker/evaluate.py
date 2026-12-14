@@ -13,7 +13,7 @@ from semstruct.data.prepare import read_jsonl
 from semstruct.device import release_device_cache
 from semstruct.ranker.classifier import load_ranker
 from semstruct.ranker.scoring import relevance_probabilities
-from semstruct.paths import fold_model_dir, fold_output_dir, processed_dir, project_root, ranker_dir
+from semstruct.paths import fold_model_dir, fold_output_dir, normalize_variant, processed_dir, project_root, ranker_dir, variant_suffix
 from semstruct.runlog import emit, format_eval, format_pooled
 from semstruct.ranker.baselines import overlap_scores, pretrained_cosine
 from semstruct.ranker.metrics import best_f1_threshold, pool_retrieval, retrieval_counts
@@ -25,8 +25,10 @@ def evaluate_dataset(
     root: Path | None = None,
     batch_size: int | None = None,
     fold: int | str = "all",
+    variant: str = "",
 ) -> dict:
     root = root or project_root()
+    variant = normalize_variant(variant)
     config = dict(config or load_config(dataset, root=root))
     if batch_size is not None:
         config["batch_size"] = batch_size
@@ -41,23 +43,25 @@ def evaluate_dataset(
     for fold_index in chosen:
         if fold_index not in available:
             raise ValueError(f"Fold {fold_index} is outside {available}")
-        _evaluate_fold(dataset, config, root, pairs, topic_ids, fold_index, n_folds)
+        _evaluate_fold(dataset, config, root, pairs, topic_ids, fold_index, n_folds, variant)
         release_device_cache()
-        pooled = write_cv_metrics(dataset, root, n_folds)
+        pooled = write_cv_metrics(dataset, root, n_folds, variant)
         from semstruct.reports import refresh_reports
 
-        refresh_reports(root)
+        if not variant:
+            refresh_reports(root)
     if pooled is None:
-        pooled = write_cv_metrics(dataset, root, n_folds)
+        pooled = write_cv_metrics(dataset, root, n_folds, variant)
     return pooled
 
 
-def write_cv_metrics(dataset: str, root: Path | None = None, n_folds: int = 5) -> dict:
+def write_cv_metrics(dataset: str, root: Path | None = None, n_folds: int = 5, variant: str = "") -> dict:
+    """Pool the finished folds of one run. The default run writes cv-metrics.json."""
     root = root or project_root()
     completed = []
     fold_payloads = {}
     for fold in range(n_folds):
-        path = fold_output_dir(dataset, fold, root) / "metrics.json"
+        path = fold_output_dir(dataset, fold, root, variant) / "metrics.json"
         if not path.is_file():
             continue
         payload = json.loads(path.read_text(encoding="utf-8"))
@@ -68,9 +72,11 @@ def write_cv_metrics(dataset: str, root: Path | None = None, n_folds: int = 5) -
         blocks = [fold_payloads[str(fold)][system] for fold in completed]
         pooled = pool_retrieval(blocks) if blocks else pool_retrieval([])
         pooled["label"] = "ranker results"
+        pooled["by_element"] = _pool_by_element(blocks)
         systems[system] = pooled
     report = {
         "dataset": dataset,
+        "variant": variant or "full",
         "folds_completed": completed,
         "folds_expected": n_folds,
         "ranker_results": systems,
@@ -78,8 +84,8 @@ def write_cv_metrics(dataset: str, root: Path | None = None, n_folds: int = 5) -
     }
     destination = ranker_dir(dataset, root)
     destination.mkdir(parents=True, exist_ok=True)
-    (destination / "cv-metrics.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
-    log_path = destination / "run.log"
+    (destination / f"cv-metrics{variant_suffix(variant)}.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    log_path = destination / ("run.log" if not variant else f"run{variant_suffix(variant)}.log")
     names = {"finetuned_distilbert": "fine-tuned", "pretrained_distilbert": "pre-trained"}
     for system, label in names.items():
         block = systems[system]
@@ -99,7 +105,7 @@ def write_cv_metrics(dataset: str, root: Path | None = None, n_folds: int = 5) -
     return report
 
 
-def _evaluate_fold(dataset, config, root, pairs, topic_ids, fold, n_folds) -> dict:
+def _evaluate_fold(dataset, config, root, pairs, topic_ids, fold, n_folds, variant="") -> dict:
     _train, validation, test = select_fold_pairs(
         pairs,
         topic_ids,
@@ -110,12 +116,13 @@ def _evaluate_fold(dataset, config, root, pairs, topic_ids, fold, n_folds) -> di
     )
     if not validation or not test:
         raise ValueError(f"{dataset} fold {fold} is missing validation or test pairs")
-    checkpoint = fold_model_dir(dataset, fold, root)
+    checkpoint = fold_model_dir(dataset, fold, root, variant)
     if not (checkpoint / "scorer.pt").is_file():
         raise FileNotFoundError(f"No fine-tuned model at {checkpoint}. Run train --fold {fold} first.")
     batch = int(config["batch_size"])
     max_length = int(config["max_length"])
-    log_path = fold_output_dir(dataset, fold, root) / "run.log"
+    record = fold_output_dir(dataset, fold, root, variant)
+    log_path = record / "run.log"
     finetuned = _score_loaded(
         "fine-tuned",
         dataset,
@@ -148,7 +155,18 @@ def _evaluate_fold(dataset, config, root, pairs, topic_ids, fold, n_folds) -> di
         "pretrained_distilbert": pretrained,
         "internal": {"token_overlap": overlap},
     }
-    record = fold_output_dir(dataset, fold, root)
+    _write_scores(record / "scores.jsonl", test, finetuned["scores"], pretrained["scores"])
+    for block in (finetuned, pretrained):
+        block["by_element"] = {
+            group: retrieval_counts(
+                [int(row["label"]) for row in test if _element_group(row) == group],
+                [score for row, score in zip(test, block["scores"]) if _element_group(row) == group],
+                float(block["threshold"]),
+            )
+            for group in ("schema", "value")
+        }
+        del block["scores"]
+    record = fold_output_dir(dataset, fold, root, variant)
     record.mkdir(parents=True, exist_ok=True)
     (record / "metrics.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     return payload
@@ -159,7 +177,7 @@ def _score_loaded(name, dataset, fold, n_folds, validation, test, log_path, vali
     report = retrieval_counts([int(row["label"]) for row in test], test_scores, threshold)
     topics = len({row["query_id"] for row in test})
     scoring_ms = float(sum(query_ms) / len(query_ms)) if query_ms else 0.0
-    report.update({"topics": topics, "scoring_ms": scoring_ms, "query_ms": query_ms, "label": "ranker results"})
+    report.update({"topics": topics, "scoring_ms": scoring_ms, "query_ms": query_ms, "label": "ranker results", "scores": test_scores})
     emit(
         format_eval(
             dataset,
@@ -255,6 +273,52 @@ def _time_groups(pairs: list[dict], score_group) -> tuple[list[float], list[floa
         for index, score in zip(indices, batch_scores):
             scores[index] = float(score)
     return scores, query_ms
+
+
+def _element_group(pair: dict) -> str:
+    return "value" if pair["element_type"] == "value" else "schema"
+
+
+def _pool_by_element(blocks: list[dict]) -> dict[str, dict]:
+    """Precision, recall, and F1 of the held-out pairs, for schema elements and for values."""
+    pooled = {}
+    for group in ("schema", "value"):
+        parts = [block["by_element"][group] for block in blocks if "by_element" in block]
+        true_positive = sum(int(part["tp"]) for part in parts)
+        false_positive = sum(int(part["fp"]) for part in parts)
+        false_negative = sum(int(part["fn"]) for part in parts)
+        precision = true_positive / (true_positive + false_positive) if true_positive + false_positive else 0.0
+        recall = true_positive / (true_positive + false_negative) if true_positive + false_negative else 0.0
+        pooled[group] = {
+            "tp": true_positive,
+            "fp": false_positive,
+            "fn": false_negative,
+            "precision": precision,
+            "recall": recall,
+            "f1": 2 * precision * recall / (precision + recall) if precision + recall else 0.0,
+        }
+    return pooled
+
+
+def _write_scores(path: Path, test: list[dict], finetuned: list[float], pretrained: list[float]) -> None:
+    """The score of every held-out pair, so thresholds can be recomputed without the model."""
+    with path.open("w", encoding="utf-8") as handle:
+        for row, fine, base in zip(test, finetuned, pretrained):
+            handle.write(
+                json.dumps(
+                    {
+                        "query_id": row["query_id"],
+                        "topic_id": row.get("topic_id", ""),
+                        "keyword": row["keyword"],
+                        "element_id": row["element_id"],
+                        "element_type": row["element_type"],
+                        "label": int(row["label"]),
+                        "finetuned": float(fine),
+                        "pretrained": float(base),
+                    }
+                )
+                + "\n"
+            )
 
 
 def _overlap_block(validation: list[dict], test: list[dict]) -> dict:

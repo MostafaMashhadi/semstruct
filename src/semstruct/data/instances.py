@@ -505,6 +505,83 @@ def build_keyword_pairs(
     return synthetic + other
 
 
+SCHEMA_ELEMENTS = ("relation", "attribute")
+VARIANTS = ("full", "schema-only", "content-only")
+
+
+def keyword_tokens(keyword: str) -> set[str]:
+    """The words of a keyword that can collide with a topic keyword."""
+    tokens = [token for token in tokenize(str(keyword)) if token not in STOPWORDS and len(token) > 1]
+    return set(tokens) or set(tokenize(str(keyword)))
+
+
+def _test_tokens(pairs: list[dict], roles: dict[str, str]) -> set[str]:
+    """Words of the keywords of every topic that is a test topic."""
+    found: set[str] = set()
+    for pair in pairs:
+        if pair.get("source") != "synthetic" and roles.get(str(pair.get("topic_id"))) == "test":
+            found.update(keyword_tokens(pair["keyword"]))
+    return found
+
+
+def leaked_queries(pairs: list[dict], roles: dict[str, str]) -> set[str]:
+    """Synthetic queries that share a word with a keyword of a test topic."""
+    test_tokens = _test_tokens(pairs, roles)
+    return {
+        str(pair["query_id"])
+        for pair in pairs
+        if pair.get("source") == "synthetic" and keyword_tokens(pair["keyword"]) & test_tokens
+    }
+
+
+def leakage_report(pairs: list[dict], topic_ids: list[str], seed: int, n_folds: int = 5) -> dict:
+    """Synthetic queries that share a word with a topic keyword, in total and per fold.
+
+    A fold trains without the queries that overlap its own test topics.
+    """
+    synthetic = [pair for pair in pairs if pair.get("source") == "synthetic"]
+    topics = [pair for pair in pairs if pair.get("source") != "synthetic"]
+    query_count = len({str(pair["query_id"]) for pair in synthetic})
+    topic_count = len({str(pair.get("topic_id")) for pair in topics})
+    topic_tokens = {token for pair in topics for token in keyword_tokens(pair["keyword"])}
+    overlapping = [pair for pair in synthetic if keyword_tokens(pair["keyword"]) & topic_tokens]
+    overlapping_tokens = {token for pair in overlapping for token in keyword_tokens(pair["keyword"])}
+    overlapping_queries = {str(pair["query_id"]) for pair in overlapping}
+    folds = {}
+    for fold in folds_for_topics(topic_ids, n_folds):
+        roles = fold_roles(topic_ids, fold, seed, n_folds)
+        leaked = leaked_queries(pairs, roles)
+        train = [pair for pair in pairs if pair.get("source") == "synthetic" or roles.get(str(pair.get("topic_id"))) == "train"]
+        removed = [pair for pair in train if str(pair["query_id"]) in leaked]
+        folds[str(fold)] = {
+            "test_topics": sorted((topic for topic, role in roles.items() if role == "test"), key=_topic_sort_key),
+            "topic_keywords": sorted(_test_tokens(pairs, roles)),
+            "synthetic_queries_removed": len(leaked),
+            "train_pairs_before": len(train),
+            "train_pairs_removed": len(removed),
+            "train_queries_before": len({str(pair["query_id"]) for pair in train}),
+        }
+    return {
+        "topics": topic_count,
+        "topic_keywords": len(topic_tokens),
+        "synthetic_queries": query_count,
+        "synthetic_pairs": len(synthetic),
+        "overlap": {
+            "topics": len(
+                {
+                    str(pair.get("topic_id"))
+                    for pair in topics
+                    if keyword_tokens(pair["keyword"]) & overlapping_tokens
+                }
+            ),
+            "topic_keywords": len(topic_tokens & overlapping_tokens),
+            "synthetic_queries": len(overlapping_queries),
+            "synthetic_pairs": len(overlapping),
+        },
+        "folds": folds,
+    }
+
+
 def select_fold_pairs(
     pairs: list[dict],
     topic_ids: list[str],
@@ -512,15 +589,28 @@ def select_fold_pairs(
     seed: int,
     cap: int = 10,
     n_folds: int = 5,
+    variant: str = "full",
 ) -> tuple[list[dict], list[dict], list[dict]]:
-    """Training pairs are capped. Validation and test keep every index hit."""
+    """Training pairs are capped and filtered. Validation and test keep every index hit.
+
+    A synthetic query that shares a word with a keyword of this fold's test
+    topics is left out of the training pairs, with all of its pairs.
+
+    `variant` keeps one kind of training pair: "schema-only" the relation and
+    attribute pairs, "content-only" the value pairs. Validation and test are
+    the same for every variant.
+    """
+    if variant not in VARIANTS:
+        raise ValueError(f"variant must be one of {VARIANTS}, got {variant!r}")
     roles = fold_roles(topic_ids, fold, seed, n_folds)
+    leaked = leaked_queries(pairs, roles)
     train: list[dict] = []
     validation: list[dict] = []
     test: list[dict] = []
     for pair in pairs:
         if pair.get("source") == "synthetic":
-            train.append(pair)
+            if str(pair["query_id"]) not in leaked:
+                train.append(pair)
             continue
         role = roles.get(str(pair.get("topic_id")))
         if role == "train":
@@ -529,6 +619,10 @@ def select_fold_pairs(
             validation.append(pair)
         elif role == "test":
             test.append(pair)
+    if variant == "schema-only":
+        train = [pair for pair in train if pair["element_type"] in SCHEMA_ELEMENTS]
+    elif variant == "content-only":
+        train = [pair for pair in train if pair["element_type"] == "value"]
     return cap_value_negatives(train, seed, cap), validation, test
 
 

@@ -14,12 +14,12 @@ from pathlib import Path
 import numpy as np
 
 from semstruct.config import load_config
-from semstruct.data.instances import folds_for_topics, fold_roles, select_fold_pairs
+from semstruct.data.instances import folds_for_topics, fold_roles, leaked_queries, leakage_report, select_fold_pairs
 from semstruct.data.prepare import read_jsonl
 from semstruct.device import release_device_cache, select_device
 from semstruct.ranker.classifier import load_ranker, save_ranker
 from semstruct.ranker.encoding import encode_keyword_query_element
-from semstruct.paths import fold_model_dir, fold_output_dir, processed_dir, project_root
+from semstruct.paths import fold_model_dir, fold_output_dir, normalize_variant, processed_dir, project_root, ranker_dir
 from semstruct.runlog import (
     emit,
     format_early_stop,
@@ -41,8 +41,10 @@ def train_dataset(
     batch_size: int | None = None,
     limit_pairs: int | None = None,
     fold: int | str = "all",
+    variant: str = "full",
 ) -> dict:
     root = root or project_root()
+    variant = normalize_variant(variant)
     config = dict(config or load_config(dataset, root=root))
     if epochs is not None:
         config["num_epochs"] = epochs
@@ -52,32 +54,41 @@ def train_dataset(
     topic_ids = _topic_ids(queries)
     n_folds = int(config.get("n_folds", 5))
     folds = _requested_folds(fold, topic_ids, n_folds)
+    if not variant:
+        write_leakage_report(dataset, root, n_folds)
     runs = []
     for fold_index in folds:
-        runs.append(_train_fold(dataset, config, root, pairs, queries, topic_ids, fold_index, n_folds))
+        runs.append(
+            _train_fold(dataset, config, root, pairs, queries, topic_ids, fold_index, n_folds, variant)
+        )
         release_device_cache()
         from semstruct.reports import refresh_reports
 
         refresh_reports(root)
-    return {"dataset": dataset, "folds": runs}
+    return {"dataset": dataset, "variant": variant or "full", "folds": runs}
 
 
-def _train_fold(dataset, config, root, pairs, queries, topic_ids, fold, n_folds) -> dict:
+def _train_fold(dataset, config, root, pairs, queries, topic_ids, fold, n_folds, variant="full") -> dict:
     import torch
     from transformers import DataCollatorWithPadding, EarlyStoppingCallback, Trainer, TrainerCallback, TrainingArguments
 
     logging.getLogger("transformers").setLevel(logging.ERROR)
     seed = int(config["seed"])
     cap = int(config.get("value_negative_cap", 10))
-    train_pairs, validation_pairs, _test_pairs = select_fold_pairs(pairs, topic_ids, fold, seed, cap, n_folds)
+    variant = variant or "full"
+    unfiltered = len(select_fold_pairs(pairs, topic_ids, fold, seed, cap, n_folds)[0])
+    train_pairs, validation_pairs, _test_pairs = select_fold_pairs(
+        pairs, topic_ids, fold, seed, cap, n_folds, variant
+    )
     if not train_pairs or not validation_pairs:
         raise ValueError(f"{dataset} fold {fold} is missing train or validation pairs. Run prepare first.")
     roles = fold_roles(topic_ids, fold, seed, n_folds)
+    leaked = leaked_queries(pairs, roles)
     train_topics = sum(role == "train" for role in roles.values())
     validation_topics = sum(role == "validation" for role in roles.values())
     test_topics = sum(role == "test" for role in roles.values())
-    destination = fold_model_dir(dataset, fold, root)
-    log_path = fold_output_dir(dataset, fold, root) / "run.log"
+    destination = fold_model_dir(dataset, fold, root, variant)
+    log_path = fold_output_dir(dataset, fold, root, variant) / "run.log"
     destination.mkdir(parents=True, exist_ok=True)
     tokenizer, model = load_ranker(config["model_id"])
     revision = getattr(model.config, "_commit_hash", None)
@@ -155,6 +166,11 @@ def _train_fold(dataset, config, root, pairs, queries, topic_ids, fold, n_folds)
         ),
         log_path,
     )
+    emit(
+        f"{dataset} | fold {fold} of {n_folds} | variant {variant} | "
+        f"train pairs before filters {unfiltered} | synthetic queries removed {len(leaked)}",
+        log_path,
+    )
     started = time.perf_counter()
     trainer.train()
     elapsed = time.perf_counter() - started
@@ -180,6 +196,7 @@ def _train_fold(dataset, config, root, pairs, queries, topic_ids, fold, n_folds)
         "dataset": dataset,
         "fold": fold,
         "n_folds": n_folds,
+        "variant": variant,
         "model_id": config["model_id"],
         "revision": revision,
         "device": device,
@@ -190,6 +207,8 @@ def _train_fold(dataset, config, root, pairs, queries, topic_ids, fold, n_folds)
         "transformers": __import__("transformers").__version__,
         "seed": seed,
         "train_pairs": len(train_pairs),
+        "train_pairs_before_filters": unfiltered,
+        "synthetic_queries_removed": len(leaked),
         "validation_pairs": len(validation_pairs),
         "train_topics": train_topics,
         "validation_topics": validation_topics,
@@ -207,13 +226,35 @@ def _train_fold(dataset, config, root, pairs, queries, topic_ids, fold, n_folds)
         "best_step": best_step,
         "elapsed_seconds": elapsed,
     }
-    record = fold_output_dir(dataset, fold, root)
+    record = fold_output_dir(dataset, fold, root, variant)
     record.mkdir(parents=True, exist_ok=True)
     (record / "run_config.json").write_text(json.dumps(run, indent=2), encoding="utf-8")
     (record / "train_history.json").write_text(json.dumps(history, indent=2), encoding="utf-8")
     (destination / "run_config.json").write_text(json.dumps(run, indent=2), encoding="utf-8")
     del trainer, model, tokenizer
     return run
+
+
+def write_leakage_report(dataset: str, root: Path | None = None, n_folds: int = 5) -> dict:
+    """Save the overlap between synthetic queries and topic keywords."""
+    root = root or project_root()
+    directory = processed_dir(dataset, root)
+    pairs = read_jsonl(directory / "pairs.jsonl")
+    queries = read_jsonl(directory / "queries.jsonl")
+    report = leakage_report(pairs, _topic_ids(queries), int(_config_seed(dataset, root)), n_folds)
+    report["dataset"] = dataset
+    report["rule"] = (
+        "A synthetic query is left out of a fold's training pairs when any word of one of its "
+        "keywords equals a keyword of that fold's test topics."
+    )
+    destination = ranker_dir(dataset, root)
+    destination.mkdir(parents=True, exist_ok=True)
+    (destination / "leakage.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    return report
+
+
+def _config_seed(dataset: str, root: Path) -> int:
+    return int(load_config(dataset, root=root)["seed"])
 
 
 def overfit_check(dataset: str, config: dict | None = None, root: Path | None = None, batch_size: int = 16) -> dict:

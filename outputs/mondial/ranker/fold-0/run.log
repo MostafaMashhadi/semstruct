@@ -120,3 +120,116 @@ mondial | fold 0 of 5 | epoch 3 | validation precision 0.538 | recall 0.926 | f1
 mondial | fold 0 of 5 | saved | best validation f1 0.706 | step 3852 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-0 | elapsed 827s
 mondial | fold 0 of 5 | evaluate | fine-tuned | threshold 0.049 | test topics 10 | precision 0.441 | recall 0.893 | f1 0.590 | scoring 55.4 ms
 mondial | fold 0 of 5 | evaluate | pre-trained | threshold 0.798 | test topics 10 | precision 0.269 | recall 0.880 | f1 0.413 | scoring 65.8 ms
+mondial | fold 0 of 5 | train | device mps | seed 42 | train pairs 28045 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-0
+mondial | fold 0 of 5 | variant full | train pairs before filters 28045 | synthetic queries removed 82
+mondial | fold 0 of 5 | step 50/5259 | epoch 0.03 | loss 0.5314
+mondial | fold 0 of 5 | step 100/5259 | epoch 0.06 | loss 0.4695
+mondial | fold 0 of 5 | step 150/5259 | epoch 0.09 | loss 0.4158
+mondial | fold 0 of 5 | step 200/5259 | epoch 0.11 | loss 0.4443
+mondial | fold 0 of 5 | step 250/5259 | epoch 0.14 | loss 0.3809
+mondial | fold 0 of 5 | step 300/5259 | epoch 0.17 | loss 0.3830
+mondial | fold 0 of 5 | step 350/5259 | epoch 0.20 | loss 0.3886
+mondial | fold 0 of 5 | step 400/5259 | epoch 0.23 | loss 0.3545
+mondial | fold 0 of 5 | step 450/5259 | epoch 0.26 | loss 0.3497
+mondial | fold 0 of 5 | step 500/5259 | epoch 0.29 | loss 0.3914
+mondial | fold 0 of 5 | step 550/5259 | epoch 0.31 | loss 0.2714
+mondial | fold 0 of 5 | step 600/5259 | epoch 0.34 | loss 0.3629
+mondial | fold 0 of 5 | step 650/5259 | epoch 0.37 | loss 0.4055
+mondial | fold 0 of 5 | step 700/5259 | epoch 0.40 | loss 0.3262
+mondial | fold 0 of 5 | step 750/5259 | epoch 0.43 | loss 0.3035
+mondial | fold 0 of 5 | step 800/5259 | epoch 0.46 | loss 0.3479
+mondial | fold 0 of 5 | step 850/5259 | epoch 0.48 | loss 0.3123
+mondial | fold 0 of 5 | step 900/5259 | epoch 0.51 | loss 0.3288
+mondial | fold 0 of 5 | step 950/5259 | epoch 0.54 | loss 0.3968
+mondial | fold 0 of 5 | step 1000/5259 | epoch 0.57 | loss 0.3657
+mondial | fold 0 of 5 | step 1050/5259 | epoch 0.60 | loss 0.3297
+mondial | fold 0 of 5 | step 1100/5259 | epoch 0.63 | loss 0.3103
+mondial | fold 0 of 5 | step 1150/5259 | epoch 0.66 | loss 0.3343
+mondial | fold 0 of 5 | step 1200/5259 | epoch 0.68 | loss 0.3450
+mondial | fold 0 of 5 | step 1250/5259 | epoch 0.71 | loss 0.3535
+mondial | fold 0 of 5 | step 1300/5259 | epoch 0.74 | loss 0.3567
+mondial | fold 0 of 5 | step 1350/5259 | epoch 0.77 | loss 0.3792
+mondial | fold 0 of 5 | step 1400/5259 | epoch 0.80 | loss 0.3447
+mondial | fold 0 of 5 | step 1450/5259 | epoch 0.83 | loss 0.3529
+mondial | fold 0 of 5 | step 1500/5259 | epoch 0.86 | loss 0.3411
+mondial | fold 0 of 5 | step 1550/5259 | epoch 0.88 | loss 0.3277
+mondial | fold 0 of 5 | step 1600/5259 | epoch 0.91 | loss 0.3569
+mondial | fold 0 of 5 | step 1650/5259 | epoch 0.94 | loss 0.3112
+mondial | fold 0 of 5 | step 1700/5259 | epoch 0.97 | loss 0.3492
+mondial | fold 0 of 5 | step 1750/5259 | epoch 1.00 | loss 0.3552
+mondial | fold 0 of 5 | epoch 1 | validation precision 0.546 | recall 0.981 | f1 0.702 | best
+mondial | fold 0 of 5 | step 1800/5259 | epoch 1.03 | loss 0.3552
+mondial | fold 0 of 5 | step 1850/5259 | epoch 1.06 | loss 0.3190
+mondial | fold 0 of 5 | step 1900/5259 | epoch 1.08 | loss 0.3109
+mondial | fold 0 of 5 | step 1950/5259 | epoch 1.11 | loss 0.3013
+mondial | fold 0 of 5 | step 2000/5259 | epoch 1.14 | loss 0.3407
+mondial | fold 0 of 5 | step 2050/5259 | epoch 1.17 | loss 0.3232
+mondial | fold 0 of 5 | step 2100/5259 | epoch 1.20 | loss 0.3010
+mondial | fold 0 of 5 | step 2150/5259 | epoch 1.23 | loss 0.3154
+mondial | fold 0 of 5 | step 2200/5259 | epoch 1.25 | loss 0.2974
+mondial | fold 0 of 5 | step 2250/5259 | epoch 1.28 | loss 0.3175
+mondial | fold 0 of 5 | step 2300/5259 | epoch 1.31 | loss 0.3146
+mondial | fold 0 of 5 | step 2350/5259 | epoch 1.34 | loss 0.2823
+mondial | fold 0 of 5 | step 2400/5259 | epoch 1.37 | loss 0.3270
+mondial | fold 0 of 5 | step 2450/5259 | epoch 1.40 | loss 0.3065
+mondial | fold 0 of 5 | step 2500/5259 | epoch 1.43 | loss 0.3041
+mondial | fold 0 of 5 | step 2550/5259 | epoch 1.45 | loss 0.3044
+mondial | fold 0 of 5 | step 2600/5259 | epoch 1.48 | loss 0.3304
+mondial | fold 0 of 5 | step 2650/5259 | epoch 1.51 | loss 0.2901
+mondial | fold 0 of 5 | step 2700/5259 | epoch 1.54 | loss 0.3647
+mondial | fold 0 of 5 | step 2750/5259 | epoch 1.57 | loss 0.2791
+mondial | fold 0 of 5 | step 2800/5259 | epoch 1.60 | loss 0.3152
+mondial | fold 0 of 5 | step 2850/5259 | epoch 1.63 | loss 0.3235
+mondial | fold 0 of 5 | step 2900/5259 | epoch 1.65 | loss 0.3062
+mondial | fold 0 of 5 | step 2950/5259 | epoch 1.68 | loss 0.2986
+mondial | fold 0 of 5 | step 3000/5259 | epoch 1.71 | loss 0.2571
+mondial | fold 0 of 5 | step 3050/5259 | epoch 1.74 | loss 0.2970
+mondial | fold 0 of 5 | step 3100/5259 | epoch 1.77 | loss 0.3043
+mondial | fold 0 of 5 | step 3150/5259 | epoch 1.80 | loss 0.3405
+mondial | fold 0 of 5 | step 3200/5259 | epoch 1.83 | loss 0.3010
+mondial | fold 0 of 5 | step 3250/5259 | epoch 1.85 | loss 0.3071
+mondial | fold 0 of 5 | step 3300/5259 | epoch 1.88 | loss 0.3117
+mondial | fold 0 of 5 | step 3350/5259 | epoch 1.91 | loss 0.2964
+mondial | fold 0 of 5 | step 3400/5259 | epoch 1.94 | loss 0.3185
+mondial | fold 0 of 5 | step 3450/5259 | epoch 1.97 | loss 0.2748
+mondial | fold 0 of 5 | step 3500/5259 | epoch 2.00 | loss 0.3088
+mondial | fold 0 of 5 | epoch 2 | validation precision 0.580 | recall 0.944 | f1 0.718 | best
+mondial | fold 0 of 5 | step 3550/5259 | epoch 2.03 | loss 0.2720
+mondial | fold 0 of 5 | step 3600/5259 | epoch 2.05 | loss 0.2294
+mondial | fold 0 of 5 | step 3650/5259 | epoch 2.08 | loss 0.3083
+mondial | fold 0 of 5 | step 3700/5259 | epoch 2.11 | loss 0.2964
+mondial | fold 0 of 5 | step 3750/5259 | epoch 2.14 | loss 0.2991
+mondial | fold 0 of 5 | step 3800/5259 | epoch 2.17 | loss 0.3030
+mondial | fold 0 of 5 | step 3850/5259 | epoch 2.20 | loss 0.2883
+mondial | fold 0 of 5 | step 3900/5259 | epoch 2.22 | loss 0.2658
+mondial | fold 0 of 5 | step 3950/5259 | epoch 2.25 | loss 0.2672
+mondial | fold 0 of 5 | step 4000/5259 | epoch 2.28 | loss 0.2692
+mondial | fold 0 of 5 | step 4050/5259 | epoch 2.31 | loss 0.2846
+mondial | fold 0 of 5 | step 4100/5259 | epoch 2.34 | loss 0.2695
+mondial | fold 0 of 5 | step 4150/5259 | epoch 2.37 | loss 0.2723
+mondial | fold 0 of 5 | step 4200/5259 | epoch 2.40 | loss 0.2235
+mondial | fold 0 of 5 | step 4250/5259 | epoch 2.42 | loss 0.2773
+mondial | fold 0 of 5 | step 4300/5259 | epoch 2.45 | loss 0.2569
+mondial | fold 0 of 5 | step 4350/5259 | epoch 2.48 | loss 0.2976
+mondial | fold 0 of 5 | step 4400/5259 | epoch 2.51 | loss 0.2744
+mondial | fold 0 of 5 | step 4450/5259 | epoch 2.54 | loss 0.2325
+mondial | fold 0 of 5 | step 4500/5259 | epoch 2.57 | loss 0.2983
+mondial | fold 0 of 5 | step 4550/5259 | epoch 2.60 | loss 0.2611
+mondial | fold 0 of 5 | step 4600/5259 | epoch 2.62 | loss 0.2579
+mondial | fold 0 of 5 | step 4650/5259 | epoch 2.65 | loss 0.2526
+mondial | fold 0 of 5 | step 4700/5259 | epoch 2.68 | loss 0.2258
+mondial | fold 0 of 5 | step 4750/5259 | epoch 2.71 | loss 0.2514
+mondial | fold 0 of 5 | step 4800/5259 | epoch 2.74 | loss 0.2633
+mondial | fold 0 of 5 | step 4850/5259 | epoch 2.77 | loss 0.2551
+mondial | fold 0 of 5 | step 4900/5259 | epoch 2.80 | loss 0.2593
+mondial | fold 0 of 5 | step 4950/5259 | epoch 2.82 | loss 0.2381
+mondial | fold 0 of 5 | step 5000/5259 | epoch 2.85 | loss 0.2703
+mondial | fold 0 of 5 | step 5050/5259 | epoch 2.88 | loss 0.2479
+mondial | fold 0 of 5 | step 5100/5259 | epoch 2.91 | loss 0.2739
+mondial | fold 0 of 5 | step 5150/5259 | epoch 2.94 | loss 0.2805
+mondial | fold 0 of 5 | step 5200/5259 | epoch 2.97 | loss 0.2636
+mondial | fold 0 of 5 | step 5250/5259 | epoch 2.99 | loss 0.2864
+mondial | fold 0 of 5 | epoch 3 | validation precision 0.649 | recall 0.926 | f1 0.763 | best
+mondial | fold 0 of 5 | saved | best validation f1 0.763 | step 5259 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-0 | elapsed 867s
+mondial | fold 0 of 5 | evaluate | fine-tuned | threshold 0.068 | test topics 10 | precision 0.530 | recall 0.947 | f1 0.679 | scoring 72.9 ms
+mondial | fold 0 of 5 | evaluate | pre-trained | threshold 0.798 | test topics 10 | precision 0.269 | recall 0.880 | f1 0.413 | scoring 94.3 ms

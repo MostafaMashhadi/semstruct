@@ -21,3 +21,26 @@ wikipedia | fold 0 of 5 | epoch 3 | validation precision 0.309 | recall 0.327 | 
 wikipedia | fold 0 of 5 | saved | best validation f1 0.318 | step 538 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-0 | elapsed 347s
 wikipedia | fold 0 of 5 | evaluate | fine-tuned | threshold 0.662 | test topics 10 | precision 0.228 | recall 0.414 | f1 0.294 | scoring 3685.3 ms
 wikipedia | fold 0 of 5 | evaluate | pre-trained | threshold 0.798 | test topics 10 | precision 0.016 | recall 0.391 | f1 0.031 | scoring 3918.2 ms
+wikipedia | fold 0 of 5 | train | device mps | seed 42 | train pairs 4179 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-0
+wikipedia | fold 0 of 5 | variant full | train pairs before filters 4179 | synthetic queries removed 8
+wikipedia | fold 0 of 5 | step 50/786 | epoch 0.19 | loss 0.5489
+wikipedia | fold 0 of 5 | step 100/786 | epoch 0.38 | loss 0.3448
+wikipedia | fold 0 of 5 | step 150/786 | epoch 0.57 | loss 0.3650
+wikipedia | fold 0 of 5 | step 200/786 | epoch 0.76 | loss 0.2970
+wikipedia | fold 0 of 5 | step 250/786 | epoch 0.95 | loss 0.3017
+wikipedia | fold 0 of 5 | epoch 1 | validation precision 0.273 | recall 0.288 | f1 0.280 | best
+wikipedia | fold 0 of 5 | step 300/786 | epoch 1.15 | loss 0.2486
+wikipedia | fold 0 of 5 | step 350/786 | epoch 1.34 | loss 0.2522
+wikipedia | fold 0 of 5 | step 400/786 | epoch 1.53 | loss 0.2290
+wikipedia | fold 0 of 5 | step 450/786 | epoch 1.72 | loss 0.2033
+wikipedia | fold 0 of 5 | step 500/786 | epoch 1.91 | loss 0.2134
+wikipedia | fold 0 of 5 | epoch 2 | validation precision 0.300 | recall 0.317 | f1 0.308 | best
+wikipedia | fold 0 of 5 | step 550/786 | epoch 2.10 | loss 0.1803
+wikipedia | fold 0 of 5 | step 600/786 | epoch 2.29 | loss 0.1832
+wikipedia | fold 0 of 5 | step 650/786 | epoch 2.48 | loss 0.1806
+wikipedia | fold 0 of 5 | step 700/786 | epoch 2.67 | loss 0.1459
+wikipedia | fold 0 of 5 | step 750/786 | epoch 2.86 | loss 0.1714
+wikipedia | fold 0 of 5 | epoch 3 | validation precision 0.318 | recall 0.337 | f1 0.327 | best
+wikipedia | fold 0 of 5 | saved | best validation f1 0.327 | step 786 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-0 | elapsed 276s
+wikipedia | fold 0 of 5 | evaluate | fine-tuned | threshold 0.595 | test topics 10 | precision 0.247 | recall 0.471 | f1 0.324 | scoring 3468.7 ms
+wikipedia | fold 0 of 5 | evaluate | pre-trained | threshold 0.798 | test topics 10 | precision 0.016 | recall 0.391 | f1 0.031 | scoring 3785.0 ms

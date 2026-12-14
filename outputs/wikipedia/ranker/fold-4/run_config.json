@@ -2,6 +2,7 @@
   "dataset": "wikipedia",
   "fold": 4,
   "n_folds": 5,
+  "variant": "full",
   "model_id": "distilbert/distilbert-base-uncased",
   "revision": null,
   "device": "mps",
@@ -11,7 +12,9 @@
   "torch": "2.15.0",
   "transformers": "5.23.0",
   "seed": 42,
-  "train_pairs": 4197,
+  "train_pairs": 4177,
+  "train_pairs_before_filters": 4177,
+  "synthetic_queries_removed": 1,
   "validation_pairs": 12111,
   "train_topics": 32,
   "validation_topics": 8,
@@ -26,6 +29,6 @@
   "max_length": 128,
   "value_negative_cap": 10,
   "best_validation_f1": 0.1916932907348243,
-  "best_step": 263,
-  "elapsed_seconds": 298.09428024999943
+  "best_step": 262,
+  "elapsed_seconds": 286.3655881250015
 }

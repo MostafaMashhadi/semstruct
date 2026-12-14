@@ -1,6 +1,8 @@
 import sqlite3
 from pathlib import Path
 
+import pytest
+
 from semstruct.data.dump import load_sqlite
 from semstruct.data.elements import normalize_text
 from semstruct.data.instances import (
@@ -11,10 +13,14 @@ from semstruct.data.instances import (
     build_topic_instances,
     cap_value_negatives,
     fold_roles,
+    keyword_tokens,
+    leakage_report,
     sample_example_values,
+    select_fold_pairs,
 )
 from semstruct.data.topics import Topic
 from semstruct.data.query_classes import select_query_classes
+from semstruct.paths import fold_model_dir, fold_output_dir, icn_run_name
 
 SCHEMA = """
 CREATE TABLE country (
@@ -244,3 +250,90 @@ def test_same_query_is_not_in_two_classes(tmp_path: Path):
     texts = [query["query"] for query in queries]
     assert len(texts) == len(set(texts))
     assert (tmp_path / "mini.sqlite").exists()
+
+
+def _pair(query_id: str, keyword: str, element_type: str = "value", source: str = "synthetic", topic_id: str = "") -> dict:
+    return {
+        "query_id": query_id,
+        "keyword": keyword,
+        "element_id": f"{element_type}:{query_id}:{keyword}",
+        "element_type": element_type,
+        "label": 0,
+        "source": source,
+        "topic_id": topic_id,
+    }
+
+
+TOPICS = [str(index) for index in range(1, 11)]
+
+
+def test_synthetic_query_with_a_test_keyword_is_left_out_of_that_fold():
+    pairs = [
+        _pair("q1", "niger", source="coffman", topic_id=TOPICS[0]),
+        _pair("q1", "niger", "relation", "coffman", TOPICS[0]),
+        _pair("q2", "paris", source="coffman", topic_id=TOPICS[1]),
+        _pair("s1", "niger"),
+        _pair("s1", "niger river", "relation"),
+        _pair("s2", "paris"),
+        _pair("s3", "rome"),
+    ]
+    for fold in range(5):
+        roles = fold_roles(TOPICS, fold, seed=42)
+        train, validation, test = select_fold_pairs(pairs, TOPICS, fold, 42, 10, 5)
+        test_ids = {topic for topic, role in roles.items() if role == "test"}
+        test_keywords = {pair["keyword"] for pair in pairs if pair["topic_id"] in test_ids}
+        for pair in train:
+            if pair["source"] == "synthetic":
+                assert not keyword_tokens(pair["keyword"]) & {
+                    token for word in test_keywords for token in keyword_tokens(word)
+                }
+        # A query is removed as a whole, and only from the fold its keyword tests.
+        assert ("s2" in {pair["query_id"] for pair in train}) == ("paris" not in test_keywords)
+        assert all(pair["source"] == "coffman" for pair in test)
+    train, _validation, _test = select_fold_pairs(pairs, TOPICS, 0, 42, 10, 5)
+    assert any(pair["query_id"] == "s3" for pair in train)
+
+
+def test_leakage_report_counts_topics_queries_and_pairs():
+    pairs = [
+        _pair("q1", "niger", source="coffman", topic_id=TOPICS[0]),
+        _pair("q2", "paris", source="coffman", topic_id=TOPICS[1]),
+        _pair("s1", "niger"),
+        _pair("s1", "niger river", "relation"),
+        _pair("s2", "paris"),
+        _pair("s3", "rome"),
+    ]
+    report = leakage_report(pairs, TOPICS, 42, 5)
+    assert report["synthetic_queries"] == 3
+    assert report["overlap"] == {"topics": 2, "topic_keywords": 2, "synthetic_queries": 2, "synthetic_pairs": 3}
+    assert set(report["folds"]) == {"0", "1", "2", "3", "4"}
+    assert sum(fold["synthetic_queries_removed"] for fold in report["folds"].values()) == 2
+
+
+def test_variant_keeps_one_kind_of_training_pair():
+    pairs = [
+        _pair("q1", "niger", source="coffman", topic_id=TOPICS[0]),
+        _pair("s1", "rome", "value"),
+        _pair("s1", "rome", "attribute"),
+        _pair("s1", "rome", "relation"),
+    ]
+    full, validation, test = select_fold_pairs(pairs, TOPICS, 0, 42, 10, 5)
+    schema, schema_validation, schema_test = select_fold_pairs(pairs, TOPICS, 0, 42, 10, 5, "schema-only")
+    content, content_validation, content_test = select_fold_pairs(pairs, TOPICS, 0, 42, 10, 5, "content-only")
+    assert {pair["element_type"] for pair in full} == {"value", "attribute", "relation"}
+    assert {pair["element_type"] for pair in schema} == {"attribute", "relation"}
+    assert {pair["element_type"] for pair in content} == {"value"}
+    assert validation == schema_validation == content_validation
+    assert test == schema_test == content_test
+    with pytest.raises(ValueError):
+        select_fold_pairs(pairs, TOPICS, 0, 42, 10, 5, "other")
+
+
+def test_variant_folders_add_a_suffix():
+    assert fold_model_dir("mondial", 0, Path("/tmp")) == Path("/tmp/outputs/models/mondial/fold-0")
+    assert fold_model_dir("mondial", 0, Path("/tmp"), "full") == Path("/tmp/outputs/models/mondial/fold-0")
+    assert fold_output_dir("mondial", 1, Path("/tmp"), "schema-only") == Path(
+        "/tmp/outputs/mondial/ranker/fold-1-schema-only"
+    )
+    assert icn_run_name("semantic", 10, "content-only", "rep1") == "semantic-k10-content-only-rep1"
+    assert icn_run_name("size", 10) == "size-k10"

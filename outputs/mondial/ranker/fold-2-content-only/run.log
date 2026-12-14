@@ -1,0 +1,55 @@
+mondial | fold 2 of 5 | train | device mps | seed 42 | train pairs 12678 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-2-content-only
+mondial | fold 2 of 5 | variant content-only | train pairs before filters 28844 | synthetic queries removed 81
+mondial | fold 2 of 5 | step 50/2379 | epoch 0.06 | loss 0.6655
+mondial | fold 2 of 5 | step 100/2379 | epoch 0.13 | loss 0.4410
+mondial | fold 2 of 5 | step 150/2379 | epoch 0.19 | loss 0.4180
+mondial | fold 2 of 5 | step 200/2379 | epoch 0.25 | loss 0.4073
+mondial | fold 2 of 5 | step 250/2379 | epoch 0.32 | loss 0.3937
+mondial | fold 2 of 5 | step 300/2379 | epoch 0.38 | loss 0.4253
+mondial | fold 2 of 5 | step 350/2379 | epoch 0.44 | loss 0.4035
+mondial | fold 2 of 5 | step 400/2379 | epoch 0.50 | loss 0.3937
+mondial | fold 2 of 5 | step 450/2379 | epoch 0.57 | loss 0.3617
+mondial | fold 2 of 5 | step 500/2379 | epoch 0.63 | loss 0.3769
+mondial | fold 2 of 5 | step 550/2379 | epoch 0.69 | loss 0.3668
+mondial | fold 2 of 5 | step 600/2379 | epoch 0.76 | loss 0.3914
+mondial | fold 2 of 5 | step 650/2379 | epoch 0.82 | loss 0.4265
+mondial | fold 2 of 5 | step 700/2379 | epoch 0.88 | loss 0.3777
+mondial | fold 2 of 5 | step 750/2379 | epoch 0.95 | loss 0.3839
+mondial | fold 2 of 5 | epoch 1 | validation precision 0.188 | recall 0.975 | f1 0.316 | best
+mondial | fold 2 of 5 | step 800/2379 | epoch 1.01 | loss 0.3695
+mondial | fold 2 of 5 | step 850/2379 | epoch 1.07 | loss 0.3878
+mondial | fold 2 of 5 | step 900/2379 | epoch 1.13 | loss 0.3715
+mondial | fold 2 of 5 | step 950/2379 | epoch 1.20 | loss 0.3547
+mondial | fold 2 of 5 | step 1000/2379 | epoch 1.26 | loss 0.3552
+mondial | fold 2 of 5 | step 1050/2379 | epoch 1.32 | loss 0.3441
+mondial | fold 2 of 5 | step 1100/2379 | epoch 1.39 | loss 0.3412
+mondial | fold 2 of 5 | step 1150/2379 | epoch 1.45 | loss 0.3613
+mondial | fold 2 of 5 | step 1200/2379 | epoch 1.51 | loss 0.3723
+mondial | fold 2 of 5 | step 1250/2379 | epoch 1.58 | loss 0.3587
+mondial | fold 2 of 5 | step 1300/2379 | epoch 1.64 | loss 0.3592
+mondial | fold 2 of 5 | step 1350/2379 | epoch 1.70 | loss 0.3311
+mondial | fold 2 of 5 | step 1400/2379 | epoch 1.77 | loss 0.3509
+mondial | fold 2 of 5 | step 1450/2379 | epoch 1.83 | loss 0.3970
+mondial | fold 2 of 5 | step 1500/2379 | epoch 1.89 | loss 0.3354
+mondial | fold 2 of 5 | step 1550/2379 | epoch 1.95 | loss 0.3740
+mondial | fold 2 of 5 | epoch 2 | validation precision 0.166 | recall 0.975 | f1 0.284
+mondial | fold 2 of 5 | step 1600/2379 | epoch 2.02 | loss 0.3239
+mondial | fold 2 of 5 | step 1650/2379 | epoch 2.08 | loss 0.3366
+mondial | fold 2 of 5 | step 1700/2379 | epoch 2.14 | loss 0.3711
+mondial | fold 2 of 5 | step 1750/2379 | epoch 2.21 | loss 0.3258
+mondial | fold 2 of 5 | step 1800/2379 | epoch 2.27 | loss 0.3468
+mondial | fold 2 of 5 | step 1850/2379 | epoch 2.33 | loss 0.2824
+mondial | fold 2 of 5 | step 1900/2379 | epoch 2.40 | loss 0.3082
+mondial | fold 2 of 5 | step 1950/2379 | epoch 2.46 | loss 0.3367
+mondial | fold 2 of 5 | step 2000/2379 | epoch 2.52 | loss 0.3333
+mondial | fold 2 of 5 | step 2050/2379 | epoch 2.59 | loss 0.3129
+mondial | fold 2 of 5 | step 2100/2379 | epoch 2.65 | loss 0.3888
+mondial | fold 2 of 5 | step 2150/2379 | epoch 2.71 | loss 0.3042
+mondial | fold 2 of 5 | step 2200/2379 | epoch 2.77 | loss 0.3157
+mondial | fold 2 of 5 | step 2250/2379 | epoch 2.84 | loss 0.3167
+mondial | fold 2 of 5 | step 2300/2379 | epoch 2.90 | loss 0.2970
+mondial | fold 2 of 5 | step 2350/2379 | epoch 2.96 | loss 0.2946
+mondial | fold 2 of 5 | epoch 3 | validation precision 0.565 | recall 0.325 | f1 0.413 | best
+mondial | fold 2 of 5 | saved | best validation f1 0.413 | step 2379 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-2-content-only | elapsed 270s
+mondial | fold 2 of 5 | evaluate | fine-tuned | threshold 0.372 | test topics 10 | precision 0.667 | recall 0.326 | f1 0.438 | scoring 47.1 ms
+mondial | fold 2 of 5 | evaluate | pre-trained | threshold 0.807 | test topics 10 | precision 0.216 | recall 0.674 | f1 0.328 | scoring 58.5 ms

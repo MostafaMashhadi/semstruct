@@ -1,0 +1,6 @@
+primary cns | topic 49 | networks 10
+primary cns | topic 50 | networks 10
+mondial | primary cns | topics 50 | networks 3823 | topics without networks 2 | 27, 34 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/mondial/networks/primary-cns.json
+primary cns | topic 49 | networks 24
+primary cns | topic 50 | networks 18
+wikipedia | primary cns | topics 50 | networks 4635 | topics without networks 0 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/wikipedia/networks/primary-cns.json

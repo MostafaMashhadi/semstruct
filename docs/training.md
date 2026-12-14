@@ -16,7 +16,18 @@ For a synthetic query, the intended hits are the cell, the attribute, and the re
 
 The other index hits of the same keyword are negatives. Every schema hit is kept. In the training loss only, other value hits are capped at 10 per keyword, drawn with seed 42. Validation and test score every index hit. The threshold is chosen on the full validation list.
 
-A synthetic string that equals any Coffman topic is dropped. Every remaining synthetic instance trains every fold.
+A synthetic string that equals any Coffman topic is dropped. A synthetic query is also left out of a fold's training pairs when a word of one of its keywords equals a keyword of one of that fold's test topics, together with every pair of that query. The counts are in `outputs/<dataset>/ranker/leakage.json`.
+
+## Overlap with topic keywords
+
+Overlapping counts are against all 50 topics. Removed per fold is the mean over the five folds, where each fold leaves out the queries that overlap its own ten test topics.
+
+| Database | Topics | Topics overlapping | Topic keywords overlapping | Synthetic queries overlapping | Synthetic pairs overlapping | Queries removed per fold | Pairs removed per fold |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mondial | 50 | 40 | 50 of 91 | 266 of 984 | 4158 of 30,000 | 64 | 1,904 |
+| Wikipedia | 50 | 11 | 13 of 118 | 31 of 171 | 387 of 3,013 | 7 | 153 |
+
+`semstruct train --variant schema-only` trains on the relation and attribute pairs only, and `--variant content-only` on the value pairs only. Validation and test pairs are the same for every variant. The variant checkpoints, fold records, and ICN runs carry the variant as a folder suffix. Their tables are in [Integrated candidate networks](icn.md).
 
 ## Cross-validation
 
@@ -30,12 +41,12 @@ The cells filled here are ranker results for pre-trained DistilBERT and fine-tun
 
 | Database | System | Precision | Recall | F1 | Scoring |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Mondial | Fine-tuned | 0.455 | 0.787 | 0.576 | 57 ms |
-| Mondial | Pre-trained | 0.257 | 0.667 | 0.371 | 90 ms |
+| Mondial | Fine-tuned | 0.591 | 0.849 | 0.697 | 71 ms |
+| Mondial | Pre-trained | 0.257 | 0.667 | 0.371 | 93 ms |
 | IMDb | Fine-tuned | 0.038 | 0.709 | 0.072 | 42.6 s |
 | IMDb | Pre-trained | 0.000 | 0.420 | 0.001 | 46.5 s |
-| Wikipedia | Fine-tuned | 0.171 | 0.415 | 0.243 | 6.4 s |
-| Wikipedia | Pre-trained | 0.015 | 0.425 | 0.030 | 6.9 s |
+| Wikipedia | Fine-tuned | 0.170 | 0.409 | 0.241 | 6.2 s |
+| Wikipedia | Pre-trained | 0.015 | 0.425 | 0.030 | 6.8 s |
 
 | Database | Synthetic queries | Synthetic pairs | Coffman topics | Coffman pairs |
 | --- | ---: | ---: | ---: | ---: |

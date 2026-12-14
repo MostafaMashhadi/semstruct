@@ -27,6 +27,9 @@ def refresh_reports(root: Path | None = None) -> None:
     script = root / "scripts" / "render_sample_distribution.py"
     if script.is_file():
         subprocess.run([sys.executable, str(script)], cwd=root, check=False)
+    script = root / "scripts" / "render_icn.py"
+    if script.is_file():
+        subprocess.run([sys.executable, str(script)], cwd=root, check=False)
 
 
 def write_reports(root: Path | None = None) -> None:
@@ -215,7 +218,11 @@ For a synthetic query, the intended hits are the cell, the attribute, and the re
 
 The other index hits of the same keyword are negatives. Every schema hit is kept. In the training loss only, other value hits are capped at 10 per keyword, drawn with seed 42. Validation and test score every index hit. The threshold is chosen on the full validation list.
 
-A synthetic string that equals any Coffman topic is dropped. Every remaining synthetic instance trains every fold.
+A synthetic string that equals any Coffman topic is dropped. A synthetic query is also left out of a fold's training pairs when a word of one of its keywords equals a keyword of one of that fold's test topics, together with every pair of that query. The counts are in `outputs/<dataset>/ranker/leakage.json`.
+
+{_leakage_section(records)}
+
+`semstruct train --variant schema-only` trains on the relation and attribute pairs only, and `--variant content-only` on the value pairs only. Validation and test pairs are the same for every variant. The variant checkpoints, fold records, and ICN runs carry the variant as a folder suffix. Their tables are in [Integrated candidate networks](icn.md).
 
 ## Cross-validation
 
@@ -231,6 +238,37 @@ The cells filled here are ranker results for pre-trained DistilBERT and fine-tun
 
 {_count_table(records)}
 """
+
+
+def _leakage_section(records: dict[str, dict]) -> str:
+    lines = [
+        "| Database | Topics | Topics overlapping | Topic keywords overlapping | Synthetic queries overlapping | Synthetic pairs overlapping | Queries removed per fold | Pairs removed per fold |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    any_row = False
+    for dataset in DATASETS:
+        path = ranker_dir(dataset, records.get("root") or project_root()) / "leakage.json"
+        if not path.is_file():
+            continue
+        any_row = True
+        report = json.loads(path.read_text(encoding="utf-8"))
+        overlap = report["overlap"]
+        folds = list(report["folds"].values())
+        lines.append(
+            f"| {NAMES[dataset]} | {report['topics']} | {overlap['topics']} | "
+            f"{overlap['topic_keywords']} of {report['topic_keywords']} | "
+            f"{overlap['synthetic_queries']} of {report['synthetic_queries']} | "
+            f"{overlap['synthetic_pairs']} of {report['synthetic_pairs']:,} | "
+            f"{_fmt(sum(fold['synthetic_queries_removed'] for fold in folds) / len(folds))} | "
+            f"{_fmt(sum(fold['train_pairs_removed'] for fold in folds) / len(folds))} |"
+        )
+    if not any_row:
+        return "## Overlap with topic keywords\n\nNo leakage report has been written yet."
+    return (
+        "## Overlap with topic keywords\n\n"
+        "Overlapping counts are against all 50 topics. Removed per fold is the mean over the five folds, "
+        "where each fold leaves out the queries that overlap its own ten test topics.\n\n" + "\n".join(lines)
+    )
 
 
 def _datasets(records: dict[str, dict]) -> str:
@@ -382,7 +420,25 @@ Repeat for `imdb` and `wikipedia`, one database at a time. `--fold all` runs fol
 | `outputs/<dataset>/ranker/fold-<k>/run.log` | Plain lines from that fold |
 | `outputs/<dataset>/ranker/fold-<k>/metrics.json` | Threshold, precision, recall, F1, scoring time |
 | `outputs/<dataset>/ranker/cv-metrics.json` | Pooled ranker numbers for the folds that have finished |
+| `outputs/<dataset>/ranker/leakage.json` | Synthetic queries that share a word with a topic keyword, in total and per fold |
+| `outputs/<dataset>/ranker/fold-<k>/scores.jsonl` | The score of every held-out pair of that fold |
+| `outputs/<dataset>/icn/<order>-k<k>[-tag]/` | One folder per ICN run, with the files below |
+| `outputs/<dataset>/icn/rows.json` | Row count of every network, shared by all runs of a database |
 | `exports/training-data/` | Current pair export |
+
+An ICN run folder holds `results.json` and `metrics.json`, `networks.json` with every network, its join edges, and its row count, `trace.json` with the evaluated networks in order, `matches.json` with every scored keyword-element match, `timing.json` with the four time parts of each topic, and `run_config.json`.
+
+## Ablation runs
+
+`--variant` selects the training pairs of a run: `schema-only` keeps the relation and attribute pairs, `content-only` keeps the value pairs.
+
+```bash
+semstruct train --dataset mondial --fold all --variant schema-only
+semstruct evaluate --dataset mondial --fold all --variant schema-only
+semstruct icn --dataset mondial --k 10 --order semantic --variant schema-only
+```
+
+A variant writes its checkpoints to `outputs/models/<dataset>/fold-<k>-<variant>/`, its fold records to `outputs/<dataset>/ranker/fold-<k>-<variant>/`, its pooled numbers to `cv-metrics-<variant>.json`, and its ICN runs to folders that end in `-<variant>`.
 
 ## Tests
 

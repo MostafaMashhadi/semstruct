@@ -1,14 +1,18 @@
 """Score primary candidate networks and evaluate the joined answers.
 
 A topic is scored by the fold that held it out. The network score is the mean
-keyword probability. The best networks become foreign-key joins on the SQLite
-copy of the benchmark. A joined row is relevant when its search-id set equals
-one Coffman answer.
+keyword probability. The networks become foreign-key joins on the SQLite copy
+of the benchmark. A joined row is relevant when its search-id set equals one
+Coffman answer.
+
+A node is one occurrence of a relation. Two nodes of one relation are told
+apart by their keywords, so a network can join `country`, `borders`, `country`.
 """
 
 from __future__ import annotations
 
 import json
+import platform
 import sqlite3
 import time
 from pathlib import Path
@@ -21,12 +25,13 @@ from semstruct.data.schema import Schema, quote_ident, schema_graph
 from semstruct.data.topics import load_topics
 from semstruct.device import release_device_cache, select_device
 from semstruct.networks.primary import _contains_keyword_tokens
-from semstruct.paths import fold_model_dir, icn_dir, networks_dir, processed_dir, project_root
+from semstruct.paths import fold_model_dir, icn_dir, icn_run_name, networks_dir, normalize_variant, processed_dir, project_root
 from semstruct.ranker.scoring import relevance_probabilities
 from semstruct.runlog import emit
 
 MAX_ANSWERS = 1000
 ORDERS = ("semantic", "size")
+TIMING_PARTS = ("index_ms", "model_ms", "other_ms", "tuple_set_ms", "join_ms")
 
 
 def evaluate_dataset(
@@ -36,18 +41,21 @@ def evaluate_dataset(
     k: int = MAX_ANSWERS,
     order: str = "semantic",
     tag: str = "",
+    variant: str = "",
 ) -> dict:
     """Score, join, and measure one database. The ranker weights are not updated.
 
     k: stop after this many distinct answers per topic.
     order: network ordering, either "semantic" (model score) or "size" (smallest first).
     tag: optional suffix for the output folder name, used to repeat a run.
+    variant: optional ablation run, for example "schema-only".
     """
     if order not in ORDERS:
         raise ValueError(f"order must be one of {ORDERS}, got {order!r}")
     if k < 1:
         raise ValueError("k must be at least 1")
     root = root or project_root()
+    variant = normalize_variant(variant)
     config = config or load_config(dataset, root=root)
     directory = processed_dir(dataset, root)
     schema = Schema.from_dict(json.loads((directory / "schema.json").read_text(encoding="utf-8")))
@@ -57,11 +65,30 @@ def evaluate_dataset(
     folds = assign_topic_folds(topic_ids, int(config["seed"]), int(config.get("n_folds", 5)))
     graph = schema_graph(schema)
     connection = sqlite3.connect(directory / "database.sqlite")
-    destination = icn_dir(dataset, root) / f"{order}-k{k}{'-' + tag if tag else ''}"
+    destination = icn_dir(dataset, root) / icn_run_name(order, k, variant, tag)
     destination.mkdir(parents=True, exist_ok=True)
     log_path = destination / "run.log"
+    settings = {
+        "dataset": dataset,
+        "order": order,
+        "max_answers": k,
+        "tag": tag,
+        "variant": variant or "full",
+        "model_folder": str(fold_model_dir(dataset, 0, root, variant).parent),
+        "seed": int(config["seed"]),
+        "batch_size": int(config["batch_size"]),
+        "max_length": int(config["max_length"]),
+        "max_value_chars": int(config["max_value_chars"]),
+        "device": str(select_device()),
+        "platform": platform.platform(),
+        "python": platform.python_version(),
+        "torch": __import__("torch").__version__,
+        "transformers": __import__("transformers").__version__,
+        "started": time.strftime("%Y-%m-%d %H:%M:%S"),
+    }
+    started = time.perf_counter()
     try:
-        queries = _evaluate_queries(
+        queries, matches, networks, traces, fold_timing = _evaluate_queries(
             dataset,
             document["queries"],
             topics,
@@ -74,19 +101,21 @@ def evaluate_dataset(
             root,
             k,
             order,
+            variant,
         )
     finally:
         connection.close()
         release_device_cache()
+    settings["elapsed_seconds"] = round(time.perf_counter() - started, 1)
     metrics = _metrics(dataset, queries)
-    payload = {
-        "dataset": dataset,
-        "max_answers": k,
-        "order": order,
-        "queries": queries,
-    }
-    (destination / "results.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    (destination / "metrics.json").write_text(json.dumps(metrics, indent=2), encoding="utf-8")
+    payload = {"dataset": dataset, "max_answers": k, "order": order, "variant": variant or "full", "queries": queries}
+    _write(destination / "results.json", payload)
+    _write(destination / "metrics.json", metrics)
+    _write(destination / "matches.json", {"dataset": dataset, "order": order, "topics": matches})
+    _write(destination / "networks.json", {"dataset": dataset, "order": order, "topics": networks})
+    _write(destination / "trace.json", {"dataset": dataset, "order": order, "topics": traces})
+    _write(destination / "timing.json", {"dataset": dataset, "order": order, "folds": fold_timing, "topics": queries})
+    _write(destination / "run_config.json", settings)
     emit(
         (
             f"{dataset} | icn | topics {metrics['topics']} | top-1 {metrics['top1']} | "
@@ -98,6 +127,10 @@ def evaluate_dataset(
         log_path,
     )
     return metrics
+
+
+def _write(path: Path, payload: dict) -> None:
+    path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
 
 def order_networks(networks: list[dict]) -> list[dict]:
@@ -159,30 +192,44 @@ def joined_answers(
     nodes: list[dict],
     row_ids: dict[tuple[str, str], set[int]],
     limit: int | None = None,
+    edges: list | None = None,
 ) -> list[list[int]]:
     """Run one join tree and return each row's search ids, in stable order."""
     cache = _JoinCache()
-    rows = cache.combinations(connection, schema, graph, nodes, row_ids)
+    rows = cache.combinations(connection, schema, graph, nodes, row_ids, edges)
     if limit is not None:
         rows = rows[:limit]
     return [list(row) for row in rows]
 
 
-def _collect_answers(connection, schema, graph, ordered, row_ids, answers, limit: int = MAX_ANSWERS):
-    """Walk networks in score order and stop once `limit` distinct answers exist."""
-    cache = _JoinCache()
+def _collect_answers(
+    connection,
+    schema,
+    graph,
+    ordered,
+    row_ids,
+    answers,
+    limit: int = MAX_ANSWERS,
+    cache: _JoinCache | None = None,
+    trace: list[dict] | None = None,
+):
+    """Walk networks in order and stop once `limit` distinct answers exist."""
+    cache = cache or _JoinCache()
     found: dict[frozenset[int], dict] = {}
     evaluated = 0
-    for network in ordered:
+    for position, network in enumerate(ordered, start=1):
         if len(found) >= limit:
             break
         evaluated += 1
-        for combo in cache.combinations(connection, schema, graph, network["nodes"], row_ids):
+        rows = cache.combinations(connection, schema, graph, network["nodes"], row_ids, network.get("edges"))
+        new = 0
+        for combo in rows:
             if len(found) >= limit:
                 break
             key = frozenset(combo)
             if key in found:
                 continue
+            new += 1
             found[key] = {
                 "score": float(network["score"]),
                 "network_id": network["network_id"],
@@ -190,6 +237,17 @@ def _collect_answers(connection, schema, graph, ordered, row_ids, answers, limit
                 "relevant": answer_is_relevant(sorted(key), answers),
                 "size": int(network["size"]),
             }
+        if trace is not None:
+            trace.append(
+                {
+                    "position": position,
+                    "network_id": network["network_id"],
+                    "size": int(network["size"]),
+                    "rows": len(rows),
+                    "new_answers": new,
+                    "answers": len(found),
+                }
+            )
     ranked_rows = sorted(
         found.values(),
         key=lambda item: (-float(item["score"]), int(item["size"]), item["search_ids"], item["network_id"]),
@@ -221,12 +279,16 @@ def _evaluate_queries(
     root,
     k,
     order,
-) -> list[dict]:
-
+    variant,
+) -> tuple[list[dict], list[dict], list[dict], list[dict], list[dict]]:
     by_fold: dict[int, list[dict]] = {}
     for query in queries:
         by_fold.setdefault(folds[str(query["topic_id"])], []).append(query)
-    records = []
+    records: list[dict] = []
+    matches: list[dict] = []
+    networks: list[dict] = []
+    traces: list[dict] = []
+    fold_timing: list[dict] = []
     batch_size = int(config["batch_size"])
     max_length = int(config["max_length"])
     max_chars = int(config["max_value_chars"])
@@ -234,7 +296,7 @@ def _evaluate_queries(
         if order == "semantic":
             from semstruct.ranker.classifier import load_ranker
 
-            checkpoint = fold_model_dir(dataset, fold, root)
+            checkpoint = fold_model_dir(dataset, fold, root, variant)
             tokenizer, model = load_ranker(str(checkpoint))
             device = select_device()
             model.to(device)
@@ -246,39 +308,51 @@ def _evaluate_queries(
         fold_networks = [network for query in by_fold[fold] for network in query.get("networks", [])]
         index_started = time.perf_counter()
         cells, row_ids = _value_index(connection, schema, fold_networks, max_chars)
-        index_share = ((time.perf_counter() - index_started) * 1000) / max(len(by_fold[fold]), 1)
+        index_ms = (time.perf_counter() - index_started) * 1000
+        index_share = index_ms / max(len(by_fold[fold]), 1)
+        fold_timing.append(
+            {
+                "fold": fold,
+                "topics": len(by_fold[fold]),
+                "index_build_ms": index_ms,
+                "index_share_ms": index_share,
+            }
+        )
         cache = _ScoreCache()
         try:
             for query in by_fold[fold]:
-                records.append(
-                    _evaluate_query(
-                        query,
-                        topics.get(str(query["topic_id"])),
-                        fold,
-                        schema,
-                        graph,
-                        connection,
-                        tokenizer,
-                        model,
-                        device,
-                        batch_size,
-                        max_length,
-                        cells,
-                        row_ids,
-                        cache,
-                        log_path,
-                        dataset,
-                        index_share,
-                        k,
-                        order,
-                    )
+                record, topic_matches, topic_networks, trace = _evaluate_query(
+                    query,
+                    topics.get(str(query["topic_id"])),
+                    fold,
+                    schema,
+                    graph,
+                    connection,
+                    tokenizer,
+                    model,
+                    device,
+                    batch_size,
+                    max_length,
+                    cells,
+                    row_ids,
+                    cache,
+                    log_path,
+                    dataset,
+                    index_share,
+                    k,
+                    order,
+                    root,
                 )
+                records.append(record)
+                matches.append(topic_matches)
+                networks.append(topic_networks)
+                traces.append(trace)
         finally:
             if model is not None:
                 del model
                 release_device_cache()
     records.sort(key=lambda item: int(item["topic_id"]))
-    return records
+    return records, matches, networks, traces, fold_timing
 
 
 def _evaluate_query(
@@ -301,22 +375,26 @@ def _evaluate_query(
     index_share,
     k,
     order,
-) -> dict:
+    root,
+) -> tuple[dict, dict, dict, dict]:
     answers = list(topic.answers) if topic is not None else []
     networks = query.get("networks", [])
+    timing = {"model_ms": 0.0}
     started = time.perf_counter()
     if order == "size":
         scored = [
             {
                 "network_id": network["network_id"],
                 "nodes": network["nodes"],
+                "edges": network.get("edges"),
                 "score": 0.0,
                 "size": len(network["nodes"]),
             }
             for network in networks
         ]
+        scored_matches: list[dict] = []
     else:
-        scored = _score_networks(
+        scored, scored_matches = _score_networks(
             networks,
             query,
             schema,
@@ -327,30 +405,148 @@ def _evaluate_query(
             device,
             batch_size,
             max_length,
+            timing,
         )
-    scoring_ms = (time.perf_counter() - started) * 1000 + index_share
+    scoring_ms = (time.perf_counter() - started) * 1000
+    other_ms = max(scoring_ms - timing["model_ms"], 0.0)
     ordered = order_networks(scored)
-    ranked, evaluated, sql_ms = _collect_answers(connection, schema, graph, ordered, row_ids, answers, limit=k)
+    join_cache = _JoinCache()
+    trace: list[dict] = []
+    collecting = time.perf_counter()
+    ranked, evaluated, sql_ms = _collect_answers(
+        connection, schema, graph, ordered, row_ids, answers, limit=k, cache=join_cache, trace=trace
+    )
+    collecting_ms = (time.perf_counter() - collecting) * 1000
+    other_ms += max(collecting_ms - sql_ms, 0.0)
+    topic_id = str(query["topic_id"])
+    evaluated_ids = {item["network_id"] for item in trace}
+    rest = _rows_of_unevaluated(
+        connection,
+        schema,
+        graph,
+        ordered,
+        evaluated_ids,
+        row_ids,
+        icn_dir(dataset, root) / "rows.json",
+    )
+    for item in trace:
+        rest[item["network_id"]] = item["rows"]
     relevant = sum(1 for answer in ranked if answer["relevant"])
     emit(
         (
-            f"{dataset} | icn | topic {query['topic_id']} | fold {fold} | "
+            f"{dataset} | icn | topic {topic_id} | fold {fold} | "
             f"networks {len(networks)} | evaluated {evaluated} | "
             f"answers {len(ranked)} | relevant {relevant}"
         ),
         log_path,
     )
-    return {
-        "topic_id": str(query["topic_id"]),
+    index_ms = float(index_share)
+    tuple_set_ms = join_cache.tuple_set_ms
+    join_ms = join_cache.join_ms
+    record = {
+        "topic_id": topic_id,
         "query": query["query"],
         "fold": fold,
         "networks_scored": len(networks),
         "networks_evaluated": evaluated,
         "judged": len(answers),
-        "scoring_ms": scoring_ms,
-        "sql_ms": sql_ms,
+        "scoring_ms": index_ms + scoring_ms,
+        "sql_ms": tuple_set_ms + join_ms,
+        "index_ms": index_ms,
+        "model_ms": timing["model_ms"],
+        "other_ms": other_ms,
+        "tuple_set_ms": tuple_set_ms,
+        "join_ms": join_ms,
+        "query_ms": index_ms + timing["model_ms"] + other_ms + tuple_set_ms + join_ms,
+        "matches_scored": len(scored_matches),
+        "repeated_networks": sum(1 for network in networks if network.get("edges")),
+        "stop_reason": "reached k" if len(ranked) >= k else "no network left",
         "answers": ranked,
     }
+    size_rank = {item["network_id"]: position for position, item in enumerate(_by_size(scored), start=1)}
+    score_rank = {item["network_id"]: position for position, item in enumerate(ordered, start=1)}
+    topic_networks = {
+        "topic_id": topic_id,
+        "query": query["query"],
+        "order": order,
+        "networks": [
+            _network_record(network, schema, graph, row_ids, rest, evaluated_ids, score_rank, size_rank)
+            for network in ordered
+        ],
+    }
+    trace_record = {"topic_id": topic_id, "query": query["query"], "order": order, "stop_reason": record["stop_reason"], "evaluated": trace}
+    return record, {"topic_id": topic_id, "query": query["query"], "matches": scored_matches}, topic_networks, trace_record
+
+
+def _by_size(scored: list[dict]) -> list[dict]:
+    """The size order of the same networks, used to record both ranks."""
+    return sorted(scored, key=lambda item: (int(item["size"]), item["network_id"]))
+
+
+def _network_record(network, schema, graph, row_ids, rows, evaluated_ids, score_rank, size_rank) -> dict:
+    tree = _resolve_edges(network["nodes"], network.get("edges"), schema, graph) or []
+    edges = []
+    for parent, child, holder, key in tree:
+        foreign_key = schema.relations[network["nodes"][holder]["relation"]].foreign_keys[key]
+        edges.append(
+            {
+                "parent": parent,
+                "child": child,
+                "holder": holder,
+                "columns": list(foreign_key.columns),
+                "ref_columns": list(foreign_key.ref_columns),
+            }
+        )
+    return {
+        "network_id": network["network_id"],
+        "size": int(network["size"]),
+        "value_keywords": sum(
+            1 for node in network["nodes"] for item in node["keywords"] if item.get("role") == "value"
+        ),
+        "score": float(network["score"]),
+        "rank": score_rank[network["network_id"]],
+        "size_rank": size_rank[network["network_id"]],
+        "rows": rows.get(network["network_id"]),
+        "evaluated": network["network_id"] in evaluated_ids,
+        "repeated_relation": len({node["relation"] for node in network["nodes"]}) != len(network["nodes"]),
+        "nodes": [
+            {
+                "relation": node["relation"],
+                "keywords": [
+                    {
+                        "keyword": item.get("keyword"),
+                        "role": item.get("role"),
+                        "attribute": item.get("attribute", ""),
+                    }
+                    for item in node["keywords"]
+                ],
+            }
+            for node in network["nodes"]
+        ],
+        "edges": edges,
+    }
+
+
+def _rows_of_unevaluated(connection, schema, graph, ordered, evaluated_ids, row_ids, cache_path: Path) -> dict[str, int]:
+    """Row count of every network the search did not reach. Not part of the query time.
+
+    The count of a network is the same under every order and every model, so it
+    is kept in one file per database and only missing networks are joined.
+    """
+    rows: dict[str, int] = {}
+    if cache_path.is_file():
+        try:
+            rows = {str(key): int(value) for key, value in json.loads(cache_path.read_text(encoding="utf-8")).items()}
+        except (ValueError, TypeError):
+            rows = {}
+    missing = [network for network in ordered if network["network_id"] not in evaluated_ids and network["network_id"] not in rows]
+    if missing:
+        cache = _JoinCache()
+        for network in missing:
+            found = cache.combinations(connection, schema, graph, network["nodes"], row_ids, network.get("edges"))
+            rows[network["network_id"]] = len(found)
+        _write(cache_path, rows)
+    return {network["network_id"]: rows[network["network_id"]] for network in ordered if network["network_id"] in rows}
 
 
 def _score_networks(
@@ -364,52 +560,83 @@ def _score_networks(
     device,
     batch_size,
     max_length,
+    timing,
 ):
-    assignments: dict[tuple, float] = {}
+    assignments: dict[tuple, tuple[str, float, int]] = {}
+    keys = []
     for network in networks:
         for node in network["nodes"]:
             for item in node["keywords"]:
                 key = (str(item["keyword"]), node["relation"], str(item.get("role")), str(item.get("attribute", "")))
                 if key not in assignments:
-                    assignments[key] = _keyword_probability(item, node["relation"], query["query"], schema, cells, cache)
-    cache.run(model, tokenizer, batch_size, device, max_length)
-    for keyword, relation_name, role, attribute in list(assignments):
-        item = {"keyword": keyword, "role": role, "attribute": attribute}
-        assignments[(keyword, relation_name, role, attribute)] = _keyword_probability(
-            item, relation_name, query["query"], schema, cells, cache
+                    assignments[key] = ("", 0.0, 0)
+                    keys.append(key)
+                    _register_keyword(item, node["relation"], query["query"], schema, cells, cache)
+    cache.run(model, tokenizer, batch_size, device, max_length, timing)
+    for key in keys:
+        keyword, relation_name, role, attribute = key
+        assignments[key] = _keyword_probability(
+            {"keyword": keyword, "role": role, "attribute": attribute}, relation_name, query["query"], schema, cells, cache
         )
     scored = []
     for network in networks:
-        probabilities = [
-            assignments[(str(item["keyword"]), node["relation"], str(item.get("role")), str(item.get("attribute", "")))]
-            for node in network["nodes"]
-            for item in node["keywords"]
-        ]
+        probabilities = []
+        for node in network["nodes"]:
+            for item in node["keywords"]:
+                key = (str(item["keyword"]), node["relation"], str(item.get("role")), str(item.get("attribute", "")))
+                probabilities.append(assignments[key][1])
         scored.append(
             {
                 "network_id": network["network_id"],
                 "nodes": network["nodes"],
+                "edges": network.get("edges"),
                 "score": sum(probabilities) / len(probabilities) if probabilities else 0.0,
                 "size": len(network["nodes"]),
             }
         )
-    return scored
+    matches = [
+        {
+            "keyword": key[0],
+            "role": key[2],
+            "relation": key[1],
+            "attribute": key[3],
+            "text": value[0],
+            "probability": value[1],
+            "cells_scored": value[2],
+        }
+        for key, value in assignments.items()
+    ]
+    return scored, matches
 
 
-def _keyword_probability(item, relation_name, query, schema, cells, cache) -> float:
+def _register_keyword(item, relation_name, query, schema, cells, cache) -> None:
+    """Queue every element text of one keyword for the model."""
     keyword = str(item["keyword"])
-    role = str(item.get("role"))
-    if role == "value":
-        texts = cells.get((keyword, relation_name, str(item.get("attribute", ""))), ())
-        if not texts:
-            return 0.0
-        return max(cache.lookup(keyword, query, text) for text in texts)
+    if str(item.get("role")) == "value":
+        for text in cells.get((keyword, relation_name, str(item.get("attribute", ""))), ()):
+            cache.lookup(keyword, query, text)
+        return
+    cache.lookup(keyword, query, _schema_text(item, relation_name, schema))
+
+
+def _schema_text(item, relation_name, schema) -> str:
     relation = schema.relations[relation_name]
-    if role == "attribute":
-        text = attribute_text(relation, relation.attribute(str(item["attribute"])))
-    else:
-        text = relation_text(relation, joined_relation_names(schema, relation_name))
-    return cache.lookup(keyword, query, text)
+    if str(item.get("role")) == "attribute":
+        return attribute_text(relation, relation.attribute(str(item["attribute"])))
+    return relation_text(relation, joined_relation_names(schema, relation_name))
+
+
+def _keyword_probability(item, relation_name, query, schema, cells, cache) -> tuple[str, float, int]:
+    """The best text of one keyword match, its probability, and the number of texts scored."""
+    keyword = str(item["keyword"])
+    if str(item.get("role")) == "value":
+        texts = cells.get((keyword, relation_name, str(item.get("attribute", ""))), ())
+        scored = [(text, cache.lookup(keyword, query, text)) for text in texts]
+        if not scored:
+            return "", 0.0, 0
+        return max(scored, key=lambda entry: entry[1]) + (len(scored),)
+    text = _schema_text(item, relation_name, schema)
+    return text, cache.lookup(keyword, query, text), 1
 
 
 def _value_index(connection, schema, networks, max_chars):
@@ -438,7 +665,7 @@ def _value_index(connection, schema, networks, max_chars):
         statement = (
             f"SELECT {quote_ident('__search_id')}, "
             + ", ".join(quote_ident(name) for name in names)
-            + f" FROM {quote_ident(relation.name)}"
+            + f" FROM {quote_ident(relation_name)}"
         )
         for row in connection.execute(statement):
             search_id = int(row[0])
@@ -482,7 +709,7 @@ class _ScoreCache:
             return self._scores[position]
         return 0.0
 
-    def run(self, model, tokenizer, batch_size: int, device, max_length: int) -> None:
+    def run(self, model, tokenizer, batch_size: int, device, max_length: int, timing: dict | None = None) -> None:
         fresh = self._pending[len(self._scores) :]
         if not fresh:
             return
@@ -496,74 +723,210 @@ class _ScoreCache:
                 batch_size=batch_size,
                 device=device,
                 max_length=max_length,
+                elapsed=timing,
             )
         )
 
 
 class _JoinCache:
-    """Tuple sets and partial joins for one topic. A stored prefix is not fetched again."""
+    """Tuple sets and partial joins for one topic. A stored prefix is not fetched again.
+
+    A prefix is stored under its nodes, each with its value keywords, and under
+    its join edges. Two networks share a prefix when both are the same.
+    """
 
     def __init__(self) -> None:
         self.rows: dict[tuple, list[tuple[int, ...]]] = {}
         self.extensions = 0
-        self.sql_ms = 0.0
+        self.direct_joins = 0
+        self.tuple_set_ms = 0.0
+        self.join_ms = 0.0
 
-    def combinations(self, connection, schema, graph, nodes, row_ids) -> list[tuple[int, ...]]:
-        relations = [node["relation"] for node in nodes]
-        if len(set(relations)) != len(relations):
-            return []
-        edges = _tree_edges(relations, graph)
-        if edges is None:
-            return []
-        predicates = {node["relation"]: _value_keywords(node) for node in nodes}
-        return self._materialize(connection, schema, edges, predicates, frozenset(relations), row_ids)
+    @property
+    def sql_ms(self) -> float:
+        return self.tuple_set_ms + self.join_ms
 
-    def _materialize(self, connection, schema, edges, predicates, subset, row_ids) -> list[tuple[int, ...]]:
-        key = tuple(sorted((relation, predicates[relation]) for relation in subset))
+    def combinations(self, connection, schema, graph, nodes, row_ids, edges=None) -> list[tuple[int, ...]]:
+        tree = _resolve_edges(nodes, edges, schema, graph)
+        if tree is None:
+            return []
+        predicates = [_value_keywords(node) for node in nodes]
+        entries = [(node["relation"], predicates[index]) for index, node in enumerate(nodes)]
+        if len(set(entries)) != len(entries):
+            # Two free nodes of one relation cannot be told apart in a stored
+            # prefix, so the whole network runs as one statement.
+            return self._direct(connection, schema, nodes, tree, predicates, row_ids)
+        return self._materialize(connection, schema, nodes, tree, predicates, frozenset(range(len(nodes))), row_ids)
+
+    def _key(self, nodes, tree, predicates, subset):
+        entries = sorted((nodes[index]["relation"], predicates[index]) for index in subset)
+        position = {entry: column for column, entry in enumerate(entries)}
+        edges = []
+        for parent, child, holder, key in tree:
+            if parent in subset and child in subset:
+                near = position[(nodes[parent]["relation"], predicates[parent])]
+                far = position[(nodes[child]["relation"], predicates[child])]
+                edges.append((min(near, far), max(near, far), position[(nodes[holder]["relation"], predicates[holder])], key))
+        return tuple(entries), tuple(sorted(edges))
+
+    def _materialize(self, connection, schema, nodes, tree, predicates, subset, row_ids) -> list[tuple[int, ...]]:
+        key = self._key(nodes, tree, predicates, subset)
         cached = self.rows.get(key)
         if cached is not None:
             return cached
-        ordered = [relation for relation, _keywords in key]
+        entries = key[0]
         if len(subset) == 1:
+            index = next(iter(subset))
             started = time.perf_counter()
-            identifiers = _relation_ids(connection, ordered[0], predicates[ordered[0]], row_ids)
-            if not predicates[ordered[0]]:
-                self.sql_ms += (time.perf_counter() - started) * 1000
+            identifiers = _relation_ids(connection, nodes[index]["relation"], predicates[index], row_ids)
+            self.tuple_set_ms += (time.perf_counter() - started) * 1000
             stored = [(value,) for value in identifiers]
             self.rows[key] = stored
             return stored
-        added = _subset_leaves(subset, edges)[-1]
+        added = _leaf(nodes, tree, subset)
         rest = subset - {added}
-        base = self._materialize(connection, schema, edges, predicates, rest, row_ids)
+        base = self._materialize(connection, schema, nodes, tree, predicates, rest, row_ids)
         if not base:
             self.rows[key] = []
             return []
-        neighbor = _neighbor(added, rest, edges)
-        base_order = [relation for relation, _keywords in tuple(sorted((relation, predicates[relation]) for relation in rest))]
+        base_entries = sorted((nodes[index]["relation"], predicates[index]) for index in rest)
+        column = [entries.index(entry) for entry in base_entries]
+        neighbor = _neighbor(added, rest, tree)
+        neighbor_column = base_entries.index((nodes[neighbor]["relation"], predicates[neighbor]))
+        edge = next(item for item in tree if added in item[:2] and neighbor in item[:2])
         started = time.perf_counter()
-        extended = _extend_join(
-            connection,
-            schema,
-            base_order,
-            base,
-            neighbor,
-            added,
-            predicates[added],
-            row_ids,
-        )
-        self.sql_ms += (time.perf_counter() - started) * 1000
+        extended = _extend_join(connection, schema, nodes, predicates, edge, neighbor_column, base, added, row_ids)
+        self.join_ms += (time.perf_counter() - started) * 1000
         self.extensions += 1
-        canonical = {relation: index for index, relation in enumerate(ordered)}
-        base_index = {relation: index for index, relation in enumerate(base_order)}
+        added_column = entries.index((nodes[added]["relation"], predicates[added]))
         aligned = []
         for combo in extended:
-            row = [0] * len(ordered)
-            for relation, index in base_index.items():
-                row[canonical[relation]] = combo[index]
-            row[canonical[added]] = combo[-1]
+            row = [0] * len(entries)
+            for base_column, new_column in enumerate(column):
+                row[new_column] = combo[base_column]
+            row[added_column] = combo[-1]
             aligned.append(tuple(row))
         self.rows[key] = aligned
         return aligned
+
+    def _direct(self, connection, schema, nodes, tree, predicates, row_ids) -> list[tuple[int, ...]]:
+        """Run one network as a single join statement."""
+        started = time.perf_counter()
+        allowed = {
+            index: _relation_ids(connection, nodes[index]["relation"], predicates[index], row_ids)
+            for index in range(len(nodes))
+            if predicates[index]
+        }
+        rows: list[tuple[int, ...]] = []
+        if not any(not values for values in allowed.values()):
+            connection.execute("DROP TABLE IF EXISTS semstruct_icn_keep")
+            connection.execute("CREATE TEMP TABLE semstruct_icn_keep (node INTEGER NOT NULL, search_id INTEGER NOT NULL)")
+            connection.executemany(
+                "INSERT INTO semstruct_icn_keep (node, search_id) VALUES (?, ?)",
+                [(index, value) for index, values in allowed.items() for value in values],
+            )
+            aliases = {index: f"n{index}" for index in range(len(nodes))}
+            statement = (
+                f"SELECT {', '.join(f'{aliases[index]}.{quote_ident('__search_id')}' for index in range(len(nodes)))} "
+                f"FROM {quote_ident(nodes[0]['relation'])} AS {aliases[0]}"
+            )
+            for parent, child, holder, key in tree:
+                foreign_key = schema.relations[nodes[holder]["relation"]].foreign_keys[key]
+                other = child if holder == parent else parent
+                condition = " AND ".join(
+                    f"{aliases[holder]}.{quote_ident(column)} = {aliases[other]}.{quote_ident(referenced)}"
+                    for column, referenced in zip(foreign_key.columns, foreign_key.ref_columns)
+                )
+                statement += f" JOIN {quote_ident(nodes[child]['relation'])} AS {aliases[child]} ON {condition}"
+            filters = [
+                f"{aliases[index]}.{quote_ident('__search_id')} IN (SELECT search_id FROM semstruct_icn_keep WHERE node = {index})"
+                for index in allowed
+            ]
+            if filters:
+                statement += " WHERE " + " AND ".join(filters)
+            statement += " ORDER BY " + ", ".join(
+                f"{aliases[index]}.{quote_ident('__search_id')}" for index in range(len(nodes))
+            )
+            rows = [tuple(int(value) for value in row) for row in connection.execute(statement)]
+            connection.execute("DROP TABLE IF EXISTS semstruct_icn_keep")
+        self.join_ms += (time.perf_counter() - started) * 1000
+        self.direct_joins += 1
+        return rows
+
+
+def _resolve_edges(nodes: list[dict], edges, schema: Schema, graph: dict[str, set[str]]):
+    """Join edges as (parent node, child node, node holding the key, key index).
+
+    A network that names its keys uses them. Any other network takes its tree
+    from the node order and, for each edge, the first key of the child that
+    reaches the parent, or else the first key of the parent.
+    """
+    relations = [node["relation"] for node in nodes]
+    if edges is not None:
+        tree = []
+        for parent, child, holder, key in edges:
+            if max(parent, child, holder) >= len(nodes) or holder not in (parent, child):
+                return None
+            if schema.relations[relations[holder]].foreign_keys[key].ref_table != relations[child if holder == parent else parent]:
+                return None
+            tree.append((min(parent, child), max(parent, child), holder, key))
+        if not _is_tree(tree, len(nodes)):
+            return None
+        return sorted(tree, key=lambda item: item[1])
+    pairs = _tree_edges(relations, graph)
+    if pairs is None:
+        return None
+    index = {}
+    for position, relation in enumerate(relations):
+        index.setdefault(relation, position)
+    tree = []
+    for parent, child in pairs:
+        pair = _foreign_key(schema, child, parent)
+        if pair is not None:
+            holder = index[child]
+            key = schema.relations[child].foreign_keys.index(pair)
+        else:
+            pair = _foreign_key(schema, parent, child)
+            if pair is None:
+                return None
+            holder = index[parent]
+            key = schema.relations[parent].foreign_keys.index(pair)
+        tree.append((index[parent], index[child], holder, key))
+    return sorted(tree, key=lambda item: item[1])
+
+
+def _is_tree(tree: list[tuple], count: int) -> bool:
+    if len(tree) != count - 1:
+        return False
+    reached = {tree[0][0]} if tree else set()
+    while True:
+        grown = set(reached)
+        for parent, child, _holder, _key in tree:
+            if parent in reached or child in reached:
+                grown.update((parent, child))
+        if grown == reached:
+            break
+        reached = grown
+    return len(reached) == count
+
+
+def _leaf(nodes, tree, subset) -> int:
+    """The node to add last: a leaf of the restricted tree, the last one in order."""
+    degree: dict[int, int] = {index: 0 for index in subset}
+    for parent, child, _holder, _key in tree:
+        if parent in subset and child in subset:
+            degree[parent] += 1
+            degree[child] += 1
+    return max((index for index in subset if degree[index] <= 1), key=lambda index: (nodes[index]["relation"], index))
+
+
+def _neighbor(added, rest, tree) -> int:
+    for parent, child, _holder, _key in tree:
+        if added == parent and child in rest:
+            return child
+        if added == child and parent in rest:
+            return parent
+    raise ValueError(f"node {added} is not connected to the stored prefix")
 
 
 def _value_keywords(node: dict) -> tuple[str, ...]:
@@ -583,36 +946,28 @@ def _relation_ids(connection, relation: str, keywords: tuple[str, ...], row_ids)
     return sorted(shared or ())
 
 
-def _subset_leaves(subset: frozenset[str], edges: list[tuple[str, str]]) -> list[str]:
-    degree = {relation: 0 for relation in subset}
-    for left, right in edges:
-        if left in subset and right in subset:
-            degree[left] += 1
-            degree[right] += 1
-    return sorted(relation for relation, count in degree.items() if count <= 1)
-
-
-def _neighbor(relation: str, rest: frozenset[str], edges: list[tuple[str, str]]) -> str:
-    for left, right in edges:
-        if left == relation and right in rest:
-            return right
-        if right == relation and left in rest:
-            return left
-    raise ValueError(f"{relation} is not connected to the stored prefix")
-
-
-def _extend_join(connection, schema, base_order, base_rows, neighbor, added, keywords, row_ids) -> list[tuple[int, ...]]:
-    allowed = _relation_ids(connection, added, keywords, row_ids) if keywords else None
+def _extend_join(
+    connection,
+    schema,
+    nodes,
+    predicates,
+    edge,
+    neighbor_column: int,
+    base_rows: list[tuple[int, ...]],
+    added: int,
+    row_ids,
+) -> list[tuple[int, ...]]:
+    """Join one more node to the stored rows of a prefix."""
+    parent, child, holder, key = edge
+    keywords = predicates[added]
+    allowed = _relation_ids(connection, nodes[added]["relation"], keywords, row_ids) if keywords else None
     if allowed is not None and not allowed:
         return []
     connection.execute("DROP TABLE IF EXISTS semstruct_icn_partial")
-    columns = ", ".join(f"c{index} INTEGER NOT NULL" for index in range(len(base_order)))
+    columns = ", ".join(f"c{index} INTEGER NOT NULL" for index in range(len(base_rows[0])))
     connection.execute(f"CREATE TEMP TABLE semstruct_icn_partial ({columns})")
-    placeholders = ", ".join("?" for _ in base_order)
-    connection.executemany(
-        f"INSERT INTO semstruct_icn_partial VALUES ({placeholders})",
-        base_rows,
-    )
+    placeholders = ", ".join("?" for _ in base_rows[0])
+    connection.executemany(f"INSERT INTO semstruct_icn_partial VALUES ({placeholders})", base_rows)
     connection.execute("DROP TABLE IF EXISTS semstruct_icn_keep")
     if allowed is not None:
         connection.execute("CREATE TEMP TABLE semstruct_icn_keep (search_id INTEGER NOT NULL)")
@@ -620,28 +975,25 @@ def _extend_join(connection, schema, base_order, base_rows, neighbor, added, key
             "INSERT INTO semstruct_icn_keep (search_id) VALUES (?)",
             ((value,) for value in allowed),
         )
+    neighbor = child if added == parent else parent
     aliases = {neighbor: "boundary", added: "added"}
-    condition = _join_condition(schema, neighbor, added, aliases)
-    if condition is None:
-        connection.execute("DROP TABLE IF EXISTS semstruct_icn_partial")
-        connection.execute("DROP TABLE IF EXISTS semstruct_icn_keep")
-        return []
-    neighbor_index = base_order.index(neighbor)
-    selected = ", ".join(f"partial.c{index}" for index in range(len(base_order)))
+    foreign_key = schema.relations[nodes[holder]["relation"]].foreign_keys[key]
+    other = child if holder == parent else parent
+    condition = " AND ".join(
+        f"{aliases[holder]}.{quote_ident(column)} = {aliases[other]}.{quote_ident(referenced)}"
+        for column, referenced in zip(foreign_key.columns, foreign_key.ref_columns)
+    )
+    selected = ", ".join(f"partial.c{index}" for index in range(len(base_rows[0])))
     statement = (
         f"SELECT {selected}, added.{quote_ident('__search_id')} "
         f"FROM semstruct_icn_partial AS partial "
-        f"JOIN {quote_ident(neighbor)} AS boundary "
-        f"ON boundary.{quote_ident('__search_id')} = partial.c{neighbor_index} "
-        f"JOIN {quote_ident(added)} AS added ON {condition}"
+        f"JOIN {quote_ident(nodes[neighbor]['relation'])} AS boundary "
+        f"ON boundary.{quote_ident('__search_id')} = partial.c{neighbor_column} "
+        f"JOIN {quote_ident(nodes[added]['relation'])} AS added ON {condition}"
     )
     if allowed is not None:
-        statement += (
-            f" WHERE added.{quote_ident('__search_id')} IN (SELECT search_id FROM semstruct_icn_keep)"
-        )
-    order = ", ".join(
-        [f"partial.c{index}" for index in range(len(base_order))] + [f"added.{quote_ident('__search_id')}"]
-    )
+        statement += f" WHERE added.{quote_ident('__search_id')} IN (SELECT search_id FROM semstruct_icn_keep)"
+    order = ", ".join([f"partial.c{index}" for index in range(len(base_rows[0]))] + [f"added.{quote_ident('__search_id')}"])
     statement += f" ORDER BY {order}"
     rows = [tuple(int(value) for value in row) for row in connection.execute(statement)]
     connection.execute("DROP TABLE IF EXISTS semstruct_icn_partial")
@@ -663,28 +1015,8 @@ def _tree_edges(relations: list[str], graph: dict[str, set[str]]) -> list[tuple[
     return edges
 
 
-def _join_condition(schema: Schema, parent: str, child: str, aliases: dict[str, str]) -> str | None:
-    pair = _foreign_key(schema, child, parent)
-    if pair is not None:
-        source, target, foreign_key = child, parent, pair
-    else:
-        pair = _foreign_key(schema, parent, child)
-        if pair is None:
-            return None
-        source, target, foreign_key = parent, child, pair
-    parts = [
-        f"{aliases[source]}.{quote_ident(column)} = {aliases[target]}.{quote_ident(referenced)}"
-        for column, referenced in zip(foreign_key.columns, foreign_key.ref_columns)
-    ]
-    return " AND ".join(parts)
-
-
 def _foreign_key(schema: Schema, source: str, target: str):
-    matches = [
-        foreign_key
-        for foreign_key in schema.relations[source].foreign_keys
-        if foreign_key.ref_table == target
-    ]
+    matches = [foreign_key for foreign_key in schema.relations[source].foreign_keys if foreign_key.ref_table == target]
     if not matches:
         return None
     matches.sort(key=lambda item: (item.columns, item.ref_columns))
@@ -707,20 +1039,24 @@ def _metrics(dataset: str, queries: list[dict]) -> dict:
             recalls.append(recall)
             f1_scores.append(f1)
     count = len(queries)
+    means = {part: sum(float(query[part]) for query in queries) / count if count else 0.0 for part in TIMING_PARTS}
     return {
         "dataset": dataset,
         "topics": count,
         "top1": int(measured["top1"]),
         "mrr": measured["mrr"],
         "map": measured["map"],
-        "precision": sum(precisions) / len(precisions) if precisions else 0.0,
         "recall": sum(recalls) / len(recalls) if recalls else 0.0,
+        "precision": sum(precisions) / len(precisions) if precisions else 0.0,
         "f1": sum(f1_scores) / len(f1_scores) if f1_scores else 0.0,
         "networks_scored": sum(int(query["networks_scored"]) for query in queries),
         "networks_evaluated": sum(int(query["networks_evaluated"]) for query in queries),
+        "repeated_networks": sum(int(query.get("repeated_networks", 0)) for query in queries),
+        "reached_k": sum(1 for query in queries if query.get("stop_reason") == "reached k"),
         "scoring_ms": sum(scoring) / count if count else 0.0,
         "sql_ms": sum(sql) / count if count else 0.0,
-        "query_ms": sum(left + right for left, right in zip(scoring, sql)) / count if count else 0.0,
+        **means,
+        "query_ms": sum(float(query["query_ms"]) for query in queries) / count if count else 0.0,
     }
 
 

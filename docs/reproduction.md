@@ -62,7 +62,25 @@ Repeat for `imdb` and `wikipedia`, one database at a time. `--fold all` runs fol
 | `outputs/<dataset>/ranker/fold-<k>/run.log` | Plain lines from that fold |
 | `outputs/<dataset>/ranker/fold-<k>/metrics.json` | Threshold, precision, recall, F1, scoring time |
 | `outputs/<dataset>/ranker/cv-metrics.json` | Pooled ranker numbers for the folds that have finished |
+| `outputs/<dataset>/ranker/leakage.json` | Synthetic queries that share a word with a topic keyword, in total and per fold |
+| `outputs/<dataset>/ranker/fold-<k>/scores.jsonl` | The score of every held-out pair of that fold |
+| `outputs/<dataset>/icn/<order>-k<k>[-tag]/` | One folder per ICN run, with the files below |
+| `outputs/<dataset>/icn/rows.json` | Row count of every network, shared by all runs of a database |
 | `exports/training-data/` | Current pair export |
+
+An ICN run folder holds `results.json` and `metrics.json`, `networks.json` with every network, its join edges, and its row count, `trace.json` with the evaluated networks in order, `matches.json` with every scored keyword-element match, `timing.json` with the four time parts of each topic, and `run_config.json`.
+
+## Ablation runs
+
+`--variant` selects the training pairs of a run: `schema-only` keeps the relation and attribute pairs, `content-only` keeps the value pairs.
+
+```bash
+semstruct train --dataset mondial --fold all --variant schema-only
+semstruct evaluate --dataset mondial --fold all --variant schema-only
+semstruct icn --dataset mondial --k 10 --order semantic --variant schema-only
+```
+
+A variant writes its checkpoints to `outputs/models/<dataset>/fold-<k>-<variant>/`, its fold records to `outputs/<dataset>/ranker/fold-<k>-<variant>/`, its pooled numbers to `cv-metrics-<variant>.json`, and its ICN runs to folders that end in `-<variant>`.
 
 ## Tests
 

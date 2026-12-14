@@ -21,3 +21,27 @@ wikipedia | fold 4 of 5 | early stop | epoch 3 | patience 2
 wikipedia | fold 4 of 5 | saved | best validation f1 0.192 | step 263 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-4 | elapsed 298s
 wikipedia | fold 4 of 5 | evaluate | fine-tuned | threshold 0.290 | test topics 10 | precision 0.290 | recall 0.333 | f1 0.310 | scoring 6044.2 ms
 wikipedia | fold 4 of 5 | evaluate | pre-trained | threshold 0.800 | test topics 10 | precision 0.020 | recall 0.503 | f1 0.039 | scoring 6749.8 ms
+wikipedia | fold 4 of 5 | train | device mps | seed 42 | train pairs 4177 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-4
+wikipedia | fold 4 of 5 | variant full | train pairs before filters 4177 | synthetic queries removed 1
+wikipedia | fold 4 of 5 | step 50/786 | epoch 0.19 | loss 0.5931
+wikipedia | fold 4 of 5 | step 100/786 | epoch 0.38 | loss 0.3554
+wikipedia | fold 4 of 5 | step 150/786 | epoch 0.57 | loss 0.3290
+wikipedia | fold 4 of 5 | step 200/786 | epoch 0.76 | loss 0.2667
+wikipedia | fold 4 of 5 | step 250/786 | epoch 0.95 | loss 0.2614
+wikipedia | fold 4 of 5 | epoch 1 | validation precision 0.123 | recall 0.429 | f1 0.192 | best
+wikipedia | fold 4 of 5 | step 300/786 | epoch 1.15 | loss 0.1981
+wikipedia | fold 4 of 5 | step 350/786 | epoch 1.34 | loss 0.2514
+wikipedia | fold 4 of 5 | step 400/786 | epoch 1.53 | loss 0.2140
+wikipedia | fold 4 of 5 | step 450/786 | epoch 1.72 | loss 0.2071
+wikipedia | fold 4 of 5 | step 500/786 | epoch 1.91 | loss 0.2381
+wikipedia | fold 4 of 5 | epoch 2 | validation precision 0.123 | recall 0.429 | f1 0.192
+wikipedia | fold 4 of 5 | step 550/786 | epoch 2.10 | loss 0.1868
+wikipedia | fold 4 of 5 | step 600/786 | epoch 2.29 | loss 0.1519
+wikipedia | fold 4 of 5 | step 650/786 | epoch 2.48 | loss 0.2230
+wikipedia | fold 4 of 5 | step 700/786 | epoch 2.67 | loss 0.1549
+wikipedia | fold 4 of 5 | step 750/786 | epoch 2.86 | loss 0.1650
+wikipedia | fold 4 of 5 | epoch 3 | validation precision 0.123 | recall 0.429 | f1 0.192
+wikipedia | fold 4 of 5 | early stop | epoch 3 | patience 2
+wikipedia | fold 4 of 5 | saved | best validation f1 0.192 | step 262 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-4 | elapsed 286s
+wikipedia | fold 4 of 5 | evaluate | fine-tuned | threshold 0.495 | test topics 10 | precision 0.242 | recall 0.270 | f1 0.255 | scoring 6010.9 ms
+wikipedia | fold 4 of 5 | evaluate | pre-trained | threshold 0.800 | test topics 10 | precision 0.020 | recall 0.503 | f1 0.039 | scoring 6685.4 ms

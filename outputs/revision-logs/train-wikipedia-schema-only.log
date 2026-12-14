@@ -1,0 +1,84 @@
+W1214 15:52:52.320000 9711 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4599.42it/s]
+wikipedia | fold 0 of 5 | train | device mps | seed 42 | train pairs 1194 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-0-schema-only
+wikipedia | fold 0 of 5 | variant schema-only | train pairs before filters 4179 | synthetic queries removed 8
+wikipedia | fold 0 of 5 | step 50/225 | epoch 0.67 | loss 0.5810
+wikipedia | fold 0 of 5 | epoch 1 | validation precision 0.273 | recall 0.288 | f1 0.280 | best
+wikipedia | fold 0 of 5 | step 100/225 | epoch 1.33 | loss 0.3793
+wikipedia | fold 0 of 5 | step 150/225 | epoch 2.00 | loss 0.3814
+wikipedia | fold 0 of 5 | epoch 2 | validation precision 0.136 | recall 0.144 | f1 0.140
+wikipedia | fold 0 of 5 | step 200/225 | epoch 2.67 | loss 0.3380
+wikipedia | fold 0 of 5 | epoch 3 | validation precision 0.182 | recall 0.192 | f1 0.187
+wikipedia | fold 0 of 5 | early stop | epoch 3 | patience 2
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.95it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.93it/s]
+wikipedia | fold 0 of 5 | saved | best validation f1 0.280 | step 75 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-0-schema-only | elapsed 155s
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9253.43it/s]
+wikipedia | fold 1 of 5 | train | device mps | seed 42 | train pairs 1157 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-1-schema-only
+wikipedia | fold 1 of 5 | variant schema-only | train pairs before filters 4068 | synthetic queries removed 5
+wikipedia | fold 1 of 5 | step 50/219 | epoch 0.68 | loss 0.5625
+wikipedia | fold 1 of 5 | epoch 1 | validation precision 0.336 | recall 0.543 | f1 0.415 | best
+wikipedia | fold 1 of 5 | step 100/219 | epoch 1.37 | loss 0.4204
+wikipedia | fold 1 of 5 | epoch 2 | validation precision 0.239 | recall 0.386 | f1 0.295
+wikipedia | fold 1 of 5 | step 150/219 | epoch 2.05 | loss 0.4110
+wikipedia | fold 1 of 5 | step 200/219 | epoch 2.74 | loss 0.3468
+wikipedia | fold 1 of 5 | epoch 3 | validation precision 0.257 | recall 0.414 | f1 0.317
+wikipedia | fold 1 of 5 | early stop | epoch 3 | patience 2
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.19it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.17it/s]
+wikipedia | fold 1 of 5 | saved | best validation f1 0.415 | step 73 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-1-schema-only | elapsed 157s
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9362.49it/s]
+wikipedia | fold 2 of 5 | train | device mps | seed 42 | train pairs 1217 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-2-schema-only
+wikipedia | fold 2 of 5 | variant schema-only | train pairs before filters 4313 | synthetic queries removed 3
+wikipedia | fold 2 of 5 | step 50/231 | epoch 0.65 | loss 0.5889
+wikipedia | fold 2 of 5 | epoch 1 | validation precision 0.107 | recall 0.283 | f1 0.155 | best
+wikipedia | fold 2 of 5 | step 100/231 | epoch 1.30 | loss 0.4430
+wikipedia | fold 2 of 5 | step 150/231 | epoch 1.95 | loss 0.4082
+wikipedia | fold 2 of 5 | epoch 2 | validation precision 0.113 | recall 0.300 | f1 0.164 | best
+wikipedia | fold 2 of 5 | step 200/231 | epoch 2.60 | loss 0.3672
+wikipedia | fold 2 of 5 | epoch 3 | validation precision 0.107 | recall 0.283 | f1 0.155
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.88it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.74it/s]
+wikipedia | fold 2 of 5 | saved | best validation f1 0.164 | step 154 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-2-schema-only | elapsed 198s
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9552.05it/s]
+wikipedia | fold 3 of 5 | train | device mps | seed 42 | train pairs 1073 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-3-schema-only
+wikipedia | fold 3 of 5 | variant schema-only | train pairs before filters 3759 | synthetic queries removed 20
+wikipedia | fold 3 of 5 | step 50/204 | epoch 0.74 | loss 0.5738
+wikipedia | fold 3 of 5 | epoch 1 | validation precision 0.148 | recall 0.270 | f1 0.191 | best
+wikipedia | fold 3 of 5 | step 100/204 | epoch 1.47 | loss 0.4336
+wikipedia | fold 3 of 5 | epoch 2 | validation precision 0.123 | recall 0.225 | f1 0.159
+wikipedia | fold 3 of 5 | step 150/204 | epoch 2.21 | loss 0.3915
+wikipedia | fold 3 of 5 | step 200/204 | epoch 2.94 | loss 0.3579
+wikipedia | fold 3 of 5 | epoch 3 | validation precision 0.099 | recall 0.180 | f1 0.127
+wikipedia | fold 3 of 5 | early stop | epoch 3 | patience 2
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.06it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.05it/s]
+wikipedia | fold 3 of 5 | saved | best validation f1 0.191 | step 68 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-3-schema-only | elapsed 195s
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 8768.09it/s]
+wikipedia | fold 4 of 5 | train | device mps | seed 42 | train pairs 1215 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-4-schema-only
+wikipedia | fold 4 of 5 | variant schema-only | train pairs before filters 4177 | synthetic queries removed 1
+wikipedia | fold 4 of 5 | step 50/228 | epoch 0.66 | loss 0.5897
+wikipedia | fold 4 of 5 | epoch 1 | validation precision 0.107 | recall 0.186 | f1 0.135 | best
+wikipedia | fold 4 of 5 | step 100/228 | epoch 1.32 | loss 0.4163
+wikipedia | fold 4 of 5 | step 150/228 | epoch 1.97 | loss 0.3804
+wikipedia | fold 4 of 5 | epoch 2 | validation precision 0.107 | recall 0.186 | f1 0.135
+wikipedia | fold 4 of 5 | step 200/228 | epoch 2.63 | loss 0.3660
+wikipedia | fold 4 of 5 | epoch 3 | validation precision 0.109 | recall 0.386 | f1 0.170 | best
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.77it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.73it/s]
+wikipedia | fold 4 of 5 | saved | best validation f1 0.170 | step 228 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/wikipedia/fold-4-schema-only | elapsed 171s

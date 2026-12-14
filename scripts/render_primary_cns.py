@@ -33,10 +33,16 @@ def _summarize(dataset: str, document: dict) -> dict:
     sizes: Counter[int] = Counter()
     roles: Counter[str] = Counter()
     free_nodes = 0
+    repeated = 0
+    topics_repeated = 0
     match_counts: list[int] = []
     for query in queries:
+        topic_repeated = False
         for network in query["networks"]:
             sizes[len(network["nodes"])] += 1
+            if "edges" in network:
+                repeated += 1
+                topic_repeated = True
             for node in network["nodes"]:
                 if not node["keywords"]:
                     free_nodes += 1
@@ -44,7 +50,10 @@ def _summarize(dataset: str, document: dict) -> dict:
                     roles[keyword["role"]] += 1
                     if keyword["role"] == "value":
                         match_counts.append(int(keyword["match_count"]))
+        topics_repeated += topic_repeated
     return {
+        "repeated": repeated,
+        "topics_repeated": topics_repeated,
         "dataset": dataset,
         "topics": len(queries),
         "with_networks": sum(count > 0 for count in per_topic),
@@ -77,12 +86,18 @@ def _markdown(records: list[tuple[str, dict]]) -> str:
         "Tuple sets come from the database: a relation or attribute whose name matches a keyword, "
         "or the cells of one attribute that contain it. "
         "The tree has at most five relations. Every keyword appears once. "
-        "Value keywords that share a relation must occur together in one row, because that row is their tuple set. "
+        "Two value keywords share one node only when they occur together in one row, because that row is their tuple set. "
         "A relation with no keyword is kept only when it connects keyword relations, and it is never a leaf. "
         "The same tree and the same keyword assignment are stored once. "
+        "A relation may also occur in two nodes, once for each of two keyword groups that lie in different rows of it. "
+        "Such a network stores its join edges, each with the foreign key it uses. "
+        "When one node is joined to two nodes of the same relation, the two joins use different foreign keys, "
+        "because one key would force the two nodes to be the same row. "
+        "A node set counts as a link only when it has such a tree. "
         "The files are `outputs/<dataset>/networks/primary-cns.json`. "
         "The IMDb file is about 162 MB, above GitHub's limit, so it stays on disk and is not in the repository. "
-        "Regenerate it with `semstruct cns --dataset imdb`.",
+        "Regenerate it with `semstruct cns --dataset imdb`. "
+        "That file was generated before a relation could appear in two nodes, so its row of the next table counts none.",
         "",
         "| Database | Topics | With networks | Without networks | Networks | Minimum | Median | Maximum |",
         "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
@@ -92,6 +107,15 @@ def _markdown(records: list[tuple[str, dict]]) -> str:
             f"| {NAMES[item['dataset']]} | {item['topics']} | {item['with_networks']} | "
             f"{item['without_networks']} | {item['networks']:,} | {item['minimum']} | "
             f"{_format_stat(item['median'])} | {item['maximum']:,} |"
+        )
+    lines += [
+        "",
+        "| Database | Networks with a repeated relation | Topics with such a network |",
+        "| --- | ---: | ---: |",
+    ]
+    for item in summaries:
+        lines.append(
+            f"| {NAMES[item['dataset']]} | {item['repeated']:,} | {item['topics_repeated']} |"
         )
     lines.extend(
         [

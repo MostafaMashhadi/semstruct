@@ -68,7 +68,7 @@ def generate_networks(
             keyword: _tuple_sets_for_keyword(schema, keyword, value_sets.get(keyword, []))
             for keyword in topic_keywords
         }
-        networks = _networks_for_keywords(choices, graph, max_relations, row_bits)
+        networks = _networks_for_keywords(choices, graph, max_relations, row_bits, schema)
         for index, network in enumerate(networks, start=1):
             network["network_id"] = f"t{int(topic['topic_id']):05d}-{index}"
         emit(f"primary cns | topic {int(topic['topic_id'])} | networks {len(networks)}")
@@ -211,7 +211,13 @@ def _networks_for_keywords(
     graph: dict[str, set[str]],
     max_relations: int,
     row_bits: dict[tuple[str, str], int],
+    schema: Schema | None = None,
 ) -> list[dict]:
+    """Candidate networks for the keyword choices.
+
+    `schema` is needed only for networks that use one relation in two nodes,
+    because their join edges name a foreign key.
+    """
     keywords = list(choices)
     if not keywords or any(not choices[keyword] for keyword in keywords):
         return []
@@ -316,7 +322,315 @@ def _networks_for_keywords(
             for chosen in covers(0, full):
                 _expand_roles(chosen, roles_for, emit_groups)
             covers.cache_clear()
+
+    def emit_repeated(groups: dict[str, list[tuple[TupleSet, ...]]]) -> None:
+        for nodes, edges in _repeated_networks(groups, schema, graph, max_relations):
+            signature = (
+                tuple(sorted((node["relation"], _keyword_signature(node)) for node in nodes)),
+                tuple(sorted((min(edge[0], edge[1]), max(edge[0], edge[1]), edge[2], edge[3]) for edge in edges)),
+            )
+            if signature in seen:
+                continue
+            seen.add(signature)
+            networks.append({"network_id": "", "nodes": nodes, "edges": edges})
+
+    # A relation may occur in two nodes when two keyword groups on it do not
+    # lie in one row. The existing pass above cannot express that, because it
+    # deals each relation exactly one node.
+    for repeated, masks in sorted(valid_masks.items()) if schema is not None else ():
+        options = sorted(masks)
+        for first, second in combinations(options, 2):
+            if first & second or (first | second) in masks:
+                continue
+            rest = full ^ (first | second)
+            singles = [name for name in relations if name != repeated]
+            for size in range(0, min(max_relations - 2, len(singles)) + 1):
+                for combo in combinations(singles, size):
+                    for chosen in _covers_rest(combo, [valid_masks[name] for name in combo], rest):
+                        pools = [roles_for(repeated, first), roles_for(repeated, second)]
+                        pools += [roles_for(name, mask) for name, mask in chosen]
+                        if any(not pool for pool in pools):
+                            continue
+                        for picks in product(*pools):
+                            groups: dict[str, list[tuple[TupleSet, ...]]] = {repeated: [picks[0], picks[1]]}
+                            for (name, _mask), items in zip(chosen, picks[2:]):
+                                groups.setdefault(name, []).append(items)
+                            emit_repeated(groups)
     return networks
+
+
+def _keyword_signature(node: dict) -> tuple:
+    return tuple(sorted((item["keyword"], item["role"], item.get("attribute", "")) for item in node["keywords"]))
+
+
+def _covers_rest(
+    combo: tuple[str, ...],
+    allowed: tuple[set[int], ...],
+    remaining: int,
+) -> list[tuple[tuple[str, int], ...]]:
+    """Assign every keyword of `remaining` to exactly one relation of `combo`."""
+    if not combo:
+        return [()] if remaining == 0 else []
+
+    def walk(index: int, left: int) -> list[tuple[tuple[str, int], ...]]:
+        if index == len(combo):
+            return [()] if left == 0 else []
+        found: list[tuple[tuple[str, int], ...]] = []
+        subset = left
+        while subset:
+            if subset in allowed[index]:
+                for tail in walk(index + 1, left ^ subset):
+                    found.append(((combo[index], subset),) + tail)
+            subset = (subset - 1) & left
+        return found
+
+    return walk(0, remaining)
+
+
+def _slot_adjacent(left: tuple[str, int], right: tuple[str, int], adjacency: dict[str, set[str]]) -> bool:
+    return left[0] != right[0] and right[0] in adjacency.get(left[0], ())
+
+
+def _connecting_slot_sets(
+    terminals: list[tuple[str, int]],
+    adjacency: dict[str, set[str]],
+    limit: int,
+    single: set[str],
+    schema: Schema,
+) -> list[frozenset[tuple[str, int]]]:
+    """Minimal node sets over slots, where a slot is one occurrence of a relation.
+
+    A relation of `single` occurs in at most one slot. Every other relation may
+    occur in two slots, the second only next to the first.
+
+    A node set links the keywords only when it has a join tree that does not
+    force two nodes onto one row. `country`, `is_member`, `country` is connected
+    on the schema graph, but its only tree joins both countries through the one
+    foreign key of `is_member`, so both would have to be the same row.
+    """
+    terminals_set = set(terminals)
+    if not terminals_set or len(terminals_set) > limit:
+        return []
+    found: list[frozenset[tuple[str, int]]] = []
+    seen: set[frozenset[tuple[str, int]]] = set()
+    links_cache: dict[frozenset[tuple[str, int]], bool] = {}
+
+    def links(nodes: frozenset[tuple[str, int]]) -> bool:
+        if nodes not in links_cache:
+            links_cache[nodes] = bool(_slot_trees(nodes, terminals_set, adjacency, schema))
+        return links_cache[nodes]
+
+    def rec(nodes: set[tuple[str, int]]) -> None:
+        key = frozenset(nodes)
+        if key in seen or len(nodes) > limit:
+            return
+        seen.add(key)
+        if terminals_set <= key and links(key):
+            if all(not links(key - {node}) for node in key - terminals_set):
+                found.append(key)
+            return
+        if len(nodes) == limit:
+            return
+        candidates: set[tuple[str, int]] = set()
+        for node in nodes:
+            for other in sorted(adjacency.get(node[0], ())):
+                for occurrence in (0, 1):
+                    if occurrence == 1 and (other in single or (other, 0) not in nodes):
+                        continue
+                    candidates.add((other, occurrence))
+        for nxt in sorted(candidates - nodes):
+            rec(nodes | {nxt})
+
+    rec(set(terminals_set))
+    return found
+
+
+def _edge_options(relations: list[str], left: int, right: int, schema: Schema) -> list[tuple[int, int]]:
+    """Foreign keys that join node `left` to node `right`, as (holder node, key index).
+
+    The keys of the right node come first. That is the order the evaluation
+    uses when a network does not name its keys.
+    """
+    keys = [
+        (right, index)
+        for index, key in enumerate(schema.relations[relations[right]].foreign_keys)
+        if key.ref_table == relations[left]
+    ]
+    keys += [
+        (left, index)
+        for index, key in enumerate(schema.relations[relations[left]].foreign_keys)
+        if key.ref_table == relations[right]
+    ]
+    return keys
+
+
+def _joins_second_node(tree: list[tuple[int, int]], position: int, relations: list[str]) -> bool:
+    """True when this edge joins one of its nodes to a second node of the other's relation."""
+    left, right = tree[position]
+    for other, (first, second) in enumerate(tree):
+        if other == position:
+            continue
+        for node, mate in ((left, right), (right, left)):
+            for end, other_end in ((first, second), (second, first)):
+                if end == node and other_end != mate and relations[other_end] == relations[mate]:
+                    return True
+    return False
+
+
+def _assignments(tree: list[tuple[int, int]], relations: list[str], schema: Schema) -> list[tuple[tuple[int, int], ...]]:
+    """One foreign key per tree edge.
+
+    An edge names every possible key when one of its nodes is also joined to a
+    second node of the other's relation. Otherwise it takes the first key. A
+    node may not use one key to reach two nodes of the same relation, because
+    that would make the two nodes the same row.
+    """
+    choices = [
+        _edge_options(relations, left, right, schema)[: 1 if not _joins_second_node(tree, index, relations) else None]
+        for index, (left, right) in enumerate(tree)
+    ]
+    if any(not option for option in choices):
+        return []
+    found = []
+    for picked in product(*choices):
+        clash = False
+        for ((left, right), (holder, key)), ((first, second), (other_holder, other_key)) in combinations(
+            zip(tree, picked), 2
+        ):
+            if holder == other_holder and key == other_key:
+                near = right if holder == left else left
+                far = second if other_holder == first else first
+                clash = relations[near] == relations[far]
+        if not clash:
+            found.append(picked)
+    return found
+
+
+def _slot_trees(
+    nodes: frozenset[tuple[str, int]],
+    terminals: set[tuple[str, int]],
+    adjacency: dict[str, set[str]],
+    schema: Schema,
+) -> list[tuple[list[tuple[int, int]], list[tuple[tuple[int, int], ...]]]]:
+    """Join trees of one node set, each with its foreign-key assignments.
+
+    A free node, one without keywords, has at least two edges, so it connects
+    keyword nodes and is never a leaf.
+    """
+    slots = sorted(nodes)
+    if len(slots) == 1:
+        return [([], [])]
+    position = {slot: index for index, slot in enumerate(slots)}
+    relations = [slot[0] for slot in slots]
+    pairs = [
+        (position[left], position[right])
+        for left, right in combinations(slots, 2)
+        if _slot_adjacent(left, right, adjacency)
+    ]
+    trees = []
+    for edges in combinations(pairs, len(slots) - 1):
+        if not _spans(edges, len(slots)):
+            continue
+        degrees = [0] * len(slots)
+        for left, right in edges:
+            degrees[left] += 1
+            degrees[right] += 1
+        if any(degrees[index] <= 1 for index, slot in enumerate(slots) if slot not in terminals):
+            continue
+        tree = sorted(edges)
+        for picked in _assignments(tree, relations, schema):
+            trees.append((tree, picked))
+    return trees
+
+
+def _spans(edges: tuple, count: int) -> bool:
+    reached = {edges[0][0]} if edges else set()
+    while True:
+        grown = set(reached)
+        for left, right in edges:
+            if left in reached or right in reached:
+                grown.update((left, right))
+        if grown == reached:
+            break
+        reached = grown
+    return len(reached) == count
+
+
+def _repeated_networks(
+    groups: dict[str, list[tuple[TupleSet, ...]]],
+    schema: Schema,
+    graph: dict[str, set[str]],
+    limit: int,
+) -> list[tuple[list[dict], list[list[int]]]]:
+    """Trees for keyword groups where one relation carries two of them.
+
+    Each tree is stored with its join edges. An edge is
+    [parent node, child node, node holding the foreign key, index of the key].
+    """
+    repeated = next(relation for relation, items in groups.items() if len(items) == 2)
+    order: list[tuple[str, int]] = []
+    occurrence: dict[str, int] = {}
+    keyword_sets: dict[tuple[str, int], tuple[TupleSet, ...]] = {}
+    for relation, items in groups.items():
+        for item_group in items:
+            slot = (relation, occurrence.get(relation, 0))
+            occurrence[relation] = slot[1] + 1
+            order.append(slot)
+            keyword_sets[slot] = item_group
+    single = set(groups) - {repeated}
+    terminals = set(order)
+    networks: list[tuple[list[dict], list[list[int]]]] = []
+    for node_set in _connecting_slot_sets(order, graph, limit, single, schema):
+        slots = sorted(node_set)
+        trees = _slot_trees(node_set, terminals, graph, schema)
+        if not trees:
+            continue
+        tree = min(trees, key=lambda item: item[0])[0]
+        for picked in [item[1] for item in trees if item[0] == tree]:
+            networks.append(_layout(tree, picked, min(order), slots, keyword_sets, schema))
+    return networks
+
+
+def _layout(
+    tree: list[tuple[int, int]],
+    picked: tuple[tuple[int, int], ...],
+    start: tuple[str, int],
+    slots: list[tuple[str, int]],
+    keyword_sets: dict[tuple[str, int], tuple[TupleSet, ...]],
+    schema: Schema,
+) -> tuple[list[dict], list[list[int]]]:
+    """Order one tree from its first terminal node."""
+    children: dict[int, list[int]] = {index: [] for index in range(len(slots))}
+    for left, right in tree:
+        children[left].append(right)
+        children[right].append(left)
+    first = slots.index(start)
+    ordered = [first]
+    parent: dict[int, int | None] = {first: None}
+    queue = [first]
+    while queue:
+        node = queue.pop(0)
+        for other in sorted(children[node]):
+            if other not in parent:
+                parent[other] = node
+                ordered.append(other)
+                queue.append(other)
+    index_of = {node: position for position, node in enumerate(ordered)}
+    nodes = [
+        {
+            "relation": slots[node][0],
+            "keywords": [
+                item.as_keyword()
+                for item in sorted(keyword_sets.get(slots[node], ()), key=lambda item: (item.keyword, item.role, item.attribute))
+            ],
+        }
+        for node in ordered
+    ]
+    edges = []
+    for (left, right), (holder, key) in zip(tree, picked):
+        pair = sorted((index_of[left], index_of[right]))
+        edges.append([pair[0], pair[1], index_of[holder], key])
+    return nodes, sorted(edges)
 
 
 def _expand_roles(chosen, roles_for, emit_groups) -> None:

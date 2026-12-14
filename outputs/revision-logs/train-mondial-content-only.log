@@ -1,0 +1,307 @@
+W1214 15:02:08.302000 8671 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 16639.44it/s]
+mondial | fold 0 of 5 | train | device mps | seed 42 | train pairs 12311 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-0-content-only
+mondial | fold 0 of 5 | variant content-only | train pairs before filters 28045 | synthetic queries removed 82
+mondial | fold 0 of 5 | step 50/2310 | epoch 0.06 | loss 0.5222
+mondial | fold 0 of 5 | step 100/2310 | epoch 0.13 | loss 0.4120
+mondial | fold 0 of 5 | step 150/2310 | epoch 0.19 | loss 0.4302
+mondial | fold 0 of 5 | step 200/2310 | epoch 0.26 | loss 0.3750
+mondial | fold 0 of 5 | step 250/2310 | epoch 0.32 | loss 0.4318
+mondial | fold 0 of 5 | step 300/2310 | epoch 0.39 | loss 0.4272
+mondial | fold 0 of 5 | step 350/2310 | epoch 0.45 | loss 0.4079
+mondial | fold 0 of 5 | step 400/2310 | epoch 0.52 | loss 0.3890
+mondial | fold 0 of 5 | step 450/2310 | epoch 0.58 | loss 0.3901
+mondial | fold 0 of 5 | step 500/2310 | epoch 0.65 | loss 0.4113
+mondial | fold 0 of 5 | step 550/2310 | epoch 0.71 | loss 0.3974
+mondial | fold 0 of 5 | step 600/2310 | epoch 0.78 | loss 0.4216
+mondial | fold 0 of 5 | step 650/2310 | epoch 0.84 | loss 0.3525
+mondial | fold 0 of 5 | step 700/2310 | epoch 0.91 | loss 0.4146
+mondial | fold 0 of 5 | step 750/2310 | epoch 0.97 | loss 0.4160
+mondial | fold 0 of 5 | epoch 1 | validation precision 0.520 | recall 0.981 | f1 0.679 | best
+mondial | fold 0 of 5 | step 800/2310 | epoch 1.04 | loss 0.4257
+mondial | fold 0 of 5 | step 850/2310 | epoch 1.10 | loss 0.3376
+mondial | fold 0 of 5 | step 900/2310 | epoch 1.17 | loss 0.3641
+mondial | fold 0 of 5 | step 950/2310 | epoch 1.23 | loss 0.4111
+mondial | fold 0 of 5 | step 1000/2310 | epoch 1.30 | loss 0.4117
+mondial | fold 0 of 5 | step 1050/2310 | epoch 1.36 | loss 0.3792
+mondial | fold 0 of 5 | step 1100/2310 | epoch 1.43 | loss 0.3702
+mondial | fold 0 of 5 | step 1150/2310 | epoch 1.49 | loss 0.3521
+mondial | fold 0 of 5 | step 1200/2310 | epoch 1.56 | loss 0.3943
+mondial | fold 0 of 5 | step 1250/2310 | epoch 1.62 | loss 0.3664
+mondial | fold 0 of 5 | step 1300/2310 | epoch 1.69 | loss 0.3864
+mondial | fold 0 of 5 | step 1350/2310 | epoch 1.75 | loss 0.3688
+mondial | fold 0 of 5 | step 1400/2310 | epoch 1.82 | loss 0.3441
+mondial | fold 0 of 5 | step 1450/2310 | epoch 1.88 | loss 0.3701
+mondial | fold 0 of 5 | step 1500/2310 | epoch 1.95 | loss 0.3811
+mondial | fold 0 of 5 | epoch 2 | validation precision 0.535 | recall 0.981 | f1 0.693 | best
+mondial | fold 0 of 5 | step 1550/2310 | epoch 2.01 | loss 0.3404
+mondial | fold 0 of 5 | step 1600/2310 | epoch 2.08 | loss 0.3687
+mondial | fold 0 of 5 | step 1650/2310 | epoch 2.14 | loss 0.3577
+mondial | fold 0 of 5 | step 1700/2310 | epoch 2.21 | loss 0.3257
+mondial | fold 0 of 5 | step 1750/2310 | epoch 2.27 | loss 0.3669
+mondial | fold 0 of 5 | step 1800/2310 | epoch 2.34 | loss 0.3305
+mondial | fold 0 of 5 | step 1850/2310 | epoch 2.40 | loss 0.3342
+mondial | fold 0 of 5 | step 1900/2310 | epoch 2.47 | loss 0.3621
+mondial | fold 0 of 5 | step 1950/2310 | epoch 2.53 | loss 0.3321
+mondial | fold 0 of 5 | step 2000/2310 | epoch 2.60 | loss 0.3465
+mondial | fold 0 of 5 | step 2050/2310 | epoch 2.66 | loss 0.3815
+mondial | fold 0 of 5 | step 2100/2310 | epoch 2.73 | loss 0.3503
+mondial | fold 0 of 5 | step 2150/2310 | epoch 2.79 | loss 0.3040
+mondial | fold 0 of 5 | step 2200/2310 | epoch 2.86 | loss 0.3511
+mondial | fold 0 of 5 | step 2250/2310 | epoch 2.92 | loss 0.2965
+mondial | fold 0 of 5 | step 2300/2310 | epoch 2.99 | loss 0.3556
+mondial | fold 0 of 5 | epoch 3 | validation precision 0.570 | recall 0.981 | f1 0.721 | best
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.86it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.84it/s]
+mondial | fold 0 of 5 | saved | best validation f1 0.721 | step 2310 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-0-content-only | elapsed 269s
+Python(8819) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9265.29it/s]
+mondial | fold 1 of 5 | train | device mps | seed 42 | train pairs 13019 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-1-content-only
+mondial | fold 1 of 5 | variant content-only | train pairs before filters 29603 | synthetic queries removed 47
+mondial | fold 1 of 5 | step 50/2442 | epoch 0.06 | loss 0.6662
+mondial | fold 1 of 5 | step 100/2442 | epoch 0.12 | loss 0.4223
+mondial | fold 1 of 5 | step 150/2442 | epoch 0.18 | loss 0.4489
+mondial | fold 1 of 5 | step 200/2442 | epoch 0.25 | loss 0.4400
+mondial | fold 1 of 5 | step 250/2442 | epoch 0.31 | loss 0.4133
+mondial | fold 1 of 5 | step 300/2442 | epoch 0.37 | loss 0.3953
+mondial | fold 1 of 5 | step 350/2442 | epoch 0.43 | loss 0.4066
+mondial | fold 1 of 5 | step 400/2442 | epoch 0.49 | loss 0.3893
+mondial | fold 1 of 5 | step 450/2442 | epoch 0.55 | loss 0.3622
+mondial | fold 1 of 5 | step 500/2442 | epoch 0.61 | loss 0.4210
+mondial | fold 1 of 5 | step 550/2442 | epoch 0.68 | loss 0.3757
+mondial | fold 1 of 5 | step 600/2442 | epoch 0.74 | loss 0.3927
+mondial | fold 1 of 5 | step 650/2442 | epoch 0.80 | loss 0.3920
+mondial | fold 1 of 5 | step 700/2442 | epoch 0.86 | loss 0.3973
+mondial | fold 1 of 5 | step 750/2442 | epoch 0.92 | loss 0.3750
+mondial | fold 1 of 5 | step 800/2442 | epoch 0.98 | loss 0.3469
+mondial | fold 1 of 5 | epoch 1 | validation precision 0.270 | recall 0.620 | f1 0.376 | best
+mondial | fold 1 of 5 | step 850/2442 | epoch 1.04 | loss 0.3978
+mondial | fold 1 of 5 | step 900/2442 | epoch 1.11 | loss 0.3739
+mondial | fold 1 of 5 | step 950/2442 | epoch 1.17 | loss 0.3397
+mondial | fold 1 of 5 | step 1000/2442 | epoch 1.23 | loss 0.4096
+mondial | fold 1 of 5 | step 1050/2442 | epoch 1.29 | loss 0.3475
+mondial | fold 1 of 5 | step 1100/2442 | epoch 1.35 | loss 0.3407
+mondial | fold 1 of 5 | step 1150/2442 | epoch 1.41 | loss 0.3795
+mondial | fold 1 of 5 | step 1200/2442 | epoch 1.47 | loss 0.3428
+mondial | fold 1 of 5 | step 1250/2442 | epoch 1.54 | loss 0.3939
+mondial | fold 1 of 5 | step 1300/2442 | epoch 1.60 | loss 0.3525
+mondial | fold 1 of 5 | step 1350/2442 | epoch 1.66 | loss 0.3448
+mondial | fold 1 of 5 | step 1400/2442 | epoch 1.72 | loss 0.3783
+mondial | fold 1 of 5 | step 1450/2442 | epoch 1.78 | loss 0.3693
+mondial | fold 1 of 5 | step 1500/2442 | epoch 1.84 | loss 0.3379
+mondial | fold 1 of 5 | step 1550/2442 | epoch 1.90 | loss 0.3515
+mondial | fold 1 of 5 | step 1600/2442 | epoch 1.97 | loss 0.3416
+mondial | fold 1 of 5 | epoch 2 | validation precision 0.422 | recall 0.760 | f1 0.543 | best
+mondial | fold 1 of 5 | step 1650/2442 | epoch 2.03 | loss 0.3124
+mondial | fold 1 of 5 | step 1700/2442 | epoch 2.09 | loss 0.3159
+mondial | fold 1 of 5 | step 1750/2442 | epoch 2.15 | loss 0.3343
+mondial | fold 1 of 5 | step 1800/2442 | epoch 2.21 | loss 0.3221
+mondial | fold 1 of 5 | step 1850/2442 | epoch 2.27 | loss 0.3185
+mondial | fold 1 of 5 | step 1900/2442 | epoch 2.33 | loss 0.3238
+mondial | fold 1 of 5 | step 1950/2442 | epoch 2.40 | loss 0.3274
+mondial | fold 1 of 5 | step 2000/2442 | epoch 2.46 | loss 0.3439
+mondial | fold 1 of 5 | step 2050/2442 | epoch 2.52 | loss 0.3189
+mondial | fold 1 of 5 | step 2100/2442 | epoch 2.58 | loss 0.3637
+mondial | fold 1 of 5 | step 2150/2442 | epoch 2.64 | loss 0.3122
+mondial | fold 1 of 5 | step 2200/2442 | epoch 2.70 | loss 0.2964
+mondial | fold 1 of 5 | step 2250/2442 | epoch 2.76 | loss 0.3425
+mondial | fold 1 of 5 | step 2300/2442 | epoch 2.83 | loss 0.3062
+mondial | fold 1 of 5 | step 2350/2442 | epoch 2.89 | loss 0.3098
+mondial | fold 1 of 5 | step 2400/2442 | epoch 2.95 | loss 0.3102
+mondial | fold 1 of 5 | epoch 3 | validation precision 0.361 | recall 0.520 | f1 0.426
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.14it/s]
+mondial | fold 1 of 5 | saved | best validation f1 0.543 | step 1628 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-1-content-only | elapsed 277s
+Python(9002) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(9043) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 10613.39it/s]
+mondial | fold 2 of 5 | train | device mps | seed 42 | train pairs 12678 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-2-content-only
+mondial | fold 2 of 5 | variant content-only | train pairs before filters 28844 | synthetic queries removed 81
+mondial | fold 2 of 5 | step 50/2379 | epoch 0.06 | loss 0.6655
+mondial | fold 2 of 5 | step 100/2379 | epoch 0.13 | loss 0.4410
+mondial | fold 2 of 5 | step 150/2379 | epoch 0.19 | loss 0.4180
+mondial | fold 2 of 5 | step 200/2379 | epoch 0.25 | loss 0.4073
+mondial | fold 2 of 5 | step 250/2379 | epoch 0.32 | loss 0.3937
+mondial | fold 2 of 5 | step 300/2379 | epoch 0.38 | loss 0.4253
+mondial | fold 2 of 5 | step 350/2379 | epoch 0.44 | loss 0.4035
+mondial | fold 2 of 5 | step 400/2379 | epoch 0.50 | loss 0.3937
+mondial | fold 2 of 5 | step 450/2379 | epoch 0.57 | loss 0.3617
+mondial | fold 2 of 5 | step 500/2379 | epoch 0.63 | loss 0.3769
+mondial | fold 2 of 5 | step 550/2379 | epoch 0.69 | loss 0.3668
+mondial | fold 2 of 5 | step 600/2379 | epoch 0.76 | loss 0.3914
+mondial | fold 2 of 5 | step 650/2379 | epoch 0.82 | loss 0.4265
+mondial | fold 2 of 5 | step 700/2379 | epoch 0.88 | loss 0.3777
+mondial | fold 2 of 5 | step 750/2379 | epoch 0.95 | loss 0.3839
+mondial | fold 2 of 5 | epoch 1 | validation precision 0.188 | recall 0.975 | f1 0.316 | best
+mondial | fold 2 of 5 | step 800/2379 | epoch 1.01 | loss 0.3695
+mondial | fold 2 of 5 | step 850/2379 | epoch 1.07 | loss 0.3878
+mondial | fold 2 of 5 | step 900/2379 | epoch 1.13 | loss 0.3715
+mondial | fold 2 of 5 | step 950/2379 | epoch 1.20 | loss 0.3547
+mondial | fold 2 of 5 | step 1000/2379 | epoch 1.26 | loss 0.3552
+mondial | fold 2 of 5 | step 1050/2379 | epoch 1.32 | loss 0.3441
+mondial | fold 2 of 5 | step 1100/2379 | epoch 1.39 | loss 0.3412
+mondial | fold 2 of 5 | step 1150/2379 | epoch 1.45 | loss 0.3613
+mondial | fold 2 of 5 | step 1200/2379 | epoch 1.51 | loss 0.3723
+mondial | fold 2 of 5 | step 1250/2379 | epoch 1.58 | loss 0.3587
+mondial | fold 2 of 5 | step 1300/2379 | epoch 1.64 | loss 0.3592
+mondial | fold 2 of 5 | step 1350/2379 | epoch 1.70 | loss 0.3311
+mondial | fold 2 of 5 | step 1400/2379 | epoch 1.77 | loss 0.3509
+mondial | fold 2 of 5 | step 1450/2379 | epoch 1.83 | loss 0.3970
+mondial | fold 2 of 5 | step 1500/2379 | epoch 1.89 | loss 0.3354
+mondial | fold 2 of 5 | step 1550/2379 | epoch 1.95 | loss 0.3740
+mondial | fold 2 of 5 | epoch 2 | validation precision 0.166 | recall 0.975 | f1 0.284
+mondial | fold 2 of 5 | step 1600/2379 | epoch 2.02 | loss 0.3239
+mondial | fold 2 of 5 | step 1650/2379 | epoch 2.08 | loss 0.3366
+mondial | fold 2 of 5 | step 1700/2379 | epoch 2.14 | loss 0.3711
+mondial | fold 2 of 5 | step 1750/2379 | epoch 2.21 | loss 0.3258
+mondial | fold 2 of 5 | step 1800/2379 | epoch 2.27 | loss 0.3468
+mondial | fold 2 of 5 | step 1850/2379 | epoch 2.33 | loss 0.2824
+mondial | fold 2 of 5 | step 1900/2379 | epoch 2.40 | loss 0.3082
+mondial | fold 2 of 5 | step 1950/2379 | epoch 2.46 | loss 0.3367
+mondial | fold 2 of 5 | step 2000/2379 | epoch 2.52 | loss 0.3333
+mondial | fold 2 of 5 | step 2050/2379 | epoch 2.59 | loss 0.3129
+mondial | fold 2 of 5 | step 2100/2379 | epoch 2.65 | loss 0.3888
+mondial | fold 2 of 5 | step 2150/2379 | epoch 2.71 | loss 0.3042
+mondial | fold 2 of 5 | step 2200/2379 | epoch 2.77 | loss 0.3157
+mondial | fold 2 of 5 | step 2250/2379 | epoch 2.84 | loss 0.3167
+mondial | fold 2 of 5 | step 2300/2379 | epoch 2.90 | loss 0.2970
+mondial | fold 2 of 5 | step 2350/2379 | epoch 2.96 | loss 0.2946
+mondial | fold 2 of 5 | epoch 3 | validation precision 0.565 | recall 0.325 | f1 0.413 | best
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.88it/s]
+mondial | fold 2 of 5 | saved | best validation f1 0.413 | step 2379 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-2-content-only | elapsed 270s
+Python(9192) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(9210) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5732.98it/s]
+mondial | fold 3 of 5 | train | device mps | seed 42 | train pairs 12453 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-3-content-only
+mondial | fold 3 of 5 | variant content-only | train pairs before filters 28259 | synthetic queries removed 81
+mondial | fold 3 of 5 | step 50/2337 | epoch 0.06 | loss 0.6593
+mondial | fold 3 of 5 | step 100/2337 | epoch 0.13 | loss 0.4132
+mondial | fold 3 of 5 | step 150/2337 | epoch 0.19 | loss 0.4155
+mondial | fold 3 of 5 | step 200/2337 | epoch 0.26 | loss 0.4402
+mondial | fold 3 of 5 | step 250/2337 | epoch 0.32 | loss 0.4379
+mondial | fold 3 of 5 | step 300/2337 | epoch 0.39 | loss 0.3396
+mondial | fold 3 of 5 | step 350/2337 | epoch 0.45 | loss 0.3637
+mondial | fold 3 of 5 | step 400/2337 | epoch 0.51 | loss 0.4330
+mondial | fold 3 of 5 | step 450/2337 | epoch 0.58 | loss 0.3612
+mondial | fold 3 of 5 | step 500/2337 | epoch 0.64 | loss 0.4006
+mondial | fold 3 of 5 | step 550/2337 | epoch 0.71 | loss 0.3980
+mondial | fold 3 of 5 | step 600/2337 | epoch 0.77 | loss 0.4281
+mondial | fold 3 of 5 | step 650/2337 | epoch 0.83 | loss 0.3909
+mondial | fold 3 of 5 | step 700/2337 | epoch 0.90 | loss 0.3639
+mondial | fold 3 of 5 | step 750/2337 | epoch 0.96 | loss 0.4062
+mondial | fold 3 of 5 | epoch 1 | validation precision 0.826 | recall 0.826 | f1 0.826 | best
+mondial | fold 3 of 5 | step 800/2337 | epoch 1.03 | loss 0.4181
+mondial | fold 3 of 5 | step 850/2337 | epoch 1.09 | loss 0.3950
+mondial | fold 3 of 5 | step 900/2337 | epoch 1.16 | loss 0.3782
+mondial | fold 3 of 5 | step 950/2337 | epoch 1.22 | loss 0.3841
+mondial | fold 3 of 5 | step 1000/2337 | epoch 1.28 | loss 0.3734
+mondial | fold 3 of 5 | step 1050/2337 | epoch 1.35 | loss 0.3807
+mondial | fold 3 of 5 | step 1100/2337 | epoch 1.41 | loss 0.3587
+mondial | fold 3 of 5 | step 1150/2337 | epoch 1.48 | loss 0.3404
+mondial | fold 3 of 5 | step 1200/2337 | epoch 1.54 | loss 0.3571
+mondial | fold 3 of 5 | step 1250/2337 | epoch 1.60 | loss 0.3880
+mondial | fold 3 of 5 | step 1300/2337 | epoch 1.67 | loss 0.3339
+mondial | fold 3 of 5 | step 1350/2337 | epoch 1.73 | loss 0.3346
+mondial | fold 3 of 5 | step 1400/2337 | epoch 1.80 | loss 0.4051
+mondial | fold 3 of 5 | step 1450/2337 | epoch 1.86 | loss 0.3487
+mondial | fold 3 of 5 | step 1500/2337 | epoch 1.93 | loss 0.3405
+mondial | fold 3 of 5 | step 1550/2337 | epoch 1.99 | loss 0.3509
+mondial | fold 3 of 5 | epoch 2 | validation precision 0.692 | recall 0.783 | f1 0.735
+mondial | fold 3 of 5 | step 1600/2337 | epoch 2.05 | loss 0.3228
+mondial | fold 3 of 5 | step 1650/2337 | epoch 2.12 | loss 0.3309
+mondial | fold 3 of 5 | step 1700/2337 | epoch 2.18 | loss 0.3516
+mondial | fold 3 of 5 | step 1750/2337 | epoch 2.25 | loss 0.3788
+mondial | fold 3 of 5 | step 1800/2337 | epoch 2.31 | loss 0.3125
+mondial | fold 3 of 5 | step 1850/2337 | epoch 2.37 | loss 0.3258
+mondial | fold 3 of 5 | step 1900/2337 | epoch 2.44 | loss 0.3650
+mondial | fold 3 of 5 | step 1950/2337 | epoch 2.50 | loss 0.3364
+mondial | fold 3 of 5 | step 2000/2337 | epoch 2.57 | loss 0.3762
+mondial | fold 3 of 5 | step 2050/2337 | epoch 2.63 | loss 0.3342
+mondial | fold 3 of 5 | step 2100/2337 | epoch 2.70 | loss 0.3296
+mondial | fold 3 of 5 | step 2150/2337 | epoch 2.76 | loss 0.3663
+mondial | fold 3 of 5 | step 2200/2337 | epoch 2.82 | loss 0.3362
+mondial | fold 3 of 5 | step 2250/2337 | epoch 2.89 | loss 0.2850
+mondial | fold 3 of 5 | step 2300/2337 | epoch 2.95 | loss 0.2807
+mondial | fold 3 of 5 | epoch 3 | validation precision 0.692 | recall 0.587 | f1 0.635
+mondial | fold 3 of 5 | early stop | epoch 3 | patience 2
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.14it/s]
+mondial | fold 3 of 5 | saved | best validation f1 0.826 | step 779 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-3-content-only | elapsed 275s
+Python(9306) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(9407) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 8646.09it/s]
+mondial | fold 4 of 5 | train | device mps | seed 42 | train pairs 13125 | topics 32 train, 8 validation, 10 test | epochs 3 | batch 16 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-4-content-only
+mondial | fold 4 of 5 | variant content-only | train pairs before filters 29875 | synthetic queries removed 30
+mondial | fold 4 of 5 | step 50/2463 | epoch 0.06 | loss 0.6460
+mondial | fold 4 of 5 | step 100/2463 | epoch 0.12 | loss 0.4311
+mondial | fold 4 of 5 | step 150/2463 | epoch 0.18 | loss 0.4280
+mondial | fold 4 of 5 | step 200/2463 | epoch 0.24 | loss 0.3664
+mondial | fold 4 of 5 | step 250/2463 | epoch 0.30 | loss 0.4222
+mondial | fold 4 of 5 | step 300/2463 | epoch 0.37 | loss 0.4451
+mondial | fold 4 of 5 | step 350/2463 | epoch 0.43 | loss 0.4570
+mondial | fold 4 of 5 | step 400/2463 | epoch 0.49 | loss 0.3593
+mondial | fold 4 of 5 | step 450/2463 | epoch 0.55 | loss 0.3831
+mondial | fold 4 of 5 | step 500/2463 | epoch 0.61 | loss 0.3708
+mondial | fold 4 of 5 | step 550/2463 | epoch 0.67 | loss 0.3966
+mondial | fold 4 of 5 | step 600/2463 | epoch 0.73 | loss 0.4269
+mondial | fold 4 of 5 | step 650/2463 | epoch 0.79 | loss 0.3969
+mondial | fold 4 of 5 | step 700/2463 | epoch 0.85 | loss 0.3826
+mondial | fold 4 of 5 | step 750/2463 | epoch 0.91 | loss 0.3465
+mondial | fold 4 of 5 | step 800/2463 | epoch 0.97 | loss 0.4021
+mondial | fold 4 of 5 | epoch 1 | validation precision 0.722 | recall 0.639 | f1 0.678 | best
+mondial | fold 4 of 5 | step 850/2463 | epoch 1.04 | loss 0.3702
+mondial | fold 4 of 5 | step 900/2463 | epoch 1.10 | loss 0.4005
+mondial | fold 4 of 5 | step 950/2463 | epoch 1.16 | loss 0.3529
+mondial | fold 4 of 5 | step 1000/2463 | epoch 1.22 | loss 0.3188
+mondial | fold 4 of 5 | step 1050/2463 | epoch 1.28 | loss 0.3636
+mondial | fold 4 of 5 | step 1100/2463 | epoch 1.34 | loss 0.3431
+mondial | fold 4 of 5 | step 1150/2463 | epoch 1.40 | loss 0.3698
+mondial | fold 4 of 5 | step 1200/2463 | epoch 1.46 | loss 0.4019
+mondial | fold 4 of 5 | step 1250/2463 | epoch 1.52 | loss 0.3783
+mondial | fold 4 of 5 | step 1300/2463 | epoch 1.58 | loss 0.3991
+mondial | fold 4 of 5 | step 1350/2463 | epoch 1.64 | loss 0.3563
+mondial | fold 4 of 5 | step 1400/2463 | epoch 1.71 | loss 0.3722
+mondial | fold 4 of 5 | step 1450/2463 | epoch 1.77 | loss 0.3551
+mondial | fold 4 of 5 | step 1500/2463 | epoch 1.83 | loss 0.3351
+mondial | fold 4 of 5 | step 1550/2463 | epoch 1.89 | loss 0.3294
+mondial | fold 4 of 5 | step 1600/2463 | epoch 1.95 | loss 0.3123
+mondial | fold 4 of 5 | epoch 2 | validation precision 0.544 | recall 0.918 | f1 0.683 | best
+mondial | fold 4 of 5 | step 1650/2463 | epoch 2.01 | loss 0.3251
+mondial | fold 4 of 5 | step 1700/2463 | epoch 2.07 | loss 0.3280
+mondial | fold 4 of 5 | step 1750/2463 | epoch 2.13 | loss 0.3232
+mondial | fold 4 of 5 | step 1800/2463 | epoch 2.19 | loss 0.3192
+mondial | fold 4 of 5 | step 1850/2463 | epoch 2.25 | loss 0.3661
+mondial | fold 4 of 5 | step 1900/2463 | epoch 2.31 | loss 0.3152
+mondial | fold 4 of 5 | step 1950/2463 | epoch 2.38 | loss 0.3522
+mondial | fold 4 of 5 | step 2000/2463 | epoch 2.44 | loss 0.3647
+mondial | fold 4 of 5 | step 2050/2463 | epoch 2.50 | loss 0.3305
+mondial | fold 4 of 5 | step 2100/2463 | epoch 2.56 | loss 0.3537
+mondial | fold 4 of 5 | step 2150/2463 | epoch 2.62 | loss 0.3276
+mondial | fold 4 of 5 | step 2200/2463 | epoch 2.68 | loss 0.3233
+mondial | fold 4 of 5 | step 2250/2463 | epoch 2.74 | loss 0.3327
+mondial | fold 4 of 5 | step 2300/2463 | epoch 2.80 | loss 0.3128
+mondial | fold 4 of 5 | step 2350/2463 | epoch 2.86 | loss 0.3221
+mondial | fold 4 of 5 | step 2400/2463 | epoch 2.92 | loss 0.3201
+mondial | fold 4 of 5 | step 2450/2463 | epoch 2.98 | loss 0.3259
+mondial | fold 4 of 5 | epoch 3 | validation precision 0.546 | recall 0.869 | f1 0.671
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.75it/s]
+mondial | fold 4 of 5 | saved | best validation f1 0.683 | step 1642 | /Users/mostafamashhadizadeh/Desktop/MyProjects/semstruct/outputs/models/mondial/fold-4-content-only | elapsed 290s
+Python(9583) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(9673) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.

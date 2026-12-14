@@ -1,0 +1,115 @@
+W1214 12:48:22.925000 5475 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 7997.38it/s]
+wikipedia | fold 0 of 5 | evaluate | fine-tuned | threshold 0.595 | test topics 10 | precision 0.247 | recall 0.471 | f1 0.324 | scoring 3468.7 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 9378.40it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+wikipedia | fold 0 of 5 | evaluate | pre-trained | threshold 0.798 | test topics 10 | precision 0.016 | recall 0.391 | f1 0.031 | scoring 3785.0 ms
+wikipedia | pooled | folds 5/5 | fine-tuned | precision 0.174 | recall 0.425 | f1 0.247 | scoring 6334.9 ms | ranker results
+wikipedia | pooled | folds 5/5 | pre-trained | precision 0.015 | recall 0.425 | f1 0.030 | scoring 6891.0 ms | ranker results
+Python(5705) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 4574.54it/s]
+wikipedia | fold 1 of 5 | evaluate | fine-tuned | threshold 0.330 | test topics 10 | precision 0.104 | recall 0.485 | f1 0.171 | scoring 9800.2 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 8193.44it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+wikipedia | fold 1 of 5 | evaluate | pre-trained | threshold 0.800 | test topics 10 | precision 0.013 | recall 0.455 | f1 0.025 | scoring 10744.3 ms
+wikipedia | pooled | folds 5/5 | fine-tuned | precision 0.172 | recall 0.413 | f1 0.243 | scoring 6225.7 ms | ranker results
+wikipedia | pooled | folds 5/5 | pre-trained | precision 0.015 | recall 0.425 | f1 0.030 | scoring 6827.0 ms | ranker results
+Python(5855) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(5965) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 5672.88it/s]
+wikipedia | fold 2 of 5 | evaluate | fine-tuned | threshold 0.849 | test topics 10 | precision 0.182 | recall 0.571 | f1 0.276 | scoring 4430.1 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 7753.73it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+wikipedia | fold 2 of 5 | evaluate | pre-trained | threshold 0.800 | test topics 10 | precision 0.016 | recall 0.429 | f1 0.030 | scoring 4851.2 ms
+wikipedia | pooled | folds 5/5 | fine-tuned | precision 0.178 | recall 0.429 | f1 0.252 | scoring 6174.9 ms | ranker results
+wikipedia | pooled | folds 5/5 | pre-trained | precision 0.015 | recall 0.425 | f1 0.030 | scoring 6789.7 ms | ranker results
+Python(6092) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(6197) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 6981.31it/s]
+wikipedia | fold 3 of 5 | evaluate | fine-tuned | threshold 0.939 | test topics 10 | precision 0.185 | recall 0.411 | f1 0.255 | scoring 7117.0 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 8200.01it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+wikipedia | fold 3 of 5 | evaluate | pre-trained | threshold 0.804 | test topics 10 | precision 0.010 | recall 0.295 | f1 0.020 | scoring 7746.0 ms
+wikipedia | pooled | folds 5/5 | fine-tuned | precision 0.178 | recall 0.429 | f1 0.252 | scoring 6172.0 ms | ranker results
+wikipedia | pooled | folds 5/5 | pre-trained | precision 0.015 | recall 0.425 | f1 0.030 | scoring 6775.3 ms | ranker results
+Python(6357) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(6450) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 8311.15it/s]
+wikipedia | fold 4 of 5 | evaluate | fine-tuned | threshold 0.495 | test topics 10 | precision 0.242 | recall 0.270 | f1 0.255 | scoring 6010.9 ms
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/distilbert/distilbert-base-uncased "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 7995.55it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+wikipedia | fold 4 of 5 | evaluate | pre-trained | threshold 0.800 | test topics 10 | precision 0.020 | recall 0.503 | f1 0.039 | scoring 6685.4 ms
+wikipedia | pooled | folds 5/5 | fine-tuned | precision 0.170 | recall 0.409 | f1 0.241 | scoring 6165.4 ms | ranker results
+wikipedia | pooled | folds 5/5 | pre-trained | precision 0.015 | recall 0.425 | f1 0.030 | scoring 6762.4 ms | ranker results
+Python(6598) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(6636) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
